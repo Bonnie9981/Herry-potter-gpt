@@ -294,3 +294,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 10 分鐘／1 分鐘均為 simulation_rule estimates；不得說成原著明示耗時。密碼只在該場景被 Percy 提供，其他角色／日期必須重新確認。
 - CI #623／#307 PASS：40 JSON、162 tests、29 原始物件回歸；spatial relations 10/10、navigation routes 4/4；43 nodes、4 edges；指定 1991-09-01 有 4 usable edges，其他日期不啟用。
 - **RT-A09-02 仍 P1，開局 BLOCKED。** 目前仍只覆蓋 1991-09-01 的局部新生路線；其餘城堡、移動樓梯、通行權、NPC 位置與可持續時間表尚未建成。
+
+ 
+## 第二十四輪：PS7 黑湖至葛來分多塔路線紅隊檢查（2026-11-28）
+- PS7 Chapter 7 直接描述：黑湖岸邊登船、橫越湖面、穿過懸崖藤蔓開口與隧道抵達地下港口、攀爬岩道至城堡陰影草地、石階、橡木正門、入口大廳；排序與晚宴後另有大廳至葛來分多塔路徑。
+- 新增 5 個位置節點、LOC-EV-010、5 條 spatial relations 與 5 條 date-scoped route edges；既有 4 條邊合計 9 條。全部限定 1991-09-01。
+- 23 分鐘全程為模擬估時，非原著時間；原著不提供精確座標或隱藏走廊的中間幾何。此 aggregate route 不可被描述成完整平面圖。
+- CI #664／#326 PASS：40 JSON、164 tests、29 原始物件回歸；evidence 10/10、locator 10/10（9/10 direct text inspected）、spatial 15/15、route edges 9/9；dry-run 完整入校路線 PASS。
+- **RT-A09-02 仍 P1，開局 BLOCKED。** 路線只對 1991-09-01 入校場景有效；其他日期、其他學年與城堡其餘區域尚無完整路線。
