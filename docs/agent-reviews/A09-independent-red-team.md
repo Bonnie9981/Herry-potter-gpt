@@ -302,3 +302,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 23 分鐘全程為模擬估時，非原著時間；原著不提供精確座標或隱藏走廊的中間幾何。此 aggregate route 不可被描述成完整平面圖。
 - CI #664／#326 PASS：40 JSON、164 tests、29 原始物件回歸；evidence 10/10、locator 10/10（9/10 direct text inspected）、spatial 15/15、route edges 9/9；dry-run 完整入校路線 PASS。
 - **RT-A09-02 仍 P1，開局 BLOCKED。** 路線只對 1991-09-01 入校場景有效；其他日期、其他學年與城堡其餘區域尚無完整路線。
+
+ 
+## 第二十五輪：開場場景與知識傳播紅隊檢查（2026-11-28）
+- 新增 PS7 八事件時間線；NPC 只按原著明確點名，未列出者不推測。場景序號不是精確時鐘，沒有創造任何 live state 或 persistent position。
+- 知識事件分清 Harry 的直接觀察與 Percy 對 Harry 的一對一報告。Harry 不會從目光／傷疤反應直接知道教師姓名；Percy 的 Snape 身分報告在 Harry 端是 hearsay，需歸因。
+- Knowledge bridge 先驗證 Percy 有來源化 prior knowledge，再呼叫 NPC knowledge engine；不向 Ron 或其他新生擴散，不建立持久記憶。
+- CI #694／#343 PASS：40 JSON、178 tests、29 原始物件回歸；8 scene events、9 route edges、15 spatial relations；dry-run scene knowledge bridge PASS。
+- **RT-A09-02 仍 P1，開局 BLOCKED。** 這是單一開場場景的事件／知識樣本，不代表所有 NPC 已有目標、私人知識、日程、長期記憶與自主生活。
