@@ -1,0 +1,16 @@
+{
+  "source":"Recovered discussion dated 2026-11-25",
+  "source_status":"summary-level recovery; exact original schema not available",
+  "modules":[
+    {"id":"character_state","name":"角色狀態","fields_recovered":["需求","心理","技能","關係"],"full_field_list":"not_recovered"},
+    {"id":"world_calendar","name":"日期與天氣","fields_recovered":["日期","天氣"],"full_rules":"not_recovered"},
+    {"id":"class_schedule","name":"課表與課程","fields_recovered":["課表","課程"],"full_schedule":"not_recovered"},
+    {"id":"economy","name":"經濟系統","fields_recovered":["經濟"],"currency_and_prices":"not_recovered"},
+    {"id":"quests_events","name":"任務、事件與線索","fields_recovered":["任務","事件","線索","時間"],"full_event_catalog":"not_recovered"},
+    {"id":"creatures_plants","name":"生物與植物","fields_recovered":["生物","植物"],"catalog":"not_recovered"},
+    {"id":"magic","name":"魔法系統","fields_recovered":["天賦","知識","熟練度","當下施法表現","自創魔法"],"see":"magic_system.json"},
+    {"id":"object_interaction","name":"物件互動","fields_recovered":["檢查","使用","組合","消耗","交易"],"full_rules":"not_recovered"},
+    {"id":"npc_autonomy","name":"NPC 自主模擬","fields_recovered":["目標","行程","秘密","關係","記憶","資訊來源"],"full_npc_records":"not_recovered"},
+    {"id":"persistence","name":"跨回合持續性","fields_recovered":["存檔","讀檔","跨回合狀態維持"],"storage_implementation":"not_recovered"}
+  ]
+}
