@@ -167,14 +167,33 @@
     },
     {
       "claim_id": "LOC-EV-005",
-      "candidate_primary_sources": [],
-      "chapter_locators": [],
-      "locator_status": "no_primary_locator_found",
-      "primary_text_checked": false,
-      "target_year_applicability": "unknown",
+      "candidate_primary_sources": [
+        "SRC-BOOK-CHAMBER-SECRETS"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Chamber of Secrets",
+          "chapter": 12,
+          "title": "The Polyjuice Potion",
+          "supports": "Harry and Ron follow a Slytherin through the underground dungeon passages to a concealed stone door; the Slytherin common room beyond is described as a low underground room.",
+          "time_scope": "1992–1993",
+          "locator_basis": "Directly inspected primary text in the publisher-marked Scholastic scan; no direct Entrance Hall-to-common-room route is asserted."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "later_year_only_1992_1993",
       "route_authorized": false,
-      "disposition": "The Slytherin-common-room connection remains a qualified secondary inference. Do not encode as a confirmed connection or route.",
-      "primary_text_inspections": [],
+      "disposition": "Confirm only that the Slytherin common room is an underground room behind a concealed stone entrance in the dungeon passages. No Entrance Hall direct connection or 1991–1992 route is established.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-CHAMBER-SECRETS",
+          "source_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+          "locator": "Chamber of Secrets Chapter 12, scene from the dungeon entrance through the concealed wall door into Slytherin common room",
+          "inspection_basis": "Inspected the novel text directly: Slytherins emerge from the dungeon entrance, Malfoy opens a concealed stone door, and the common room is described as underground.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; this event occurs in 1992–1993, not 1991–1992."
+        }
+      ],
       "supplement_text_inspections": []
     },
     {
