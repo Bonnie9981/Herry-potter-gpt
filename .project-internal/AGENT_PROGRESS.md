@@ -223,4 +223,6 @@
 - 所有缺失、unknown、false 或不合法的感知條件均 fail-closed；事件 participants、相同地點、距離猜測不會授予知識。
 - 新增 `engine/SCENE_PERCEPTION.md` 與 11 項初始測試；此解析器不計算幾何視線、聲學傳播、距離、注意力或遮蔽物，只驗證上游明確提供的證據。
 - 新增的 1991-1992 roster 仍沒有個別位置與場景座標，因此本輪沒有替任何 NPC 生成實際 perception record，也沒有啟動 NPC live state。
-- **待驗收：** GitHub Actions 尚未回報本輪新增測試與資料驗證結果；在 CI 通過前不宣稱本輪 PASS。A03 維持 PASS WITH NOTES，A09 開局裁決維持 BLOCKED。
+- **CI 驗收完成：** Agent Review Progress #367 PASS；Validate simulation data #175 PASS。37 個 JSON 檔驗證通過；新版 unittest 91 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
+- 新增 14 項場景感知測試（含與知識事件引擎整合），確認 unknown／遮蔽／注意力不足時不會寫入知識。這是明確 evidence gate 的驗收，不是幾何或聲學模擬。
+- **A03 維持 PASS WITH NOTES；A09 開局裁決維持 BLOCKED。** 缺少可計算位置圖與上游真實感知證據，故仍未替任何正典 NPC 生成自動目擊紀錄。
