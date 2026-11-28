@@ -85,3 +85,10 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 測試地點與角色均為 synthetic fixture，不能據此宣稱城堡路線、NPC 真實行程或正典劇情已可模擬；也不讀寫 `saves/current-game.json` 或任何玩家存檔。
 - GitHub Actions 已加入 smoke test。待 CI 通過後，只能將「時間／事件／NPC 知識來源／物品欄位／JSON 恢復的最小整合路徑」列為已測，不代表完整世界模擬引擎完成。
 - RT-A09-04 由「完全沒有端到端樣本」縮小為「有一條機制 smoke test，但仍缺真實年份／地點／NPC／物件情境的完整主持演練」。其餘 P1 仍未解除，開局仍 BLOCKED。
+
+### 第四輪驗收結果與紅隊修正（GitHub Actions #122，2026-11-28）
+- Agent Review Progress #122：PASS；26 JSON files validated；新版 33 tests PASS；原始物件互動 29 tests PASS。
+- catalogue source index：83/83 matched。首次 82/83 時，紅隊檢查索引 artifact 找到唯一缺漏為 `Animagus` 對應原始中文名稱「阿尼馬格斯」；已在條目加 `source_aliases`，索引器支援別名後重跑全數命中。
+- isolated mechanics dry-run：PASS，確認 10 分鐘行動、事件建立、NPC 知識來源、物品持有者、時間線及 JSON round-trip 的最小流程。
+- 重要界線：83/83 只表示找到 repo 內原始整理文件的行號，不是原著章節／頁碼；dry-run 只測機制整合，不是完整世界模擬。
+- 開局裁決仍 BLOCKED：NPC 活躍狀態、可計算的地點移動、完整魔法／魔藥條目、真實情境的完整主持與存檔恢復演練仍未完成。
