@@ -75,19 +75,19 @@
     {
       "claim_id": "LOC-EV-005",
       "entity_ids": [
-        "entrance_hall",
-        "slytherin_dungeons"
+        "slytherin_dungeons",
+        "dungeon_area"
       ],
-      "claim": "The Slytherin common room appears to be connected to the dungeon entrance; the source itself qualifies this as an appearance/inference.",
-      "relation": "possible_access",
-      "verification_status": "unverified",
-      "source_type": "secondary_reference",
+      "claim": "In Chamber of Secrets Chapter 12, the Slytherin common room is reached through a concealed stone door in the underground dungeon passages and is itself described as a low underground room. This later-year scene supports its dungeon setting, but does not establish a direct route from the Entrance Hall or a 1991–1992 access state.",
+      "relation": "location_context",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
       "source_ids": [
-        "SRC-HPLEX-DUNGEONS"
+        "SRC-BOOK-CHAMBER-SECRETS"
       ],
-      "time_scope": "general; year-specific access unknown",
+      "time_scope": "1992–1993; Chamber of Secrets Chapter 12",
       "route_usable": false,
-      "notes": "Do not promote the qualified inference to a confirmed route."
+      "notes": "The concealed wall entrance and underground room are described; do not invent an Entrance Hall connection, coordinates, floor number or travel time."
     },
     {
       "claim_id": "LOC-EV-006",
