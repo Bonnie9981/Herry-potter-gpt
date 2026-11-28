@@ -110,3 +110,10 @@
 - A09 獨立紅隊報告位於 docs/agent-reviews/A09-independent-red-team.md；結論 PASS WITH NOTES，仍有 P1 阻擋開局。
 
 - 新增 tests/test_hogwarts_reference.py（3 項測試）；最新 Agent Review Progress #108 已完整執行並通過。
+
+
+## NPC 資料庫第二輪驗收（Agent Review Progress #201，2026-11-28）
+- 29 JSON 檔驗證通過；NPC reference source index 40/40 matched、0 unresolved。
+- 新版 38 tests PASS；原始物件互動 29 tests PASS。
+- 人物事實庫 32 claims、公開關係／職務圖 13 edges；12 位核心人物的 supplemental evidence 均有來源與時間範圍。
+- 本次只驗收參考資料完整性，不表示建立 active NPC state 或完整 NPC autonomy。
