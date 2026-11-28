@@ -1,5 +1,5 @@
 {
-  "database_version": "1.0.0",
+  "database_version": "2.0.0",
   "npc_records": [],
   "simulation_contract": {
     "independent_schedules": true,
@@ -11,13 +11,15 @@
     "knowledge_is_perspective_limited": true,
     "no_omniscient_npc": true
   },
+  "record_template_ref": "../original/global/systems/npc-model.md",
   "rules": [
-    "NPC 只能使用自己親眼看到、親耳聽到、被可信人物告知或合理推斷的資訊。",
-    "秘密必須記錄知情者；未符合揭露條件不得直接告知玩家。",
-    "NPC 的行動須符合日程、目標、性格、能力、知識與當下環境。",
-    "玩家不在場時，NPC 仍可行動，但重要事件必須留下可追溯紀錄。",
-    "NPC 關係不可因單次對話無理由劇烈變化。",
-    "同一事件對不同 NPC 可形成不同甚至互相矛盾的記憶。"
+    "NPC 只能使用親眼看到、親耳聽到、可信人物告知或合理推斷的資訊，並記錄來源。",
+    "秘密記錄知情者與揭露條件，未符合條件不得透露。",
+    "NPC 行動符合日程、目標、性格、能力、知識與環境。",
+    "玩家不在場時 NPC 仍可行動，重要事件留下時間線。",
+    "關係變化必須有具體事件依據，且可多維度並存。",
+    "NPC 可誤解、偏見、持有錯誤情報及不完整記憶。",
+    "NPC 出場前檢查位置、出現原因、知識來源、當下目標與不受玩家干預時的下一步。"
   ],
-  "source_policy": "NPC 詳細資料待從舊版對話與可靠原著來源逐筆匯入；空陣列不代表世界中沒有 NPC。"
+  "source_policy": "原著 NPC 資料應優先引用舊版人物檔與可靠原著來源；原創 NPC 明確標記 player_custom 或 simulation_original。空陣列不代表世界中沒有 NPC。"
 }
