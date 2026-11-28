@@ -313,3 +313,12 @@
 - 空間關係 validator 新增密碼入口規格；route validator 新增 access_granted 與 evidence relation access_controlled 的對齊測試。導航 edge 總數由 2 增至 4。
 - **CI 驗收完成：** Agent Review Progress #623 PASS、Validate simulation data #307 PASS；40 JSON、162 tests、29 原始物件互動回歸通過；位置證據 9/9、locator 9/9（8/9 直接文本檢視）、spatial relations 10/10、navigation routes 4/4；dry-run PASS。
 - 一般圖 43 nodes、4 edges、0 usable；指定 1991-09-01 時 4 usable edges。入口大廳至大廳 2 分鐘；大廳至葛來分多塔 11 分鐘。這仍是單一入校日局部路線，不是完整城堡地圖。
+
+ 
+## 第二十四輪：PS7 黑湖至葛來分多塔完整入校序列（2026-11-28）
+- 依 PS7 原著第七章完整場景順序，新增五個空間節點：黑湖登船岸邊、地下港口、城堡陰影草地、正門石階、橡木正門；新增 LOC-EV-010 與原著定位 audit。
+- 新增五條空間關係與五條日期限定路線邊，接續既有 Entrance Hall → 新生等候室 → Great Hall → 葛來分多肖像入口 → Gryffindor Tower 路線。全路徑只適用 1991-09-01。
+- 路線時間估計分段 5+2+1+1+1+1+1+10+1 = 23 分鐘；全部標記 simulation_rule，原著只支持先後與地點序列，不提供分鐘數、座標或精確中間路徑。
+- 地點索引 48 nodes、9 edges；新增 relation 後 15 條 spatial relations；route validator 對齊所有 9 條 edges 的來源、方向、年份與估時規則。
+- **CI 驗收完成：** Agent Review Progress #664 PASS、Validate simulation data #326 PASS；40 JSON、164 tests、29 原始物件互動回歸通過；location evidence 10/10、locator audit 10/10（9/10 直接文本檢視）、spatial relations 15/15、route evidence 9/9；dry-run full PS7 arrival route PASS。
+- 一般未指定日期時 0 usable edges；1991-09-01 時 9 usable edges、route_graph_ready=true。這是一段完整入校日場景路線，不是可供全年自由導航的城堡地圖。
