@@ -147,3 +147,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 門禁、封閉、移動樓梯 alignment 未確認均 fail-closed；不推定雙向通行。
 - 新增測試涵蓋最短路徑、方向、未驗證邊、無來源、封閉與門禁。
 - **待 CI 驗收。** 真實圖仍為零邊，無法提供霍格華茲路線或時間；A03 維持 PASS WITH NOTES。
+
+
+## 第十輪：位置證據庫審查（2026-11-28）
+- 新增 9 條逐項 location evidence records，將二手研究者整理的空間線索保留為待原著核對的證據，不寫成 canon adjacency。
+- 所有記錄明確標示 source type、time_scope、verification_status 與 route_usable=false；醫療翼跨年份位置差異不得回填 1991-1992。
+- 導航系統保持零真實邊，直到 primary book locator 或官方來源足以支持每一段路線。
+- 新增 validator 與 4 項測試；CI 驗收待跑。A03 維持 PASS WITH NOTES。
