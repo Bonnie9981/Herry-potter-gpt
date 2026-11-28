@@ -1,6 +1,6 @@
-# Harry Potter GPT — Original ChatGPT Edition / Database Successor
+# Harry Potter GPT — 原版 ChatGPT 純對話版
 
-本專案移植的是**原版 ChatGPT 純對話霍格華茲遊戲**的非網站內容，並升級為 A+B 資料庫架構。不是網站遊戲，也不是提示詞產生器。
+本專案移植舊版 `Bonnie9981/Herry-potter` 中**非網站的原始遊戲規則、世界資料、系統規格、模擬存檔與 QA 資產**，並以 A+B 資料庫架構整理。不是網站遊戲，也不是提示詞產生器。
 
 ## 核心架構：A + B
 
@@ -10,42 +10,32 @@
 - **高自由魔法系統**：天賦 0–100；知識、熟練度、當下表現分開；允許自創咒語與魔藥。
 - **自我反思與紅隊審查**：發現矛盾、分析因果、提出修正、紅隊檢查、重新測試；使用者保留最終決策權。
 
-## 原版可恢復內容
+## 移植狀態
 
-詳見 `docs/ORIGINAL_GPT_RECOVERED_SPEC.md`。目前可恢復的原版系統包含角色狀態、需求、心理、技能、關係、日期、天氣、課表、經濟、任務、事件、線索、生物、植物、魔法、物品互動及跨回合存檔。
+舊版非網站原始檔案已逐檔讀取，**111 個原始檔案已保存至 `original/`**，保留舊版路徑結構與原始內容。逐類差異、排除清單與下一階段工作見：
 
-已恢復的原型地點清單：圖書館、大廳、庭院、移動樓梯廊、魔咒學教室、溫室、交誼廳、黑湖。
+- [舊版 → 新版逐檔移植與差異稽核](docs/FILE_BY_FILE_COMPARISON.md)
+- [原始 ChatGPT 完整主持指令](original/docs/霍格華茲模擬器完整指令.md)
+- [原始系統規格索引](original/global/systems/README.md)
+- [原始 SIM-001 洛夏存檔](original/simulations/SIM-001/README.md)
 
-## 重要：來源完整性
+`original/` 是原始來源保存層；`database/`、`engine/`、`saves/` 是新版 A+B 整理層。兩者不可混稱。新版整理層尚未把所有原始百科、人物、場景和測試全部結構化，因此不能宣稱整個遊戲已完成。
 
-本次能恢復的是舊對話中的設計決策與摘要，**不是原始自訂 GPT Instructions 的逐字匯出**。完整 Instructions、Knowledge 附件、資料表、NPC 詳細名冊、魔法公式及圖書館首事件劇情尚未取得。缺口見 `docs/MIGRATION_GAPS.md`。
-
-不把網站版畫面、HTML/CSS/JS、Three.js、網站引擎整合內容混入原版 GPT。素材盤點見 `docs/ASSET_MIGRATION_AUDIT.md`。
-
-## 目錄
+## 原始資料與新版架構
 
 ```
-database/
-  schema.json
-  world.json
-  npcs.json
-  locations.json
-  magic_system.json
-  simulation_modules.json
-saves/
-  README.md
-  current-game.json
-engine/
-  SIMULATION_RULES.md
-  SELF_REFLECTION.md
-docs/
-  ORIGINAL_GPT_RECOVERED_SPEC.md
-  MIGRATION_GAPS.md
-  ASSET_MIGRATION_AUDIT.md
-tests/
-  roxia_isolated_test_case.json
+original/       舊版非網站內容的原始檔案快照（111 個檔案）
+database/       新版世界資料庫與 schema
+engine/         新版模擬規則與自我反思流程
+saves/          新版遊戲存檔
+tests/          新版隔離測試資料
+docs/           移植規格、缺口與逐檔稽核
 ```
 
-## 不額外消耗 API 的使用方式
+## 網站內容排除
+
+網站 HTML/CSS/JS、Three.js、網站 UI、網站場景與材質、Pages 部署、網站專用 NPC 導演程式、美術交接與網站協作流程均不移植。排除路徑與理由見逐檔稽核報告。
+
+## 使用限制
 
 GPT 直接讀取／使用本 repository 中已提供的資料，不依賴額外付費 API。GitHub 是版本化資料來源；聊天中的遊戲事件不會自動寫回 GitHub，存檔變更必須產生差異並明確保存，不能假裝自動持久化。
