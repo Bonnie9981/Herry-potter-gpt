@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class WorldDataIntegrityTests(unittest.TestCase):
     def test_location_names_are_preserved_and_graph_fields_exist(self):
         data=json.loads((ROOT/"database/locations.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(data["locations"]),8)
+        self.assertGreaterEqual(len(data["locations"]),29)
         ids={x["location_id"] for x in data["locations"]}
         for location in data["locations"]:
             for key in ("parent_id","level","zone_type","connections",
