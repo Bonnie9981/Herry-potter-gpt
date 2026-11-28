@@ -409,6 +409,110 @@
       "locator": "official character fact file; external source",
       "verification_status": "partially_verified",
       "scope": "Oliver 官方人物資料；魁地奇隊長、守門員與競爭性格摘要"
+    },
+    {
+      "source_id": "SRC-SUBJECT-TRANSFIGURATION",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/transfiguration.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "變形學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-CHARMS",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/charms.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "符咒學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-POTIONS",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/potions.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "魔藥學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-HISTORY_OF_MAGIC",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/history-of-magic.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "魔法史 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-DEFENCE_AGAINST_DARK_ARTS",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/defence-against-dark-arts.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "黑魔法防禦術 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-ASTRONOMY",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/astronomy.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "天文學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-HERBOLOGY",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/herbology.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "藥草學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-FLYING",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/flying.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "飛行課 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-ARITHMANCY",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/arithmancy.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "算術占卜學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-MUGGLE_STUDIES",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/muggle-studies.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "麻瓜研究 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-DIVINATION",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/divination.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "算命學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-ANCIENT_RUNES",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/ancient-runes.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "古代神秘文字研究 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-CARE_OF_MAGICAL_CREATURES",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/care-of-magical-creatures.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "奇獸飼育學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
     }
   ],
   "claim_record_template": {
