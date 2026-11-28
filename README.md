@@ -76,7 +76,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #592 PASS、Validate simulation data #291 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 157 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（其中 8/9 已直接檢視原著文本）、空間關係 8/8、導航邊證據 2/2 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 42 nodes、2 條日期限定邊；未提供日期時 0 usable edges，指定 1991-09-01 時 2 usable edges、Entrance Hall → 新生等候室 → Great Hall 共 2 分鐘（模擬估時，非正典耗時）。
+- 最近一次已確認驗證：Agent Review Progress #623 PASS、Validate simulation data #307 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 162 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（其中 8/9 已直接檢視原著文本）、空間關係 10/10、導航邊證據 4/4 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 43 nodes、4 條日期限定邊；未提供日期時 0 usable edges，指定 1991-09-01 時 4 usable edges；Entrance Hall → 新生等候室 → Great Hall 為 2 分鐘，Great Hall → 葛來分多肖像入口 → 葛來分多塔為 11 分鐘（均為模擬估時，非正典耗時；肖像密碼只在該場景確認已提供）。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
