@@ -59,3 +59,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 官方補充資料來源已登錄為 official_supplement，與 book_primary_source 分層；尚未取代原著逐章定位。
 - **A03 結論維持 PASS WITH NOTES：** 參考人物資料層已建立；活躍 NPC 狀態、逐人私人知識／秘密、可信日程、關係事件演變仍待選定 SIM 年代後建立。
 - 新增 source index、fact provenance、relationship endpoint 與 profile-roster consistency tests；待最新 Agent Review Progress CI 驗收。
+
+### NPC 資料庫自動驗收結果（Agent Review Progress #185，2026-11-28）
+- 29 個 JSON 檔驗證通過。
+- 40/40 roster NPC 均找到專案來源文件行號，0 unresolved；這只驗證姓名索引可追溯。
+- 新版 37 tests PASS；原始物件互動 29 tests PASS。
+- 人物 fact records 與 relationship graph 的來源／端點測試通過。
+- A03 維持 PASS WITH NOTES：活躍狀態、私人知識與日程仍未實作，這輪完成的是 reference data layer。
