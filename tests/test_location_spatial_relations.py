@@ -15,7 +15,7 @@ class LocationSpatialRelationsTests(unittest.TestCase):
 
     def test_all_spatial_relations_validate(self):
         self.assertEqual(validate(self.data, self.locations, self.registry), [])
-        self.assertEqual(len(self.data["records"]), 10)
+        self.assertEqual(len(self.data["records"]), 15
 
     def test_later_year_route_clue_keeps_fourth_year_scope(self):
         row = next(x for x in self.data["records"] if x["relation_id"] == "SP-REL-004")
