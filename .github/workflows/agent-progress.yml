@@ -9,6 +9,7 @@ on:
       - "tests/agent_review_matrix.json"
       - "scripts/check_agent_progress.py"
       - "scripts/validate_data.py"
+      - "scripts/build_source_index.py"
       - ".github/workflows/agent-progress.yml"
       - "database/**"
       - "engine/**"
@@ -35,6 +36,8 @@ jobs:
           python-version: "3.12"
       - name: Validate simulation data
         run: python scripts/validate_data.py
+      - name: Build catalogue source-line index
+        run: python scripts/build_source_index.py
       - name: Validate agent registry and progress board
         run: python scripts/check_agent_progress.py
       - name: Run migration and world integrity tests
@@ -54,11 +57,16 @@ jobs:
             echo
             echo "## Current gate"
             grep -E "開局狀態|Agent 審查|獨立 Critic|自動化" .project-internal/AGENT_PROGRESS.md
+            echo
+            echo "## Catalogue source index"
+            python -c 'import json; from pathlib import Path; print(json.loads(Path("build/catalogue-source-index.json").read_text(encoding="utf-8"))["summary"])'
           } > build/agent-progress.txt
-      - name: Upload progress snapshot
+      - name: Upload progress and source-index artifacts
         uses: actions/upload-artifact@v4
         with:
           name: agent-progress-${{ github.run_number }}
-          path: build/agent-progress.txt
+          path: |
+            build/agent-progress.txt
+            build/catalogue-source-index.json
           if-no-files-found: error
           retention-days: 30
