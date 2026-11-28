@@ -124,3 +124,10 @@
 - 新增 13 筆逐科來源登錄；`database/world.json` 與 `database/curriculum/1991-1992.json` 均已掛接。
 - 每週時段、課程順序與具體日期仍為 null；此資料庫不冒充完整 timetable。
 - 新增 lesson catalogue source/teacher/year-gate tests；最新 CI 尚待驗收。
+
+
+## 課程資料庫 CI 驗收（Agent Review Progress #219，2026-11-28）
+- 30 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
+- 新版 40 tests PASS；原始物件互動 29 tests PASS。
+- 13 科目來源、教師 ID、年級門檻與未知課表欄位限制通過測試。
+- 仍無已核實週課表／逐堂課日期／移動耗時，不能宣稱正式排課模擬完成。
