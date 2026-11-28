@@ -196,3 +196,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 密碼門只因 PS7 中 Percy 已向該批新生提供密碼而在該場景授權；不得把此授權複製給其他 NPC、其他日期或其他學院學生。
 - 場景路徑中的 10 分鐘與肖像通過 1 分鐘都是模擬估時，不是 canon time；NPC 仍須有自己的知識與 access state 才能套用。
 - CI #623／#307 PASS：162 tests、29 原始物件回歸；A03 維持 PASS WITH NOTES，沒有自動建立任何 NPC 的當前位置或密碼知識。
+
+ 
+## 第十七輪：PS7 入校場景位置序列（2026-11-28）
+- 新增 1991-09-01 黑湖登船岸邊、地下港口、城堡陰影草地、正門石階、橡木正門五個位置節點與五段移動證據，連接既有入口大廳、等候室、大廳與葛來分多肖像入口。
+- 完整路徑是場景位置序列，不代表每個 NPC 都在同一船、同一時刻或已建立即時位置。名冊仍只是 reference roster。
+- 路線 23 分鐘為 simulator estimate；角色進入葛來分多塔時仍須依場景確認 Percy 提供的密碼，不能把密碼授權複製給其他人。
+- CI #664／#326 PASS：164 tests、29 原始物件回歸；A03 維持 PASS WITH NOTES，尚未生成任何 NPC active state 或 persistent location。
