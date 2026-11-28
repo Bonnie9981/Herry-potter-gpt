@@ -72,3 +72,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新版 38 tests PASS；原始物件互動 29 tests PASS。
 - 核心人物 fact records 擴充至 32 筆，公開關係／職務圖擴充至 13 條邊；12 位核心人物的補充行為證據均綁定來源與時間範圍。
 - A03 維持 PASS WITH NOTES：尚未建立 active NPC state、角色私人日程與可持續演變的動態關係。
+
+## 第三輪：家族網、行為證據與個體知識隔離（2026-11-28）
+- 新增 `database/npc_family_network.json`：建立 34 條有官方補充來源的親屬關係邊，涵蓋 Weasley、Potter／Dursley、Malfoy、Longbottom 家庭；非 roster 親屬標記為 offstage_reference，不會自動成為活躍 NPC。
+- 新增 `database/npc_behavior_reference.json`：9 位核心 NPC 的行為參考摘要逐筆綁定來源與時間範圍；空白目標／恐懼／衝突反應維持 unknown，不把全系列回顧當作 1991 年固定人格。
+- 新增 `database/npc_knowledge_policy.json`：強制知識個體化，要求 acquisition channel、事件／人物／文件來源、取得時間、信心與揭露範圍；秘密、傳聞、推論及玩家行動均有隔離規則。
+- 新增 7 項測試，檢查家族圖端點／來源、roster 與 offstage 狀態、行為主張來源與時間範圍、知識欄位及秘密隔離規則。
+- 本輪只建立 reference graph 與 knowledge policy；尚未替任何 NPC 建立 active knowledge、私密秘密持有人、真實日程或自主決策狀態。CI 尚待本次提交觸發後驗收。
