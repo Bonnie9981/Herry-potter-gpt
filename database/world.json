@@ -27,7 +27,8 @@
     "spells": "spell_catalogue.json",
     "curriculum": "curriculum/1991-1992.json",
     "hogwarts_reference": "hogwarts_reference.json",
-    "lesson_catalogue": "lesson_catalogue_1991-1992.json"
+    "lesson_catalogue": "lesson_catalogue_1991-1992.json",
+    "event_timeline": "world_event_timeline_1991-1992.json"
   },
   "classes": [],
   "items": [],
