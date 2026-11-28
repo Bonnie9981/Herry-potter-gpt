@@ -16,7 +16,10 @@
 10. [1991-1992 NPC 參考人物檔](database/npc_reference_profiles.json)：40 位人物的身份、公開資訊與資料缺口。
 11. [NPC 逐條事實庫](database/npc_fact_records.json)：人物事實、來源與時間範圍。
 12. [NPC 公開關係網](database/npc_relationship_reference.json)：有來源證據的親屬、朋友及職務關係。
-13. [1991-1992 科目資料庫](database/lesson_catalogue_1991-1992.json)：13 門科目的課程範圍、教師、技能、代表性單元與安全限制。
+13. [NPC 家族網](database/npc_family_network.json)：Weasley、Potter／Dursley、Malfoy、Longbottom 的來源可追溯親屬關係；非 roster 親屬標記為場外參考。
+14. [NPC 行為參考](database/npc_behavior_reference.json)：只納入有來源支持的部分行為證據，未知人格欄位保留空白。
+15. [NPC 知識隔離政策](database/npc_knowledge_policy.json)：知識取得來源、時間、信心、秘密揭露與傳聞傳播規則。
+16. [1991-1992 科目資料庫](database/lesson_catalogue_1991-1992.json)：13 門科目的課程範圍、教師、技能、代表性單元與安全限制。
 
 ## 核心架構
 
