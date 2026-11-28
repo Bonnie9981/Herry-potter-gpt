@@ -208,3 +208,11 @@
 - 新增 `engine/NPC_KNOWLEDGE_ENGINE.md` 執行契約與 8 項測試。
 - Agent Review Progress #340 PASS：37 JSON；新版 69 tests PASS；原始物件互動 29 tests PASS；NPC 40/40、catalogue 83/83 source index；mechanics dry-run PASS。Validate simulation data #163 PASS。
 - 限制：尚未自動計算視線、聲音、距離與注意力；上游場景引擎必須提供每位 NPC 的實際 perception list。秘密持有人名單仍未建立。
+
+## 第六輪：NPC 日程解析器（Agent Review Progress #347，2026-11-28）
+- 新增 `scripts/npc_scheduler.py`：僅解析已明確配置且有允許來源狀態的個別日程；空日程或 unverified entry 回傳 unknown，不把「沒排課」當成「有空」。
+- 支援 once／daily／weekly recurrence 與日期例外；只有 schedule entry 明確提供 location_id 才回傳位置。
+- 同優先級時段重疊回傳 conflict，不任意選一項；不支援跨午夜班次，移動可達性仍待 location graph。
+- 新增 `engine/NPC_SCHEDULER.md` 與 8 項測試。
+- Agent Review Progress #347 PASS：37 JSON；新版 77 tests PASS；原始物件互動 29 tests PASS；NPC 40/40、catalogue 83/83 source index；mechanics dry-run PASS。Validate simulation data #165 PASS。
+- 因 40 位 NPC 的個人 schedule 仍是空陣列，這個解析器目前只驗證排程機制，沒有生成任何人的虛構課表。
