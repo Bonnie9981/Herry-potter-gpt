@@ -157,3 +157,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 測試曾先後抓到 fixture 缺少 acquisition_channel，以及秘密測試意外提供 source_event_id 而不再是 source-free case；均已依測試目的修正。
 - Agent Review Progress #275 PASS：33 JSON files；新版 50 tests；原始物件互動 29 tests；NPC 40/40、catalogue 83/83 source locators；mechanics dry-run PASS。
 - **紅隊判定：知識欄位驗證風險降低，但 RT-A09-01 尚未解除。** active NPC states、秘密持有人名單、角色實際日程、離屏決策及長時間世界推進仍未實作。
+
+## 第十輪：第一學年事件時間線紅隊檢查（2026-11-28）
+- 時間線以第一集 17 章為定位依據，新增 14 個事件節點；章節順序與日期精度分開保存。
+- 只有 7/31、9/1、10/31、12/25 使用已知日期；其他事件不猜測具體日期，order 只表示敘事順序。
+- 場景名稱新增至 location index，但 spatial group 只表示來源分類，connections、level、travel time 仍未知。
+- 參與者不等於所有目擊者；事件資料不自動生成 NPC knowledge。知情者需透過事件目擊與傳播機制另行建立。
+- 新增 4 項時間線測試；等待 CI 驗收。
+- RT-A09-02 仍未解除：地點名稱與場景識別不等於可計算的移動圖。
