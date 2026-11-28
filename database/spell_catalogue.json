@@ -10,7 +10,8 @@
       "effect": "召喚既存目標物至施法者附近",
       "tags": [
         "summoning",
-        "object-control"
+        "object-control",
+        "movement"
       ],
       "category": "charms",
       "limits": [
@@ -18,7 +19,8 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-SPELL-MOVEMENT"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -127,13 +129,17 @@
       "tags": [
         "healing"
       ],
-      "category": "charms",
+      "category": [
+        "charms",
+        "healing"
+      ],
       "limits": [
         "不等於處理重傷或複雜骨折"
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-SPELL-HEALING"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -292,15 +298,20 @@
       "name": "Reparo",
       "effect": "修復物件",
       "tags": [
-        "repair"
+        "repair",
+        "healing"
       ],
-      "category": "charms",
+      "category": [
+        "charms",
+        "healing"
+      ],
       "limits": [
         "嚴重損壞或特殊物件可能有限制"
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-SPELL-HEALING"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -390,7 +401,8 @@
       "effect": "使物件漂浮並可操控",
       "tags": [
         "levitation",
-        "object-control"
+        "object-control",
+        "movement"
       ],
       "category": "charms",
       "limits": [
@@ -398,7 +410,8 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-SPELL-MOVEMENT"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -901,7 +914,8 @@
       ],
       "category": "healing",
       "limits": [
-        "不保證治癒昏迷原因；另見 Ennervate 拼法"
+        "不保證治癒昏迷原因；另見 Ennervate 拼法",
+        "原始索引同時列出 Rennervate / Ennervate 拼法，需依原著譯本核對。"
       ],
       "counterspell": null,
       "source_ids": [
@@ -909,7 +923,10 @@
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached.",
+      "aliases": [
+        "Ennervate"
+      ]
     },
     {
       "spell_id": "vulnera-sanentur",
