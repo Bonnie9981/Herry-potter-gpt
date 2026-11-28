@@ -176,3 +176,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - Undated authorial supplement 會保留時間不確定標籤，不會直接成為 NPC 的當前位置或記憶。
 - Resolver 不會建立 NPC current location、perception evidence 或 movement event；上游仍需真實 active state、移動與幾何／聲學證據。
 - Agent Review Progress #543、Validate simulation data #265 PASS；145 tests、29 原始物件回歸；dry-run 確認 1991–1992 spatial evidence scope 不洩漏後續年份資料。A03 維持 PASS WITH NOTES。
+
+ 
+## 第十四輪：日期限定路線與場景位置輸入（2026-11-28）
+- 新增 PS7 入校場景兩段有向路線，僅適用 1991-09-01；模擬器可在該場景將玩家從 Entrance Hall 導入 Great Hall。
+- 路線每段 1 分鐘是 simulation_rule 估時，不是正典耗時；導航必須提供精確日期，不能把它延伸成全年通道。
+- dry-run 驗證 1991-09-01 可走、1991-09-02 不可用；沒有因此建立 NPC 當前位置或觀察者清單。
+- CI #576／#282 PASS：150 tests、29 原始物件回歸；A03 維持 PASS WITH NOTES，NPC live state／個人日程／幾何感知仍未完成。
