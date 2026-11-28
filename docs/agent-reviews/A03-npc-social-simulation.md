@@ -169,3 +169,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新增四個空間節點與 8 條時間化 spatial relations，但這些不會自動生成 NPC current_state.location_id 或觀察者名單。
 - 場景感知上游仍須提供明確的逐 NPC sight/hearing evidence；目前沒有幾何、遮蔽、注意力及活動位置模擬，不能讓 NPC 自動「看見」同場事件。
 - Agent Review Progress #520、Validate simulation data #252 PASS；139 tests、29 原始物件回歸通過；42 nodes、8 spatial relations、0 navigation edges。A03 維持 PASS WITH NOTES；沒有將後續學年位置回填到 1991–1992。
+
+ 
+## 第十三輪：NPC 場景前的學年空間證據查詢（2026-11-28）
+- 新增 school-year-aware spatial resolver，場景敘事可按模擬年份查詢可用空間證據；不得把 1994–1995 的入口大廳路徑當成 1991–1992 NPC 的已知環境。
+- Undated authorial supplement 會保留時間不確定標籤，不會直接成為 NPC 的當前位置或記憶。
+- Resolver 不會建立 NPC current location、perception evidence 或 movement event；上游仍需真實 active state、移動與幾何／聲學證據。
+- A03 維持 PASS WITH NOTES。
