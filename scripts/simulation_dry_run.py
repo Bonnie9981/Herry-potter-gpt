@@ -11,9 +11,11 @@ try:
         validate_action, validate_event_log, validate_inventory, validate_npc_record,
     )
     from .world_clock import build_action_record
+    from .location_spatial_resolver import resolve_spatial_relations
 except ImportError:  # direct execution: python scripts/simulation_dry_run.py
     from state_integrity import validate_action, validate_event_log, validate_inventory, validate_npc_record
     from world_clock import build_action_record
+    from location_spatial_resolver import resolve_spatial_relations
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -30,6 +32,17 @@ def run_dry_run() -> dict:
         "date": "1991-09-01", "weekday": "Sunday", "school_year": "1991-1992",
         "time": "08:00", "time_segment": "morning",
     })
+
+    spatial_data = json.loads((ROOT / "database" / "location_spatial_relations.json").read_text(encoding="utf-8"))
+    spatial_context = resolve_spatial_relations(spatial_data, save["world_clock"]["school_year"])
+    spatial_ids = {item["relation"]["relation_id"] for item in spatial_context["relations"]}
+    expected_spatial_ids = {"SP-REL-001", "SP-REL-002", "SP-REL-003"}
+    if not expected_spatial_ids.issubset(spatial_ids):
+        raise AssertionError("1991-1992 spatial evidence is missing expected first-year scene relations")
+    if {"SP-REL-004", "SP-REL-005", "SP-REL-007", "SP-REL-008"} & spatial_ids:
+        raise AssertionError("later-year spatial evidence leaked into the 1991-1992 dry-run")
+    if spatial_context["navigation_edges_created"] != 0:
+        raise AssertionError("spatial evidence resolver must never create navigation edges")
 
     event_id = "EVT-DRYRUN-001"
     action = build_action_record(
@@ -102,6 +115,9 @@ def run_dry_run() -> dict:
         "npc_count": len(restored["npc_states"]),
         "inventory_count": len(restored["inventory"]),
         "save_round_trip": "PASS",
+        "spatial_evidence_scope": "1991-1992; PASS",
+        "spatial_relations_loaded": len(spatial_context["relations"]),
+        "navigation_edges_created_by_resolver": spatial_context["navigation_edges_created"],
         "scope": "mechanics-only; synthetic locations and entities; no canon claims",
     }
 
