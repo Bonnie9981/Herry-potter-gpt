@@ -16,7 +16,7 @@ def validate_npc_record(npc: dict) -> list[str]:
                 errors.append(f"{npc_id}.{group}[{index}] must be a structured object")
                 continue
             kind=item.get("knowledge_type","unknown")
-            if kind in KNOWN_KINDS and not any(item.get(k) for k in ("source_id","source_person_id","source_event_id")):
+            if item.get("claim") and kind != "unknown" and not any(item.get(k) for k in ("source_id","source_person_id","source_event_id")):
                 errors.append(f"{npc_id}.{group}[{index}] has no knowledge provenance")
             if kind=="inferred" and not item.get("inference_basis"):
                 errors.append(f"{npc_id}.{group}[{index}] inference has no basis")
