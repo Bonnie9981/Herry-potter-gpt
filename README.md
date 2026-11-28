@@ -35,6 +35,8 @@
 28. [空間關係資料庫](database/location_spatial_relations.json)：8 條有來源的場景移動／空間關係，含適用學年；不含虛構座標、耗時，也不自動授權導航。
 29. [空間關係解析契約](engine/LOCATION_SPATIAL_RELATIONS.md)：依模擬學年過濾原著空間證據，不把場景移動直接變成可走路線。
 30. [導航邊驗證器](scripts/validate_location_routes.py)：驗證每條實際路線都對齊原著空間關係、適用學年與模擬估時規則。
+31. [1991-09-01 開場場景時間線](database/scene_timeline_1991-09-01.json)：PS7 八個依序事件，記錄入校、分院、晚宴與葛來分多塔抵達；不建立 live state。
+32. [開場場景與知識橋接契約](engine/OPENING_SCENE_TIMELINE.md)：把 Percy 對 Harry 的一對一報告交給 NPC 知識引擎，並保留 hearsay 與非持久狀態邊界。
 
 ## 核心架構
 
@@ -76,7 +78,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #664 PASS、Validate simulation data #326 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 164 tests PASS、原始物件互動 29 tests PASS；位置證據 10/10、原著章節 audit 10/10（其中 9/10 已直接檢視原著文本）、空間關係 15/15、導航邊證據 9/9 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 48 nodes、9 條日期限定邊；未提供日期時 0 usable edges，指定 1991-09-01 時 9 usable edges；黑湖登船岸邊 → 地下港口 → 城堡正門 → 入口大廳 → 新生等候室 → 大廳 → 葛來分多肖像入口 → 葛來分多塔完整路徑估時 23 分鐘；其中 Entrance Hall → Great Hall 為 2 分鐘，Great Hall → 葛來分多塔為 11 分鐘（均為模擬估時，非正典耗時；肖像密碼只在該場景確認已提供）。
+- 最近一次已確認驗證：Agent Review Progress #694 PASS、Validate simulation data #343 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 178 tests PASS、原始物件互動 29 tests PASS；位置證據 10/10、原著章節 audit 10/10（其中 9/10 已直接檢視原著文本）、空間關係 15/15、導航邊證據 9/9 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 48 nodes、9 條日期限定邊；未提供日期時 0 usable edges，指定 1991-09-01 時 9 usable edges；黑湖登船岸邊 → 地下港口 → 城堡正門 → 入口大廳 → 新生等候室 → 大廳 → 葛來分多肖像入口 → 葛來分多塔完整路徑估時 23 分鐘；其中 Entrance Hall → Great Hall 為 2 分鐘，Great Hall → 葛來分多塔為 11 分鐘（均為模擬估時，非正典耗時；肖像密碼只在該場景確認已提供）。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
