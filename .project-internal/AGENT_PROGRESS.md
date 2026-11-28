@@ -184,3 +184,11 @@
 - Agent Review Progress #309 PASS：34 JSON；新版 54 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40；catalogue source index 83/83；isolated mechanics dry-run PASS。
 - Validate simulation data #151 PASS。
 - 仍未解：完整日曆／課表、精確城堡路線、NPC active states、秘密持有人清單及完整離屏自主決策。
+
+## 第四輪：NPC 狀態種子、知識基線與日常節奏框架（2026-11-28）
+- 新增 `database/npc_state_bootstrap_1991-1992.json`：為 40 位 roster 人物建立可追溯的初始狀態種子，僅包含自我身分／職務／學院／年級認知；位置、活動、情緒、目標、記憶、關係與個人課表均保持 unknown／空值。
+- 明確標記 `reference_seed_not_live_simulation`，不冒稱已建立可玩的 active NPC；scenario start 仍須由實際 SIM 開局設定。
+- 新增 `database/npc_knowledge_matrix_1991-1992.json`：40 位 NPC 的 self-only knowledge matrix；跨 NPC 知識授權 0、劇情秘密授權 0。其他資訊只能透過遊戲事件、目擊、對話或文件閱讀逐筆取得。
+- 新增 `database/npc_daily_routine_framework.json`：學生／教職員通用活動階段；所有未知鐘點保持 null，不把粉絲推定課表當作正典。
+- world.json 與 npcs.json 已掛接三份資料；新增 `tests/test_npc_bootstrap.py`，驗證 roster 覆蓋、知識來源、無虛構位置／課表、無跨 NPC 知識，以及每筆種子可通過 runtime NPC validator。
+- CI 待本輪提交觸發後驗收。
