@@ -63,9 +63,6 @@ def main() -> int:
     locations = safe_read("database/locations.json").get("locations", [])
     location_ids = {item.get("location_id") for item in locations}
     for i, item in enumerate(locations):
-        for source_id in item.get("source_ids", []):
-            if source_id not in source_ids:
-                errors.append(f"locations[{i}] references unknown source_id {source_id}")
         for field in ("parent_id", "level", "zone_type", "connections",
                       "travel_time_estimate_minutes", "access_rules", "source_ids"):
             if field not in item:
@@ -85,6 +82,11 @@ def main() -> int:
         source_path = source.get("path")
         if source_path and not (ROOT / source_path).is_file():
             errors.append(f"source_registry records[{i}] path does not resolve: {source_path}")
+
+    for i, item in enumerate(locations):
+        for source_id in item.get("source_ids", []):
+            if source_id not in source_ids:
+                errors.append(f"locations[{i}] references unknown source_id {source_id}")
 
     for catalogue_name, id_field, collection in (
         ("database/spell_catalogue.json", "spell_id", "spells"),
