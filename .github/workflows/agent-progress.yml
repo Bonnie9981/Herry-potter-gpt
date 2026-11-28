@@ -17,7 +17,8 @@ on:
       - "scripts/scene_perception.py"
       - "scripts/npc_action_planner.py"
       - "scripts/location_navigation.py"
-      - "scripts/audit_location_graph.py"\n      - "scripts/validate_location_evidence.py"
+      - "scripts/audit_location_graph.py"
+      - "scripts/validate_location_evidence.py"
       - "engine/LOCATION_NAVIGATION.md"
       - "tests/**"
       - ".github/workflows/agent-progress.yml"
@@ -46,7 +47,11 @@ jobs:
           python-version: "3.12"
       - name: Validate simulation data
         run: python scripts/validate_data.py
-      - name: Audit location graph\n        run: python scripts/audit_location_graph.py\n      - name: Validate location evidence\n        run: python scripts/validate_location_evidence.py\n      - name: Build catalogue source-line index
+      - name: Audit location graph
+        run: python scripts/audit_location_graph.py
+      - name: Validate location evidence
+        run: python scripts/validate_location_evidence.py
+      - name: Build catalogue source-line index
         run: python scripts/build_source_index.py
       - name: Build NPC roster source-line index
         run: python scripts/build_npc_reference_index.py
