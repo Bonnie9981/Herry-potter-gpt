@@ -229,3 +229,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - Agent Review Progress #391 PASS：37 JSON、107 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #186 PASS。
 - 16 項 planner tests 通過；未授權的目標／來源／前置條件不能驅動行動，planner 為 read-only，並以衝突狀態處理平手。
 - **開局維持 BLOCKED。** RT-A09-01、RT-A09-02、RT-A09-04 仍未解除；目前仍無可供真實 NPC 使用的完整目標、個人日程與位置狀態。
+
+
+## 第十六輪：地點導航引擎獨立紅隊檢查（2026-11-28）
+- 新增有向加權路線解析，路徑時間僅來自明確 edge duration；不推定反向通行。
+- 每條可用 edge 均需 provenance ID；canon-confirmed／verified 還應由可追溯原著／官方來源支持。simulation_rule 明確不是 canon map evidence。
+- 任何未驗證邊、無來源邊、門禁未確認、封閉通道、移動樓梯未對齊均不可使用。
+- 真實資料盤點結果：38 個地點、7 個 spatial groups、0 條 connections。當前地圖沒有可計算路線，故 route engine 只能通過合成圖測試。
+- **待 CI 驗收；開局維持 BLOCKED。** RT-A09-02（可計算且有證據的地圖）未解除；RT-A09-04 端到端移動仍未解除。
