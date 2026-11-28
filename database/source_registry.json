@@ -87,11 +87,11 @@
     },
     {
       "source_id": "SRC-LOCATION-RECOVERY",
-      "source_type": "original_project_instruction",
-      "path": "database/locations.json",
-      "locator": "source field and each location record",
+      "source_type": "conversation_recovery",
+      "path": null,
+      "locator": "Recovered conversation dated 2026-11-25 15:01 UTC; original conversation content is not included in repository",
       "verification_status": "partially_verified",
-      "scope": "八個地點名稱來自對話摘要，非原始 GPT 匯出逐字稿"
+      "scope": "八個地點名稱的對話摘要來源；非原始 GPT 匯出逐字稿"
     },
     {
       "source_id": "SRC-HOGWARTS-STAFF-1991",
