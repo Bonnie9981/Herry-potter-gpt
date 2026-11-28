@@ -1259,7 +1259,28 @@
       "parent_id": null,
       "level": null,
       "zone_type": "shore",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-005",
+          "target_id": "underground_harbour",
+          "traversal_type": "boat_path",
+          "duration_minutes": 5,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-011",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "五分鐘為船隊橫越黑湖、穿過懸崖開口與隧道的粗略模擬估時；原著未提供分鐘數。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
@@ -1287,7 +1308,28 @@
       "parent_id": null,
       "level": null,
       "zone_type": "underground_harbour",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-006",
+          "target_id": "castle_shadow_grass",
+          "traversal_type": "passage",
+          "duration_minutes": 2,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-012",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "兩分鐘為攀爬岩石通道並抵達城堡陰影下草地的模擬估時；原著未提供分鐘數。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
@@ -1315,7 +1357,28 @@
       "parent_id": null,
       "level": null,
       "zone_type": "grass_area",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-007",
+          "target_id": "castle_front_steps",
+          "traversal_type": "outdoor_path",
+          "duration_minutes": 1,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-013",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "一分鐘為草地至石階的短距離模擬估時；原著未提供分鐘數。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
@@ -1343,7 +1406,28 @@
       "parent_id": null,
       "level": null,
       "zone_type": "stairway",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-008",
+          "target_id": "castle_oak_front_door",
+          "traversal_type": "staircase",
+          "duration_minutes": 1,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-014",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "一分鐘為上行石階至橡木正門的模擬估時；原著未提供分鐘數。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
@@ -1371,7 +1455,28 @@
       "parent_id": null,
       "level": null,
       "zone_type": "doorway",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-009",
+          "target_id": "entrance_hall",
+          "traversal_type": "door",
+          "duration_minutes": 1,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-015",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "一分鐘為進入橡木正門並走進入口大廳的模擬估時；原著未提供分鐘數。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
