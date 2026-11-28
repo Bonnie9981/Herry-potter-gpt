@@ -65,7 +65,12 @@ def main() -> int:
                 path = source_paths.get(source_id)
                 if path and path not in paths:
                     paths.append(path)
-            hits = locate(entry.get("name", ""), paths)
+            names = [entry.get("name", "")] + entry.get("source_aliases", [])
+            hits = []
+            for source_name in names:
+                hits.extend(locate(source_name, paths))
+            # Keep one hit per file/line when aliases overlap.
+            hits = list({(hit["path"], hit["line"]): hit for hit in hits}.values())
             rows.append({
                 id_field: entry.get(id_field),
                 "name": entry.get("name"),
