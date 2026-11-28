@@ -19,8 +19,8 @@ class NPCActionPlannerTests(unittest.TestCase):
             "action_id": "act-1", "action_type": "study",
             "goal": "finish assigned essay", "duration_minutes": 20,
             "schedule_id": "sched-1", "location_id": "library",
-            "preconditions": [{"condition": "essay materials available", "status": "satisfied"}],
-            "required_knowledge": [], "priority": 1,
+            "preconditions": [{"condition": "essay materials available", "status": "satisfied", "evidence_id": "EV-1"}],
+            "required_knowledge": [], "priority": 1, "source_status": "simulation_rule",
         }
 
     def test_plans_action_grounded_in_goal_and_schedule(self):
@@ -43,6 +43,21 @@ class NPCActionPlannerTests(unittest.TestCase):
         action = dict(self.action, schedule_id="other")
         result = plan_npc_action(self.npc, "1991-09-02T09:20:00", self.schedule, [action])
         self.assertEqual(result["blocked_candidates"][0]["reason"], "schedule_binding_mismatch")
+
+    def test_untrusted_action_source_is_rejected(self):
+        action = dict(self.action, source_status="unverified")
+        result = plan_npc_action(self.npc, "1991-09-02T09:20:00", self.schedule, [action])
+        self.assertEqual(result["blocked_candidates"][0]["reason"], "action_source_status_not_trusted")
+
+    def test_verified_action_requires_source_ids(self):
+        action = dict(self.action, source_status="verified")
+        result = plan_npc_action(self.npc, "1991-09-02T09:20:00", self.schedule, [action])
+        self.assertEqual(result["blocked_candidates"][0]["reason"], "verified_action_missing_source_ids")
+
+    def test_satisfied_precondition_requires_evidence_reference(self):
+        action = dict(self.action, preconditions=[{"condition": "permission", "status": "satisfied"}])
+        result = plan_npc_action(self.npc, "1991-09-02T09:20:00", self.schedule, [action])
+        self.assertEqual(result["blocked_candidates"][0]["reason"], "precondition_missing_evidence_reference")
 
     def test_candidate_cannot_invent_goal(self):
         action = dict(self.action, goal="secretly become headmaster")
