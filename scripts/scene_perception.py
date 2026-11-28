@@ -35,6 +35,16 @@ def _claim_is_perceived(claim: dict) -> tuple[bool, str]:
         if claim.get("sound_obstruction") is not False:
             return False, "sound_obstruction_not_ruled_out"
 
+    confidence = claim.get("confidence")
+    if confidence is not None and (
+        isinstance(confidence, bool)
+        or not isinstance(confidence, (int, float))
+        or not 0 <= confidence <= 1
+    ):
+        return False, "invalid_confidence"
+    if claim.get("is_secret") and not claim.get("disclosure_conditions"):
+        return False, "secret_disclosure_conditions_missing"
+
     return True, "perception_conditions_explicitly_satisfied"
 
 
