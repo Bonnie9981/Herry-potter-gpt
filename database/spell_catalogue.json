@@ -164,15 +164,20 @@
       "name": "Finite Incantatem",
       "effect": "終止部分魔法效果",
       "tags": [
-        "counter"
+        "counter",
+        "defence"
       ],
-      "category": "charms",
+      "category": [
+        "charms",
+        "defence"
+      ],
       "limits": [
-        "非萬能反咒"
+        "非所有魔法都能解除"
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-SPELL-DEFENCE"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -241,18 +246,22 @@
     {
       "spell_id": "muffliato",
       "name": "Muffliato",
-      "effect": "以嗡鳴干擾周遭聽覺",
+      "effect": "以嗡鳴干擾周遭聽覺，避免被竊聽",
       "tags": [
         "concealment",
         "hearing"
       ],
-      "category": "charms",
+      "category": [
+        "charms",
+        "defence"
+      ],
       "limits": [
-        "用於阻隔竊聽"
+        "效果與範圍依情境"
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-SPELL-DEFENCE"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
