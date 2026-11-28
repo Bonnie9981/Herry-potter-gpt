@@ -1,0 +1,29 @@
+{
+  "save_id": "main",
+  "save_version": "1.0.0",
+  "created_at": null,
+  "updated_at": null,
+  "player": {
+    "name": null,
+    "pronouns": null,
+    "house": null,
+    "year": null,
+    "attributes": {},
+    "location_id": null,
+    "condition": "not_started"
+  },
+  "world_clock": {
+    "date": null,
+    "time": null,
+    "weekday": null,
+    "term": null
+  },
+  "inventory": [],
+  "class_progress": [],
+  "relationships": [],
+  "quest_flags": {},
+  "event_log": [],
+  "pending_changes": [],
+  "continuity_notes": [],
+  "status": "not_started"
+}
