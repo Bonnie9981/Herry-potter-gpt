@@ -251,5 +251,5 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 逐條為 9 筆位置證據建立候選章節定位：PS7、PS8、GOF17、GOF21、CS13、OP32；另引用 Rowling 官方 Hufflepuff common-room 補充資料。
 - 紅隊修正範圍：PS8 的 142 階梯段落不能證明入口大廳至魔藥學教室的特定門與路徑；GOF17 的後方小前室不應自動等同 PS7 的新生等候室；史萊哲林交誼廳連通沒有找到原著定位；醫療翼 1992–93／1995–96 線索不可回填 1991–92。
 - 章節定位目前是「候選 locator」，不是已獨立逐字核對原著文本。所有 audit row 強制 primary_text_checked=false、route_authorized=false；二手索引找到章節不會自動變成 verified canon 或路線邊。
-- 新增 locator audit validator 與 6 項測試，檢查九筆覆蓋、來源型別、時間適用性、無定位項及路線授權閘門；CI 已納入執行，等待實際結果。
+- 新增 locator audit validator 與 6 項測試，檢查九筆覆蓋、來源型別、時間適用性、無定位項及路線授權閘門。Agent Review Progress #468 PASS、Validate simulation data #226 PASS；39 JSON、131 tests、29 原始物件回歸通過；locator audit 9/9 通過。
 - **紅隊裁決：RT-A09-02 仍為 P1，開局維持 BLOCKED。** 章節定位稽核改善來源追溯，但 38 個節點仍為 0 條路線邊；完整逐字核對與可計算地圖尚未完成。
