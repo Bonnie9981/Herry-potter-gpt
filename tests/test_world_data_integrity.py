@@ -16,7 +16,14 @@ class WorldDataIntegrityTests(unittest.TestCase):
             for edge in location["connections"]:
                 target=edge if isinstance(edge,str) else edge["target_id"]
                 self.assertIn(target,ids)
-        # No fabricated measurements: current recovered locations remain unknown.
+        # Grouping follows source document sections; it is not a route or floor map.
+        groups=data["spatial_groups"]
+        self.assertIn("castle_public_spaces",groups)
+        self.assertIn("hogwarts_grounds",groups)
+        self.assertTrue(all(x["spatial_group_id"] in groups for x in data["locations"]))
+        recovered=next(x for x in data["locations"] if x["location_id"]=="common_room")
+        self.assertEqual(recovered["spatial_group_id"],"recovered_unclassified")
+        self.assertTrue(all(x["connections"]==[] for x in data["locations"]))
         self.assertTrue(all(x["travel_time_estimate_minutes"] is None for x in data["locations"]))
     def test_npc_template_has_provenance_templates(self):
         data=json.loads((ROOT/"database/entity_templates.json").read_text(encoding="utf-8"))
