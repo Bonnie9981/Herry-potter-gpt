@@ -51,3 +51,12 @@
 - 將 Cure for Boils 連結到 Snape 的一年級實作課（PS8）；Draught of Living Death 僅列為 Snape 的理論講解案例，不誤標為學生實作。
 - lesson_catalogue 的課堂 evidence 保留日期精度：PS10 可定位到萬聖節，PS8 只定位到開學第一週、日期未知；兩者均不補精確上課時間。
 - 新增測試檢查課程—咒語／魔藥 ID、教師與原著來源交叉引用。
+
+ 
+### 第二批咒語原著定位（2026-11-28）
+- **Expelliarmus：** CoS11《The Dueling Club》直接示範 Snape 繳械 Lockhart；Harry 之後也用來繳械 Malfoy。
+- **Tarantallegra：** CoS11 直接描寫 Harry 的雙腿不受控制地跳動。
+- **Finite Incantatem：** CoS11 直接描寫 Snape 解除 Tarantallegra 的效果；仍不宣稱是萬能反咒。
+- **Lumos：** CoS16 直接描寫 Harry 在黑暗通道中點亮魔杖。
+- 咒語目錄目前 6/62 條具原著章節定位；魔藥目錄 2/21 條具原著章節定位。每筆定位均附線上檢視本限制，不填版本頁碼。
+- CI Agent Review Progress #737、Validate simulation data #365 PASS；41 JSON、184 tests、29 原始物件回歸通過。A05 仍 FAIL，未核對項目不可臨場補造效果或配方。
