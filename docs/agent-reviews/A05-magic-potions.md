@@ -41,3 +41,6 @@
 - **Draught of Living Death：** PS8 只明示 powdered root of asphodel 與 infusion of wormwood 的關係；條目只記兩項已命名成分，不補成完整配方。
 - 新增 primary source locator 與 inspection note；potion_system 新增 partial_recipe_contract，將已知材料、觀察操作、順序限制與完整步驟分開。
 - **仍 FAIL：** 其餘大部分咒語／魔藥仍缺原著章節定位；上述兩種魔藥仍不是完整配方，不能用於宣稱已完成百科。
+
+- Agent Review Progress #715、Validate simulation data #353 PASS；41 JSON、183 tests、29 原始物件互動回歸通過；spell/potion primary locator tests PASS。
+- 目前只有 Alohomora、Wingardium Leviosa、Cure for Boils、Draught of Living Death 四筆有原著章節定位；其餘 62/21 部分目錄仍待逐項核對，完整配方仍未恢復。A05 維持 FAIL。
