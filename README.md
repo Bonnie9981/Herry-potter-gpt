@@ -29,11 +29,12 @@
 22. [NPC 日程解析器](engine/NPC_SCHEDULER.md)：解析已來源化的個別日程，處理例外與衝突；未知時不推測角色位置。
 23. [場景感知解析器](engine/SCENE_PERCEPTION.md)：僅根據逐 NPC 明確視聽證據授予觀察；未知視線、遮蔽、注意力或聲音條件一律 fail-closed。
 24. [NPC 行動規劃器](engine/NPC_ACTION_PLANNER.md)：只從明確目標、已解析日程與有證據的前置條件選擇行動，不自行創造意圖或執行狀態變更。
-25. [地點導航與路線解析](engine/LOCATION_NAVIGATION.md)：以來源化有向邊查找最短時間路線；未知、未授權或未對齊的通道不會被當成可通行。
+25. [地點導航與路線解析](engine/LOCATION_NAVIGATION.md)：以來源化有向邊查找最短時間路線；日期限定邊須提供日期，且每條邊必須對齊空間證據與估時來源。
 26. [地點證據紀錄](database/location_evidence_records.json)：逐條保存位置關係線索、來源與時間範圍；二手地圖重建不會自動成為正典路線。
 27. [位置原著章節定位稽核](database/location_primary_locator_audit.json)：9 條線索逐項追查章節，8 條已直接檢視原著文本；保留後續年份旁證、作者補充與未解推論。
 28. [空間關係資料庫](database/location_spatial_relations.json)：8 條有來源的場景移動／空間關係，含適用學年；不含虛構座標、耗時，也不自動授權導航。
 29. [空間關係解析契約](engine/LOCATION_SPATIAL_RELATIONS.md)：依模擬學年過濾原著空間證據，不把場景移動直接變成可走路線。
+30. [導航邊驗證器](scripts/validate_location_routes.py)：驗證每條實際路線都對齊原著空間關係、適用學年與模擬估時規則。
 
 ## 核心架構
 
