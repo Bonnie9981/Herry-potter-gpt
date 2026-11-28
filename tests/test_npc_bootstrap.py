@@ -8,6 +8,8 @@ DB = ROOT / "database"
 def read(name):
     return json.loads((DB / name).read_text(encoding="utf-8"))
 
+from scripts.state_integrity import validate_npc_record
+
 class NPCBootstrapTests(unittest.TestCase):
     def test_bootstrap_covers_roster_without_claiming_live_states(self):
         roster = read("rosters/1991-1992.json")
@@ -58,6 +60,11 @@ class NPCBootstrapTests(unittest.TestCase):
             actual = {x["knowledge_id"] for x in row["seed_knowledge"]}
             self.assertEqual(actual, expected)
             self.assertIn("plot_secrets", row["blocked_by_default"])
+
+    def test_each_seeded_record_passes_runtime_npc_integrity_contract(self):
+        data = read("npc_state_bootstrap_1991-1992.json")
+        for npc in data["records"]:
+            self.assertEqual(validate_npc_record(npc), [], npc["npc_id"])
 
     def test_daily_routine_framework_never_invents_clock_times(self):
         data = read("npc_daily_routine_framework.json")
