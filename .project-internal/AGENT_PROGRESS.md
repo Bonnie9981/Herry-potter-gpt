@@ -117,3 +117,10 @@
 - 新版 38 tests PASS；原始物件互動 29 tests PASS。
 - 人物事實庫 32 claims、公開關係／職務圖 13 edges；12 位核心人物的 supplemental evidence 均有來源與時間範圍。
 - 本次只驗收參考資料完整性，不表示建立 active NPC state 或完整 NPC autonomy。
+
+
+## 課程資料庫擴充（2026-11-28）
+- 新增 `database/lesson_catalogue_1991-1992.json`：13 門科目，8 門一年級基礎／必修，5 門三年級起選修；含科目範圍、教師、年級門檻、代表性單元、技能、評量與安全限制。
+- 新增 13 筆逐科來源登錄；`database/world.json` 與 `database/curriculum/1991-1992.json` 均已掛接。
+- 每週時段、課程順序與具體日期仍為 null；此資料庫不冒充完整 timetable。
+- 新增 lesson catalogue source/teacher/year-gate tests；最新 CI 尚待驗收。
