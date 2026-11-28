@@ -1,0 +1,27 @@
+{
+  "world_id": "hogwarts-chat-simulation",
+  "setting_version": "unconfirmed",
+  "canon_policy": "原著設定與使用者確認的 AU／自訂設定分開保存；未核對資料不得標記為 canon。",
+  "calendar": {
+    "date": null,
+    "weekday": null,
+    "term": null,
+    "school_year": null
+  },
+  "time": {
+    "hour": null,
+    "minute": null,
+    "time_segment": null
+  },
+  "locations": [],
+  "classes": [],
+  "items": [],
+  "events": [],
+  "rules": [],
+  "source_registry": [],
+  "open_questions": [
+    "待匯入最初 GPT 版本已確認的世界觀、時間與遊戲規則。",
+    "待確認故事起始年代、玩家入學年級與原著／AU 邊界。",
+    "待補齊地點、課程、物品、事件的來源與核對狀態。"
+  ]
+}
