@@ -60,7 +60,7 @@ def main() -> int:
     errors = validate(data, locations, registry)
     print(f"Validated {len(data.get('records', []))} source-backed spatial relations.")
     if errors:
-        print("\\n".join(errors))
+        print(chr(10).join(errors))
         return 1
     print("All relations preserve source provenance, year scope, unknown geometry and no-route authorization.")
     return 0
