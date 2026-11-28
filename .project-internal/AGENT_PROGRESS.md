@@ -10,21 +10,21 @@
 ## 總狀態
 - 階段：Phase 0 — 建立獨立審查流程
 - 開局狀態：BLOCKED（暫不開始遊戲）
-- Agent 審查：尚未執行；目前完成角色、範圍與交付格式定義
+- Agent 審查：首輪已執行 4/8（A01、A02、A03、A07）；四份報告均 FAIL，已建立具體缺陷與修正方向
 - 獨立 Critic：尚未執行
-- 自動化：本分支新增 CI，待 PR / workflow 實際執行
+- 自動化：Workflow 已加入 PR；尚未取得 Actions 執行結果
 - 完成率：不以主觀百分比計算；依驗收項目證據更新
 
 ## Agent 工作佇列
 | ID | 狀態 | 首輪工作 |
 |---|---|---|
-| A01 原始來源／正典 | NOT RUN | 原始指令逐條對照新版契約；盤點 canon/inference/unverified/conflict |
-| A02 世界資料庫 | NOT RUN | 地點、時間、課表、年表、制度與地理資料完整度 |
-| A03 NPC 社會模擬 | NOT RUN | NPC roster、資料欄位、知識來源、行程與離屏測試 |
+| A01 原始來源／正典 | FAIL | 原始指令逐條對照新版契約；盤點 canon/inference/unverified/conflict |
+| A02 世界資料庫 | FAIL | 地點、時間、課表、年表、制度與地理資料完整度 |
+| A03 NPC 社會模擬 | FAIL | NPC roster、資料欄位、知識來源、行程與離屏測試 |
 | A04 規則／狀態 | NOT RUN | 時間、移動、能力、關係、任務與事件狀態轉移 |
 | A05 魔法／魔藥 | NOT RUN | 咒語與魔藥條目來源、效果、限制及製程完整度 |
 | A06 物件／環境 | NOT RUN | 原版物件情境移植、狀態一致性與互動覆蓋率 |
-| A07 存檔／完整性 | NOT RUN | schema、版本遷移、SIM 隔離、未知欄位保留 |
+| A07 存檔／完整性 | FAIL | schema、版本遷移、SIM 隔離、未知欄位保留 |
 | A08 敘事／玩家體驗 | NOT RUN | 玩家自主權、第二人稱、繁中、節奏與禁則 |
 | A09 獨立 Critic | BLOCKED | A01–A08 有可檢查報告及修正候選後執行 |
 
@@ -51,4 +51,4 @@
 - 確認 repo main 基準 commit。
 - 建立 development/agent-review-system 分支。
 - 建立 A01–A09 多 Agent 分工制度。
-- 本次尚未執行各 Agent 審查，故不得將任何 Agent 標為完成。
+- A01、A02、A03、A07 已完成首輪證據審查，報告位於 docs/agent-reviews/；均因缺口判定 FAIL，尚未修正。
