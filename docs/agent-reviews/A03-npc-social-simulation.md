@@ -84,3 +84,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 首次測試發現兩個資料契約問題：Ginny 在 1991-1992 尚未入學，不能標記為當學年 roster NPC；雙胞胎的 habits 使用純文字，未附 provenance。
 - 修正：Ginny 改為 offstage_reference；Fred／George 惡作劇習慣改為帶來源與時間範圍的 claim object；Draco 的無來源 social_approach 暫時清空。
 - 失敗測試暴露的資料契約已修正，等待下一次 CI 複驗。
+
+### 第三輪：知識契約落地至執行驗證器（2026-11-28）
+- `scripts/state_integrity.py` 現在不只檢查「有沒有來源」，也檢查 acquisition channel、knowledge_type、inference_basis、秘密揭露條件及 confidence 範圍。
+- `entity_templates.json` 與 `npc_knowledge_policy.json` 的 knowledge item 欄位已對齊，並將 reference database refs 掛接到 NPC／world 資料入口。
+- dry-run 曾因測試 NPC knowledge 未填 acquisition_channel 失敗；補齊 fixture 後通過。
+- 新增兩項 validator regression tests；Agent Review Progress #275 PASS：33 JSON、50 tests、29 原始物件互動回歸；40/40 NPC locator、83/83 catalogue source locator。
+- **A03 結論：PASS WITH NOTES。** 知識資料結構與驗證器已落地；仍未建立實際 NPC active knowledge、個人日程與離屏自主決策。
