@@ -98,5 +98,13 @@
     "route_source": "database/locations.json",
     "unknown_route": "Do not invent a verified shortcut; narrate uncertainty or ask only if the route materially affects the choice.",
     "time_accounting": "Every movement consumes a plausible duration and updates current location once."
-  }
+  },
+  "npc_reference_refs": [
+    "npc_reference_profiles.json",
+    "npc_fact_records.json",
+    "npc_relationship_reference.json",
+    "npc_family_network.json",
+    "npc_behavior_reference.json",
+    "npc_knowledge_policy.json"
+  ]
 }
