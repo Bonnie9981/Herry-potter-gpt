@@ -55,3 +55,12 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 明確聲明 spatial_group 只作分類，不表示父子包含、樓層、相鄰、路徑、距離、耗時或門禁；connections 與 travel_time 仍不虛構。
 - `validate_data.py` 與世界資料測試已加入分組 ID 及證據關聯檢查；GitHub Actions Agent Review Progress #141 PASS；26 JSON 檔驗證、33 tests 與 29 項原始物件回歸皆通過。
 - **仍 FAIL：** 可計算城堡路線圖及移動時間尚未建立。
+
+
+## 第三輪：學年科目與課堂資料庫（2026-11-28）
+- 新增 `database/lesson_catalogue_1991-1992.json`：將原始 academics/subjects 的 13 門科目拆成可查詢條目，包含課程範圍、教師、年級門檻、已知代表性單元、技能、評量與安全限制。
+- 8 項一年級基礎／必修課程與 5 項三年級起選修分開；魔法生物飼育學 1991-1992 教師維持 null，沒有把 1993 年起任教的海格提前套用。
+- 漂浮咒、火柴變針、疔瘡藥水等僅作來源已列的代表性課程，沒有捏造每週順序或日期；所有 weekly_slots、lesson_order 維持 null。
+- 新增 13 筆逐科 source_registry 記錄，世界索引與 1991-1992 curriculum 均已掛接 lesson catalogue。
+- 新增測試檢查來源 ID、教師 ID、年級門檻及「沒有偽造週課表」。
+- **仍 FAIL：** 每週課表、每堂課日期與時段、逐週教學進度未有可核實來源；此目錄是科目參考，不是可直接排程的完整 timetable。
