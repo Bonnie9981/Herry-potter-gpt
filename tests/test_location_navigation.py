@@ -117,7 +117,7 @@ class LocationNavigationTests(unittest.TestCase):
         generic = audit_location_graph(actual)
         dated = audit_location_graph(actual, simulation_date="1991-09-01")
         self.assertEqual(generic["usable_edge_count"], 0)
-        self.assertEqual(dated["usable_edge_count"], 4
+        self.assertEqual(dated["usable_edge_count"], 4)
         self.assertTrue(dated["route_graph_ready"])
 
     def test_date_scoped_simulation_duration_requires_explicit_note(self):
