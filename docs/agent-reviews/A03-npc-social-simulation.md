@@ -1,0 +1,45 @@
+# A03 首輪審查：NPC 社會模擬
+
+- 日期：2026-11-28
+- 檢查基準：development/agent-review-system，流程建立後 HEAD 4cc80e2857dd927639e0db9a1e66e5bae3ef6dfc
+- 結論：FAIL（規格有方向，實際資料與知識來源結構尚未落地）
+
+## 檢查範圍
+database/npcs.json、database/entity_templates.json 的 npc_entry、original/global/systems/npc-model.md、engine/MASTER_GAMEPLAY_CONTRACT.md 第 4 節。
+
+## 已確認
+1. database/npcs.json 的 npc_records 為空；檔案同時明確說明空陣列不代表世界沒有 NPC。
+2. NPC 通用模板已有公開形象、目標、需求、恐懼、盲點、行程、目前位置、記憶與關係等欄位。
+3. NPC 規格要求知識來源、親眼目擊、聽聞、錯誤信念與秘密保密條件。
+4. 目前 NPC 模板的 confirmed/beliefs/unknown/witnessed_events/heard_information/secrets 均是未定義結構的陣列；memory 也是空陣列，沒有強制 provenance 欄位。
+5. NPC 規格是通用模板，並未提供逐人完整 roster 或依年份有效的初始行程。
+
+## 缺陷
+### A03-01｜P1｜NPC 知識來源未被 schema 強制
+- 證據：database/entity_templates.json npc_entry.knowledge 各欄位是空陣列，沒有 source_event_id、source_person_id、channel、observed_at、reliability、inference_basis。
+- 影響：規則雖要求 NPC 不全知，但資料結構允許記錄一個沒有來源的「知道」；長期模擬容易發生秘密外洩。
+- 修正：把知識改為結構化 knowledge_item；每筆含 claim、knowledge_type、source_type、source_id、acquired_at、reliability、confidence、is_secret、disclosure_conditions。
+
+### A03-02｜P1｜記憶沒有可追溯事件與衰退／誤解欄位
+- 證據：npc_entry.memory 是未定義陣列；原始 npc-model 要求記錄角色解讀與變化。
+- 影響：無法區分親見記憶、二手傳聞、錯誤記憶與後續修正。
+- 修正：建立 memory_entry 模板，包含 event_id、recorded_at、source_kind、perceived_details、interpretation、confidence、emotional_salience、decay_policy、corrections。
+
+### A03-03｜P1｜缺少可用的 NPC 初始 roster
+- 證據：database/npcs.json npc_records=[]；資料庫完整度稽核指出學生名單非完整 roster，且教授職務須按年份記錄。
+- 影響：NPC 自主生活只能臨場即興，難以保證出場合理性、年級與任職年代。
+- 修正：按模擬年份先建立核心角色 roster；每筆角色卡附年代、角色狀態來源、公開資訊與私密主持資料隔離。不可一次捏造全校名單。
+
+### A03-04｜P2｜日程缺少時段衝突與行動持續時間模型
+- 證據：schedule 為自由陣列，沒有固定時間格式、重複規則、地點可達性或衝突處理。
+- 影響：NPC 可能同時上課與出現在其他地點。
+- 修正：schedule_entry 加入 start/end、recurrence、location_id、activity、priority、exceptions、source_status。
+
+## 測試缺口
+- 同一秘密只由 A 知道，B 未被告知，B 不得在對話中使用。
+- NPC 親眼目擊後形成錯誤解讀，不能被其他 NPC 自動同步。
+- 玩家整日不介入，NPC 仍按日程推進目標且留下事件紀錄。
+- NPC 不可在移動耗時不足時跨城堡瞬移。
+
+## 建議下一步
+先完善 knowledge_item、memory_entry、schedule_entry schema，並建立 3–5 個核心 NPC 的可追溯試驗資料；不要直接生成整個學校名冊。
