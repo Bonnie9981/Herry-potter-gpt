@@ -575,6 +575,60 @@
       "locator": "whole_document",
       "verification_status": "not_applicable",
       "scope": "Simulator contract for directed route edges, travel-time routing, provenance gates and unknown-route handling; not a canon map source."
+    },
+    {
+      "source_id": "SRC-HPLEX-HOGWARTS-CASTLE",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Hogwarts Castle overview; moving spaces, staircases and non-static floor plan",
+      "url": "https://www.hp-lexicon.org/place/great-britain-united-kingdom/scotland/hogwarts-castle/"
+    },
+    {
+      "source_id": "SRC-HPLEX-GROUND-FLOOR",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Ground-floor spatial summary and Entrance Hall features",
+      "url": "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/"
+    },
+    {
+      "source_id": "SRC-HPLEX-DUNGEONS",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Dungeon passages and qualified access relationships",
+      "url": "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/dungeons/"
+    },
+    {
+      "source_id": "SRC-HPLEX-GREAT-HALL",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Great Hall, antechamber and Entrance Hall descriptive evidence",
+      "url": "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/great-hall/"
+    },
+    {
+      "source_id": "SRC-HPLEX-ATLAS-INTRO",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Atlas methodology; fan reconstructions explicitly not canon",
+      "url": "https://www.hp-lexicon.org/place/atlas-wizarding-world/atlas-of-hogwarts/"
+    },
+    {
+      "source_id": "SRC-HPLEX-SECRET-PASSAGES",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Book-referenced secret passages; year and knowledge gating required",
+      "url": "https://www.hp-lexicon.org/thing/secret-passages/"
     }
   ],
   "claim_record_template": {
