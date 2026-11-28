@@ -24,3 +24,10 @@
 - 新增 STATE_TRANSITION_CONTRACT、action_entry 及 scripts/state_integrity.py，檢查知識來源、秘密、行程、物件數量、事件 ID 與耗時一致性。
 - 新增 23 項新版自動測試，含行程衝突、NPC 秘密來源、NaN／布林數量與時間戳一致性。
 - **仍 FAIL：** 目前是資料不變條件檢查器，不是完整的時間推進、路徑規劃、NPC 決策或課表排程引擎。
+
+### 後續補強（2026-11-28）
+- 新增 scripts/world_clock.py 的 advance_clock/build_action_record，提供確定性耗時推進與行動紀錄。
+- 支援指定 IANA timezone，透過 UTC 經過時間再轉回當地時間，避免夏令時間切換時把 60 分鐘算錯。
+- 新增跨午夜、時區偏移、英國夏令時間切換及 action event link 測試。
+- 最新 CI #92/#51：新版 29 tests PASS；原始物件 29 tests PASS。
+- **仍 FAIL：** 尚無完整路徑規劃、課表排程、NPC 決策與事件觸發引擎；此工具只負責確定性時間計算。
