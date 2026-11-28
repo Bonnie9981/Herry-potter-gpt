@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "partial_evidence_based_relationship_graph",
+  "policy": [
+    "只收錄來源文件明確指出的親屬、朋友、職務或組織關係；不從同姓、同院或同班自動推導親密關係。",
+    "此圖是公開參考關係，不代表角色當下的信任、好感、敵意或私人感受。",
+    "關係若在學年中逐步建立，必須保留 time_scope，不得在相識前使用。",
+    "標示 partial 的球隊／名單不是完整名冊。"
+  ],
+  "groups": [
+    {
+      "group_id": "weasley_twins",
+      "label": "衛斯理雙胞胎",
+      "member_ids": [
+        "fred_weasley",
+        "george_weasley"
+      ],
+      "group_type": "sibling_pair",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引將弗雷與喬治列為「衛斯理雙胞胎」；兩人均為葛來分多三年級。"
+    },
+    {
+      "group_id": "gryffindor_quidditch_1991",
+      "label": "葛來分多魁地奇隊（部分已知成員）",
+      "member_ids": [
+        "oliver_wood",
+        "angelina_johnson",
+        "alicia_spinnet",
+        "katie_bell"
+      ],
+      "group_type": "sports_team_partial_roster",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引確認 Oliver Wood 為隊長兼守門員，並列出 Angelina Johnson、Alicia Spinnet、Katie Bell 為隊員；此處不是完整球隊名冊。"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "REL-001",
+      "from_id": "lee_jordan",
+      "to_id": "weasley_twins",
+      "relation": "friend_of_group",
+      "time_scope": "1991-1992 reference",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引稱 Lee Jordan 為衛斯理雙胞胎的朋友。",
+      "status": "source_confirmed_public_relation"
+    },
+    {
+      "edge_id": "REL-002",
+      "from_id": "oliver_wood",
+      "to_id": "gryffindor_quidditch_1991",
+      "relation": "captain_and_keeper_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引明示 Oliver Wood 是葛來分多魁地奇隊長兼守門員。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-003",
+      "from_id": "angelina_johnson",
+      "to_id": "gryffindor_quidditch_1991",
+      "relation": "team_member_of",
+      "time_scope": "1991-1992 reference",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引列為葛來分多魁地奇隊員。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-004",
+      "from_id": "alicia_spinnet",
+      "to_id": "gryffindor_quidditch_1991",
+      "relation": "team_member_of",
+      "time_scope": "1991-1992 reference",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引列為葛來分多魁地奇隊員。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-005",
+      "from_id": "katie_bell",
+      "to_id": "gryffindor_quidditch_1991",
+      "relation": "team_member_of",
+      "time_scope": "1991-1992 reference",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "evidence": "原始學生索引列為葛來分多魁地奇隊員。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-006",
+      "from_id": "minerva_mcgonagall",
+      "to_id": "gryffindor",
+      "relation": "head_of_house",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "evidence": "1991-1992 教職員索引明示葛來分多院長。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-007",
+      "from_id": "filius_flitwick",
+      "to_id": "ravenclaw",
+      "relation": "head_of_house",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "evidence": "1991-1992 教職員索引明示雷文克勞院長。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-008",
+      "from_id": "severus_snape",
+      "to_id": "slytherin",
+      "relation": "head_of_house",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "evidence": "1991-1992 教職員索引明示史萊哲林院長。",
+      "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-009",
+      "from_id": "pomona_sprout",
+      "to_id": "hufflepuff",
+      "relation": "head_of_house",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "evidence": "1991-1992 教職員索引明示赫夫帕夫院長。",
+      "status": "source_confirmed_public_role"
+    }
+  ],
+  "limitations": [
+    "此檔不包含好感度、信任度、敵意或秘密關係。",
+    "尚未建立完整 Weasley 家族樹；只記錄來源索引可直接支持的雙胞胎群組。",
+    "未列出的學生關係不代表角色彼此不認識。",
+    "關係狀態需在每個 SIM 中依時間與事件另行初始化、更新。"
+  ]
+}
