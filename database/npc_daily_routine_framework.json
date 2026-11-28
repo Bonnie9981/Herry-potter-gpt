@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "coarse_routine_framework_not_personal_timetable",
+  "source_ids": [
+    "SRC-ORIG-NPC-MODEL",
+    "SRC-ORIG-STATE-MODEL",
+    "SRC-HOGWARTS-TIMETABLE"
+  ],
+  "policy": [
+    "此檔只提供日常活動階段與相容性約束，不是正典鐘點表。",
+    "沒有可核實時間的階段，start/end 必須 null；不可自行填入固定鐘點。",
+    "角色是否參加某堂課須同時符合年級、科目、授課教師與事件時間。",
+    "NPC 的私人活動、留校／返家、夜間去向及個別例外不得由通用節奏推定。",
+    "課表與日常節奏是不同層級：通用階段不能推導某角色此刻在哪裡。"
+  ],
+  "profiles": [
+    {
+      "profile_id": "student_general",
+      "applies_to": "student roster entries",
+      "phases": [
+        {
+          "phase_id": "breakfast_and_announcements",
+          "activity": "早餐、公告與同儕交流",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "morning_lessons",
+          "activity": "依年級與課表上課",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "lunch",
+          "activity": "午餐與休息",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "afternoon_lessons_or_practice",
+          "activity": "下午課程、實作或其他安排",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "dinner",
+          "activity": "晚餐",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "evening_study_and_social",
+          "activity": "作業、自習、圖書館或交誼廳活動",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "night_restrictions",
+          "activity": "宵禁與宿舍休息；例外需有事件依據",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "school_rule_framework"
+        }
+      ]
+    },
+    {
+      "profile_id": "staff_general",
+      "applies_to": "staff roster entries",
+      "phases": [
+        {
+          "phase_id": "workday_duties",
+          "activity": "依職務授課、值勤、行政或照護",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "general_framework"
+        },
+        {
+          "phase_id": "between_duties",
+          "activity": "備課、批改、會議、巡查或休息；個人內容未知",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "simulation_options_not_personal_facts"
+        },
+        {
+          "phase_id": "evening_duties",
+          "activity": "可能有晚間值勤或個人活動；須有來源／事件",
+          "start": null,
+          "end": null,
+          "location_id": null,
+          "certainty": "unknown_until_sourced"
+        }
+      ]
+    }
+  ],
+  "hard_constraints": [
+    "不得為了讓 NPC 出場而瞬移",
+    "不可將教師授課地點當作其全天所在地",
+    "不得把學生的一般日常活動視為每個學生都必然執行",
+    "若課表、事件、移動時間衝突，先驗證時間線而非任意覆蓋"
+  ]
+}
