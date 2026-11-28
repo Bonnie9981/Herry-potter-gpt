@@ -1210,7 +1210,10 @@
         "SRC-SPELL-TRANSFIGURATION"
       ],
       "source_locator": null,
-      "verification_status": "partially_verified"
+      "verification_status": "partially_verified",
+      "source_aliases": [
+        "阿尼馬格斯"
+      ]
     },
     {
       "spell_id": "metamorphmagus",
