@@ -1,30 +1,82 @@
 {
   "world_id": "hogwarts-chat-simulation",
-  "setting_version": "recovered-partial",
-  "canon_policy": "原著設定、合理推論、使用者確認的 AU／自訂設定分開保存；未核對資料不得標記為 canon。",
-  "calendar": {"date": null, "weekday": null, "term": null, "school_year": null},
-  "time": {"hour": null, "minute": null, "time_segment": null},
-  "locations_ref": "locations.json",
+  "schema_version": "2.0.0",
+  "setting_version": "original-instructions-recovered; canon-data-partial",
+  "canon_policy": "原著設定、合理推論、模擬器規則、玩家自訂 AU 分開保存；未核對資料不得標記為 canon。",
+  "calendar": {
+    "date": null,
+    "weekday": null,
+    "term": null,
+    "school_year": null
+  },
+  "time": {
+    "hour": null,
+    "minute": null,
+    "time_segment": null
+  },
+  "references": {
+    "locations": "locations.json",
+    "npcs": "npcs.json",
+    "magic": "magic_system.json",
+    "talents": "talent_catalogue.json",
+    "casting": "casting_profiles.json",
+    "potions": "potion_system.json",
+    "modules": "simulation_modules.json",
+    "schema": "schema.json"
+  },
   "classes": [],
   "items": [],
   "events": [],
-  "systems_ref": "simulation_modules.json",
-  "magic_ref": "magic_system.json",
   "rules": [
-    "直接由 ChatGPT 主持的高自由度純對話遊戲。",
-    "世界時間、NPC 日程、目標、記憶、關係與事件必須保持因果一致。",
-    "玩家可自由提出行動，不受固定選項限制。",
-    "物件支援檢查、使用、組合、消耗及交易。",
-    "日期、天氣、課表、經濟、任務、生物、植物與魔法均屬待填充的世界模組。"
+    "直接由 ChatGPT 主持的高自由度純對話遊戲，不是提示詞產生器。",
+    "玩家可自由提出任何合理行動，不受固定選項限制。",
+    "玩家角色以第二人稱「你」稱呼，不替玩家決定重大行動、思想或台詞。",
+    "世界時間、NPC 日程、目標、記憶、關係與事件保持因果一致。",
+    "天賦、基礎能力、知識、熟練度、當下狀態與單次表現分層。",
+    "咒語按自身效果規格評估；魔藥依配方、材料、操作與成品品質評估。",
+    "物件支援檢查、使用、組合、消耗、轉移、修理及交易。",
+    "每次模擬獨立編號與存檔；SIM-001 洛夏不得作為通用預設。",
+    "原著、推論、模擬規則及玩家自訂內容須標記來源狀態。",
+    "GitHub 不會因聊天行動自動更新，僅在成功提交後視為已寫入。"
   ],
   "source_registry": [
-    {"source_id":"conv-2026-11-25-1253","description":"使用者確認高自由模擬、天賦 0–100、能力分層及自創魔法","status":"summary-recovered"},
-    {"source_id":"conv-2026-11-25-1501","description":"原型地點與第一個圖書館事件、物品欄、存讀檔需求","status":"summary-recovered"}
+    {
+      "source_id": "original/docs/霍格華茲模擬器完整指令.md",
+      "description": "原始 GPT 主持指令與開局、敘事、NPC、玩法、正式開局及存檔規格",
+      "status": "verbatim-preserved"
+    },
+    {
+      "source_id": "original/global/systems/",
+      "description": "模擬引擎、角色狀態、NPC、物件互動、天賦、施法與魔藥系統",
+      "status": "verbatim-preserved"
+    },
+    {
+      "source_id": "original/global/hogwarts/",
+      "description": "霍格華茲校園與校務資料",
+      "status": "verbatim-preserved"
+    },
+    {
+      "source_id": "original/global/academics/",
+      "description": "科目資料",
+      "status": "verbatim-preserved"
+    },
+    {
+      "source_id": "original/global/magic/",
+      "description": "魔杖、咒語與魔藥資料",
+      "status": "verbatim-preserved"
+    },
+    {
+      "source_id": "original/simulations/SIM-001/",
+      "description": "洛夏既有個人模擬存檔",
+      "status": "verbatim-preserved; isolated"
+    }
   ],
   "open_questions": [
-    "原始 GPT Instructions 與 Knowledge 附件尚未取得。",
-    "故事起始年代、玩家入學年級與原著／AU 邊界待從原版恢復。",
-    "課表、物品、事件、生物、植物、NPC 名冊及詳細公式待恢復。",
-    "第一個圖書館事件的完整劇情文本待恢復。"
+    "原 GPT Builder 可能另有 Knowledge 附件；舊 repo 已提交內容不代表涵蓋 GPT Builder 未匯出的附件。",
+    "舊版全球資料庫本身標記的百科缺口仍需逐條查證，原樣移植不等於資料已完整。",
+    "圖書館第一事件的完整 GPT 對話原文尚未找到；網站版事件不得冒充原 GPT 事件。",
+    "完整 NPC 自主行程與逐人秘密資料尚未全部建立；需按模擬年份及角色重要性建立。",
+    "完整課表、天氣、經濟價格及所有事件觸發條件仍需逐項核實或標記為模擬推定。",
+    "舊版 scripts/tests 尚需調整路徑並整合新版 CI 後執行。"
   ]
 }
