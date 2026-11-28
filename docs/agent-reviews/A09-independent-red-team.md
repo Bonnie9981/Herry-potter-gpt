@@ -271,3 +271,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增 6 項測試，涵蓋 1991–1992／1992–1993／1994–1995 範圍、方向性與零副作用；isolated mechanics dry-run 也已整合年份隔離斷言。
 - CI #543／#265 PASS：40 JSON、145 tests、29 原始物件回歸；定位 9/9、空間關係 8/8；dry-run 與 1991–1992 空間 evidence scope PASS。
 - **RT-A09-02 仍 P1，開局 BLOCKED。** 空間 evidence 已可按年份查詢，但仍沒有 1991–1992 可計算路線、時間估算或 active NPC position。
+
+ 
+## 第二十一輪：日期限定路線與導航時間紅隊檢查（2026-11-28）
+- PS7 的新生入校場景直接支持 Entrance Hall → 新生等候室 → Great Hall 的有向順序；新增兩條 route edge，僅 valid_dates=["1991-09-01"]。
+- 每段 1 分鐘屬 simulation_rule estimate，不是 canon duration；edge 必須附 duration_source_status 與 duration_note。沒有反向 edge，不推定雙向通行。
+- 未提供日期或指定其他日期時，兩條邊均不可用；指定 1991-09-01 時才可得到 2 分鐘的局部路徑。dry-run 與 CI CLI 都已測試。
+- CI #576／#282 PASS：40 JSON、150 tests、29 原始物件回歸；42 nodes、2 date-scoped edges；一般圖 0 usable，1991-09-01 圖 2 usable；dry-run route PASS。
+- **RT-A09-02 仍 P1，開局 BLOCKED。** 目前只覆蓋一個入校場景，沒有整個城堡的可持續路線、通行權、樓梯狀態與時間資料。
