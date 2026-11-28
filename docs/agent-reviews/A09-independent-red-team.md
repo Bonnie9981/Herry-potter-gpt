@@ -201,3 +201,10 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - #340 PASS：37 JSON、69 tests、29 原始物件互動回歸；NPC source index 40/40、catalogue 83/83；mechanics dry-run PASS。
 - 紅隊注意：引擎刻意不自行推算視線、聲音或注意力；若上游錯誤提供 perception list，仍可能錯誤賦予知識。必須補場景 perception resolver 並由位置圖／遮蔽物支持。
 - **BLOCKED 保持不變。** 沒有個別秘密持有人與日常自主排程，仍不能正式開局。
+
+## 第十三輪：NPC 日程解析器紅隊驗收（Agent Review Progress #347）
+- 空日程及 unverified schedule 明確回傳 unknown，避免把資料缺失解讀成角色有空。
+- once/daily/weekly 與例外日期測試通過；同優先級衝突不任意裁決；未提供地點不推測 location。
+- #347 PASS：37 JSON、77 tests、29 原始物件互動回歸；NPC source index 40/40、catalogue 83/83；dry-run PASS。
+- 尚未解決：個別 NPC 的真實日程、跨午夜活動、位置圖與移動時間整合、日程驅動的離屏行動。
+- **BLOCKED 保持不變。**
