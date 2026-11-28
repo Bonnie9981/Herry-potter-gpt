@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "reference_id": "CURRICULUM-1991-1992",
   "setting_period": "1991-1992",
-  "status": "year_scoped_curriculum_reference_not_timetable",
+  "status": "year_scoped_curriculum_reference_with_subject_catalogue_not_timetable",
   "sources": [
     "SRC-HOGWARTS-CURRICULUM",
     "SRC-HOGWARTS-STAFF-1991",
@@ -211,5 +211,6 @@
       "date": null,
       "date_precision": "end_of_school_year"
     }
-  ]
+  ],
+  "lesson_catalogue_ref": "../lesson_catalogue_1991-1992.json"
 }
