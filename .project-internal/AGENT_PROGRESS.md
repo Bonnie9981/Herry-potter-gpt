@@ -28,16 +28,14 @@
 | A08 敘事／玩家體驗 | PASS WITH NOTES | 玩家自主權、第二人稱、繁中、節奏與禁則 |
 | A09 獨立 Critic | PASS WITH NOTES | A01–A08 有可檢查報告及修正候選後執行 |
 
-## 已知風險（待本輪 Agents 重新驗證）
-1. database/npcs.json 目前 NPC 記錄為空，與引擎完整 NPC 契約不匹配。
-2. database/locations.json 地點資料量少，缺少支援路徑、距離、存取限制的完整結構。
-3. database/world.json 的 classes/items/events 等索引存在空集合，校曆與時鐘資料未完整建立。
-4. 咒語、生物、植物、魔藥等原始百科本身也有缺漏；保存原檔不等於百科完整。
-5. 原版物件情境與舊測試尚未全面接入新版 CI。
-6. saves/current-game.json 與 saves/SIM-TEMPLATE.json 版本不同，需要明確遷移策略。
-7. 目前 CI 主要驗 JSON、必要檔案、天賦欄位、存檔隔離及 reference；不足以證明主持模擬品質。
-
-## 已完成的第一輪修正（待 CI 驗證）
+## 目前仍需處理的風險
+1. npc_records 仍為空；1991-1992 參考 roster 是資料底稿，選定 SIM 年代後才建立 active NPC state。
+2. 29 個地點尚無已核實的 connections、樓層、門禁及移動耗時，不能聲稱已完成可計算地圖。
+3. world.json 的 classes/items/events 仍未填成世界事件資料；1991-1992 課程資料是課程參考，不是逐週鐘點表。
+4. 咒語與魔藥目錄仍為部分索引，未逐條連至原著章節；魔藥配方保持空白直到來源核實。
+5. CI 驗證資料結構及回歸樣本，不代表 NPC 自主決策、完整時間推進或主持敘事已被自動證明。
+6. 目前工作在 PR 分支，尚未合併 main；不會自行合併或改寫使用者的正式分支。
+## 已完成的第一輪修正（GitHub Actions PASS）
 - NPC template 新增 knowledge_item、memory_entry、schedule_entry、來源規則及結構化事件／行動欄位；另建 1991-1992 參考 roster（17 位教職員、23 位學生），不直接當作 active save。
 - 地點索引擴充至 29 個名稱（8 個對話恢復名稱 + 21 個原始校園索引名稱），補上空間圖欄位；未知路線、樓層、耗時仍為 null/unknown，沒有虛構城堡地圖。
 - 新增 clock_model 與移動政策，明確不將模擬時鐘冒充正典時間資料。
@@ -53,7 +51,7 @@
 2. 地點索引已達 29 個名稱，但連接關係、樓層、門禁與耗時仍未知，資料結構補齊不等於地圖完成。
 3. 時鐘與課表尚未建立可供正式模擬使用的已核實資料；課表只能在選定學年後按來源建立或明確標 simulation_rule。
 4. 咒語／魔藥逐條百科仍不完整；目前 62／21 條是部分索引，原著章節定位與魔藥完整配方仍有缺口。
-5. 物件狀態機與正式存檔 adapter 尚未整合；原始 deterministic scenarios 已納入 CI，仍需 Actions 實跑。
+5. 物件狀態機與正式存檔 adapter 尚未整合；原始 deterministic scenarios 已納入 CI 並通過。
 6. A04 尚無完整可執行的時間／移動／NPC 決策引擎；A05 尚未完成逐條來源定位；A01 尚未完成逐事件正典來源追溯。
 
 ## 開局門檻
