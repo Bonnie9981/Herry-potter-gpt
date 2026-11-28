@@ -60,6 +60,8 @@ jobs:
         run: python scripts/validate_location_spatial_relations.py
       - name: Validate navigation route evidence
         run: python scripts/validate_location_routes.py
+      - name: Validate 1991 opening scene timeline
+        run: python scripts/validate_scene_timeline.py
       - name: Build catalogue source-line index
         run: python scripts/build_source_index.py
       - name: Build NPC roster source-line index
@@ -99,5 +101,6 @@ jobs:
             build/npc-reference-index.json
             database/location_primary_locator_audit.json
             database/location_spatial_relations.json
+            database/scene_timeline_1991-09-01.json
           if-no-files-found: error
           retention-days: 30
