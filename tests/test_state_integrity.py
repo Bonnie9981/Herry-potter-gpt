@@ -3,7 +3,7 @@ from scripts.state_integrity import validate_npc_record, validate_inventory, val
 
 class NPCBoundaryTests(unittest.TestCase):
     def test_source_free_secret_is_rejected(self):
-        npc={"npc_id":"n1","knowledge":{"secrets":[{"claim":"secret","knowledge_type":"observed","source_event_id":"evt-1","acquisition_channel":"witnessed","is_secret":True,"disclosure_conditions":[]}]}}
+        npc={"npc_id":"n1","knowledge":{"secrets":[{"claim":"secret","knowledge_type":"observed","acquisition_channel":"witnessed","is_secret":True,"disclosure_conditions":[]}]}}
         errors=validate_npc_record(npc)
         self.assertTrue(any("provenance" in e for e in errors))
         self.assertTrue(any("disclosure" in e for e in errors))
