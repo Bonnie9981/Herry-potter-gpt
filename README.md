@@ -75,7 +75,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #520 PASS、Validate simulation data #252 PASS；40 個 JSON 檔驗證通過；新版 unittest 139 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（其中 8/9 已直接檢視原著文本）、空間關係 8/8 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 42 nodes、0 edges、0 usable edges；空間關係不是導航邊。
+- 最近一次已確認驗證：Agent Review Progress #543 PASS、Validate simulation data #265 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 145 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（其中 8/9 已直接檢視原著文本）、空間關係 8/8 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 42 nodes、0 edges、0 usable edges；空間關係不是導航邊。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
