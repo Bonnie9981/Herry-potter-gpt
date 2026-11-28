@@ -262,7 +262,10 @@
           ],
           "evidence_relation_id": "SP-REL-001",
           "duration_source_status": "simulation_rule",
-          "duration_note": "一分鐘為短距離場景移動的模擬估時，不是原著提供的旅行時間；僅適用 1991-09-01 新生入校場景。"
+          "duration_note": "一分鐘為短距離場景移動的模擬估時，不是原著提供的旅行時間；僅適用 1991-09-01 新生入校場景。",
+          "valid_school_years": [
+            "1991-1992"
+          ]
         }
       ],
       "travel_time_estimate_minutes": null,
@@ -1060,7 +1063,10 @@
           ],
           "evidence_relation_id": "SP-REL-002",
           "duration_source_status": "simulation_rule",
-          "duration_note": "一分鐘為短距離場景移動的模擬估時，不是原著提供的旅行時間；僅適用 1991-09-01 新生入校場景。"
+          "duration_note": "一分鐘為短距離場景移動的模擬估時，不是原著提供的旅行時間；僅適用 1991-09-01 新生入校場景。",
+          "valid_school_years": [
+            "1991-1992"
+          ]
         }
       ],
       "travel_time_estimate_minutes": null,
