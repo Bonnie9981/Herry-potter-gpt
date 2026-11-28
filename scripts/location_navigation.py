@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import heapq
+from datetime import date
 from typing import Any
 
 TRUSTED_EDGE_STATUSES = {"verified", "canon_confirmed", "simulation_rule", "player_custom"}
@@ -22,8 +23,21 @@ def _edge_is_usable(edge: Any, known_ids: set[str], simulation_date: str | None 
             return False, "invalid_edge_date_scope"
         if simulation_date is None:
             return False, "edge_date_scope_required"
+        try:
+            for day in valid_dates:
+                date.fromisoformat(day)
+        except ValueError:
+            return False, "invalid_edge_date_scope"
+        if simulation_date is None:
+            return False, "edge_date_scope_required"
+        try:
+            date.fromisoformat(simulation_date)
+        except ValueError:
+            return False, "invalid_simulation_date"
         if simulation_date not in valid_dates:
             return False, "edge_date_scope_mismatch"
+        if status == "simulation_rule" and (edge.get("duration_source_status") != "simulation_rule" or not edge.get("duration_note")):
+            return False, "simulation_duration_provenance_missing"
     duration = edge.get("duration_minutes")
     if type(duration) is not int or duration <= 0:
         return False, "invalid_duration"
@@ -93,7 +107,7 @@ def find_route(location_data: dict, origin_id: str, destination_id: str, simulat
         if elapsed != best.get(current):
             continue
         if current == destination_id:
-            return {"status": "route_found", "route": path, "total_minutes": elapsed}
+            return {"status": "route_found", "route": path, "total_minutes": elapsed, "simulation_date": simulation_date}
         item = by_id[current]
         for edge in item.get("connections", []):
             usable, _ = _edge_is_usable(edge, set(by_id), simulation_date)
