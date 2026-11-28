@@ -1,0 +1,165 @@
+{
+  "version": "1.0.0",
+  "policy": "Location evidence is claim-level. Secondary reconstructions never become canon edges automatically. This file records spatial clues for later primary-text verification; route_usable remains false until separately validated.",
+  "records": [
+    {
+      "claim_id": "LOC-EV-001",
+      "entity_ids": [
+        "entrance_hall",
+        "great_hall"
+      ],
+      "claim": "The Great Hall is described by the Lexicon as being to the right when entering through the main front doors; this is a secondary synthesis of book passages, not a canonical floor-plan coordinate.",
+      "relation": "relative_position",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-GROUND-FLOOR",
+        "SRC-HPLEX-GREAT-HALL"
+      ],
+      "time_scope": "multi-book; verify 1991-1992 scene context before use",
+      "route_usable": false,
+      "notes": "Do not turn left/right into a geometric coordinate or measured route."
+    },
+    {
+      "claim_id": "LOC-EV-002",
+      "entity_ids": [
+        "entrance_hall"
+      ],
+      "claim": "The main entrance hall contains the marble staircase leading upward; Lexicon's ground-floor summary places the entrance hall directly inside the main oak doors.",
+      "relation": "internal_feature",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-GROUND-FLOOR"
+      ],
+      "time_scope": "general Hogwarts description",
+      "route_usable": false,
+      "notes": "Staircase endpoints, floor numbering and travel time are not fully specified."
+    },
+    {
+      "claim_id": "LOC-EV-003",
+      "entity_ids": [
+        "entrance_hall",
+        "potions_classroom"
+      ],
+      "claim": "A door from the Entrance Hall leads down a stone staircase toward the Potions classroom and dungeon passages.",
+      "relation": "described_access",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-DUNGEONS",
+        "SRC-HPLEX-GREAT-HALL"
+      ],
+      "time_scope": "book events across multiple years; exact year and access state must be checked",
+      "route_usable": false,
+      "notes": "Potential route clue only. No duration, door identity or verified edge direction encoded."
+    },
+    {
+      "claim_id": "LOC-EV-004",
+      "entity_ids": [
+        "entrance_hall",
+        "kitchens",
+        "hufflepuff_basement"
+      ],
+      "claim": "A separate door from the Entrance Hall is described as leading toward the kitchens and Hufflepuff common room.",
+      "relation": "described_access",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-DUNGEONS"
+      ],
+      "time_scope": "book events across multiple years; exact year and access state must be checked",
+      "route_usable": false,
+      "notes": "The source describes a route relationship but not a complete graph or travel duration."
+    },
+    {
+      "claim_id": "LOC-EV-005",
+      "entity_ids": [
+        "entrance_hall",
+        "slytherin_dungeons"
+      ],
+      "claim": "The Slytherin common room appears to be connected to the dungeon entrance; the source itself qualifies this as an appearance/inference.",
+      "relation": "possible_access",
+      "verification_status": "unverified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-DUNGEONS"
+      ],
+      "time_scope": "general; year-specific access unknown",
+      "route_usable": false,
+      "notes": "Do not promote the qualified inference to a confirmed route."
+    },
+    {
+      "claim_id": "LOC-EV-006",
+      "entity_ids": [
+        "great_hall"
+      ],
+      "claim": "A smaller antechamber is described as connected to the Great Hall behind the staff table.",
+      "relation": "adjacent_room",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-GREAT-HALL"
+      ],
+      "time_scope": "described in later school-year events; verify before 1991 use",
+      "route_usable": false,
+      "notes": "Antechamber is not currently a separate location node."
+    },
+    {
+      "claim_id": "LOC-EV-007",
+      "entity_ids": [
+        "moving_staircase_corridor"
+      ],
+      "claim": "Hogwarts is described as having 142 staircases, with some routes changing or containing vanishing steps; a single static floor plan is not reliable.",
+      "relation": "dynamic_spatial_constraint",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-HOGWARTS-CASTLE",
+        "SRC-HPLEX-ATLAS-INTRO"
+      ],
+      "time_scope": "general castle property",
+      "route_usable": false,
+      "notes": "Do not assume every staircase moves; model only individually evidenced dynamic routes."
+    },
+    {
+      "claim_id": "LOC-EV-008",
+      "entity_ids": [
+        "infirmary"
+      ],
+      "claim": "The Hospital Wing's described floor location changes between different school years in the series.",
+      "relation": "time_variant_location",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-HOGWARTS-CASTLE"
+      ],
+      "time_scope": "1992 versus 1996 per Lexicon summary",
+      "route_usable": false,
+      "notes": "Do not apply later-year placement to the 1991-1992 simulation."
+    },
+    {
+      "claim_id": "LOC-EV-009",
+      "entity_ids": [
+        "entrance_hall",
+        "great_hall",
+        "library",
+        "hufflepuff_basement",
+        "slytherin_dungeons",
+        "gryffindor_tower",
+        "ravenclaw_tower"
+      ],
+      "claim": "The Lexicon floor plans are research reconstructions based on book details and conventional architecture, explicitly not canonical maps.",
+      "relation": "map_reliability_constraint",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-ATLAS-INTRO",
+        "SRC-HPLEX-HOGWARTS-CASTLE"
+      ],
+      "time_scope": "methodological note",
+      "route_usable": false,
+      "notes": "Use as leads for research only; never ingest its proposed adjacency graph as canon."
+    }
+  ]
+}
