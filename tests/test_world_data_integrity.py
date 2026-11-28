@@ -1,0 +1,33 @@
+import json
+import unittest
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+
+class WorldDataIntegrityTests(unittest.TestCase):
+    def test_location_names_are_preserved_and_graph_fields_exist(self):
+        data=json.loads((ROOT/"database/locations.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data["locations"]),8)
+        ids={x["location_id"] for x in data["locations"]}
+        for location in data["locations"]:
+            for key in ("parent_id","level","zone_type","connections",
+                        "travel_time_estimate_minutes","access_rules","source_ids"):
+                self.assertIn(key,location)
+            for edge in location["connections"]:
+                target=edge if isinstance(edge,str) else edge["target_id"]
+                self.assertIn(target,ids)
+        # No fabricated measurements: current recovered locations remain unknown.
+        self.assertTrue(all(x["travel_time_estimate_minutes"] is None for x in data["locations"]))
+    def test_npc_template_has_provenance_templates(self):
+        data=json.loads((ROOT/"database/entity_templates.json").read_text(encoding="utf-8"))
+        npc=data["npc_entry"]
+        for key in ("knowledge_item_template","memory_entry_template","schedule_entry_template"):
+            self.assertTrue(npc[key])
+        self.assertTrue(any("來源" in rule for rule in npc["rules"]))
+    def test_world_clock_does_not_claim_canon_precision(self):
+        world=json.loads((ROOT/"database/world.json").read_text(encoding="utf-8"))
+        model=world["clock_model"]
+        self.assertTrue(model["no_canon_claim"])
+        self.assertEqual(model["calendar_source_status"],"simulation_framework_only")
+
+if __name__=="__main__": unittest.main()
