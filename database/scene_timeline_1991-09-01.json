@@ -1,0 +1,371 @@
+{
+  "version": "1.0.0",
+  "scene_id": "SCENE-PS-1991-09-01-FIRST_YEAR_ARRIVAL",
+  "title": "1991 新生入校、分院與葛來分多塔抵達",
+  "date": "1991-09-01",
+  "time_of_day": "night",
+  "exact_clock_time": null,
+  "source_ids": [
+    "SRC-BOOK-PHILOSOPHERS-STONE"
+  ],
+  "source_locator": "Philosopher's Stone, Chapter 7: The Sorting Hat",
+  "verification_status": "primary_text_inspected",
+  "scope_note": "This is a sequence of primary-text scene beats, not a full-day schedule or a persistent world save. Scene order is known; exact clock times and elapsed durations are not.",
+  "live_npc_states_created": false,
+  "persistent_npc_positions_created": false,
+  "persistent_knowledge_states_created": false,
+  "events": [
+    {
+      "event_id": "SCENE-PS7-001",
+      "sequence": 1,
+      "event_type": "arrival_at_black_lake",
+      "location_sequence": [
+        "black_lake_boat_shore"
+      ],
+      "participant_npc_ids": [
+        "rubeus_hagrid",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster"
+      ],
+      "movement_edge_ids": [],
+      "scene_entities": [],
+      "timestamp": null,
+      "duration_minutes": null,
+      "evidence_summary": "Hagrid gathers the first-years at the dark platform and leads them down the steep path to the Black Lake shore.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-002",
+      "sequence": 2,
+      "event_type": "boat_crossing_to_underground_harbour",
+      "location_sequence": [
+        "black_lake_boat_shore",
+        "underground_harbour"
+      ],
+      "participant_npc_ids": [
+        "rubeus_hagrid",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-005"
+      ],
+      "boat_groups": [
+        {
+          "boat_id": "PS7-BOAT-HARRY",
+          "npc_ids": [
+            "harry_potter",
+            "ron_weasley",
+            "neville_longbottom",
+            "hermione_granger"
+          ]
+        },
+        {
+          "boat_id": "PS7-BOAT-HAGRID",
+          "npc_ids": [
+            "rubeus_hagrid"
+          ]
+        },
+        {
+          "boat_id": "PS7-BOATS-OTHERS",
+          "npc_ids": [],
+          "membership": "other first-years; individual identities not exhaustively enumerated"
+        }
+      ],
+      "scene_entities": [],
+      "timestamp": null,
+      "duration_minutes": null,
+      "evidence_summary": "Harry, Ron, Neville and Hermione share one boat; Hagrid travels in a boat of his own. The boats cross the lake, enter the ivy-hidden cliff opening and tunnel, and reach the underground harbour.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-003",
+      "sequence": 3,
+      "event_type": "climb_from_underground_harbour",
+      "location_sequence": [
+        "underground_harbour",
+        "castle_shadow_grass"
+      ],
+      "participant_npc_ids": [
+        "rubeus_hagrid",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-006"
+      ],
+      "scene_entities": [],
+      "timestamp": null,
+      "duration_minutes": null,
+      "evidence_summary": "The first-years climb a passageway in the rock after Hagrid's lamp and emerge onto smooth, damp grass in the castle's shadow.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-004",
+      "sequence": 4,
+      "event_type": "approach_castle_front_door",
+      "location_sequence": [
+        "castle_shadow_grass",
+        "castle_front_steps",
+        "castle_oak_front_door"
+      ],
+      "participant_npc_ids": [
+        "rubeus_hagrid",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-007",
+        "EDGE-PS7-1991-09-01-008"
+      ],
+      "scene_entities": [],
+      "timestamp": null,
+      "duration_minutes": null,
+      "evidence_summary": "The first-years walk up a flight of stone steps and gather around the huge oak front door.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-005",
+      "sequence": 5,
+      "event_type": "entrance_hall_handover",
+      "location_sequence": [
+        "castle_oak_front_door",
+        "entrance_hall"
+      ],
+      "participant_npc_ids": [
+        "rubeus_hagrid",
+        "minerva_mcgonagall",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-009"
+      ],
+      "scene_entities": [],
+      "timestamp": null,
+      "duration_minutes": null,
+      "evidence_summary": "McGonagall opens the oak front door, receives the first-years from Hagrid, and leads them into the Entrance Hall.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-006",
+      "sequence": 6,
+      "event_type": "waiting_chamber_before_sorting",
+      "location_sequence": [
+        "entrance_hall",
+        "first_year_waiting_chamber"
+      ],
+      "participant_npc_ids": [
+        "minerva_mcgonagall",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-001"
+      ],
+      "scene_entities": [
+        "Nearly Headless Nick",
+        "Fat Friar",
+        "other Hogwarts ghosts; not expanded into active NPC states"
+      ],
+      "timestamp": null,
+      "duration_minutes": null,
+      "evidence_summary": "McGonagall leads the first-years into a small chamber off the Entrance Hall, explains the Sorting, and leaves them waiting. Ghosts later pass through the wall into the chamber.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-007",
+      "sequence": 7,
+      "event_type": "sorting_ceremony_and_banquet",
+      "location_sequence": [
+        "first_year_waiting_chamber",
+        "great_hall"
+      ],
+      "participant_npc_ids": [
+        "albus_dumbledore",
+        "minerva_mcgonagall",
+        "rubeus_hagrid",
+        "severus_snape",
+        "quirinus_quirrell",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom",
+        "seamus_finnigan",
+        "hannah_abbott",
+        "susan_bones",
+        "justin_finch_fletchley",
+        "draco_malfoy",
+        "vincent_crabbe",
+        "gregory_goyle"
+      ],
+      "participant_groups": [
+        "first_year_students_1991_incomplete_roster",
+        "hogwarts_teaching_staff_present_at_banquet"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-002"
+      ],
+      "scene_entities": [
+        "Fat Friar",
+        "Nearly Headless Nick",
+        "Bloody Baron"
+      ],
+      "timestamp": null,
+      "duration_minutes": null,
+      "sorting_results": [
+        {
+          "npc_id": "harry_potter",
+          "house": "葛來分多"
+        },
+        {
+          "npc_id": "ron_weasley",
+          "house": "葛來分多"
+        },
+        {
+          "npc_id": "hermione_granger",
+          "house": "葛來分多"
+        },
+        {
+          "npc_id": "neville_longbottom",
+          "house": "葛來分多"
+        },
+        {
+          "npc_id": "seamus_finnigan",
+          "house": "葛來分多"
+        },
+        {
+          "npc_id": "hannah_abbott",
+          "house": "赫夫帕夫"
+        },
+        {
+          "npc_id": "susan_bones",
+          "house": "赫夫帕夫"
+        },
+        {
+          "npc_id": "justin_finch_fletchley",
+          "house": "赫夫帕夫"
+        },
+        {
+          "npc_id": "draco_malfoy",
+          "house": "史萊哲林"
+        }
+      ],
+      "knowledge_events": [
+        {
+          "knowledge_event_id": "PS7-KNOW-001",
+          "type": "direct_observation",
+          "observer_npc_id": "harry_potter",
+          "claim": "A hook-nosed teacher at the High Table looks directly at Harry; Harry experiences a sharp pain in his scar. Harry has not yet identified the teacher by name.",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE"
+          ]
+        },
+        {
+          "knowledge_event_id": "PS7-KNOW-002",
+          "type": "direct_report",
+          "sender_npc_id": "percy_weasley",
+          "recipient_npc_id": "harry_potter",
+          "claim": "The teacher is Professor Snape, who teaches Potions and is Head of Slytherin House.",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE"
+          ]
+        }
+      ],
+      "evidence_summary": "The first-years enter the Great Hall for Sorting and the start-of-term banquet. The scene explicitly records the listed students' house assignments. Harry later asks Percy about the hook-nosed teacher, and Percy identifies Snape and his school role.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    },
+    {
+      "event_id": "SCENE-PS7-008",
+      "sequence": 8,
+      "event_type": "gryffindor_first_years_reach_common_room",
+      "location_sequence": [
+        "great_hall",
+        "gryffindor_portrait_entrance",
+        "gryffindor_tower"
+      ],
+      "participant_npc_ids": [
+        "percy_weasley",
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "neville_longbottom",
+        "seamus_finnigan"
+      ],
+      "participant_groups": [
+        "gryffindor_first_year_group_1991_membership_incomplete"
+      ],
+      "movement_edge_ids": [
+        "EDGE-PS7-1991-09-01-003",
+        "EDGE-PS7-1991-09-01-004"
+      ],
+      "scene_entities": [
+        "Fat Lady portrait"
+      ],
+      "timestamp": null,
+      "duration_minutes": null,
+      "access_grant": {
+        "method": "portrait_password",
+        "password": "Caput Draconis",
+        "granted_by_npc_id": "percy_weasley",
+        "recipient_group": "gryffindor_first_year_group_1991_membership_incomplete",
+        "scope": "this scene only; not a persistent password grant"
+      },
+      "evidence_summary": "After the banquet, Percy leads the Gryffindor first-years through corridors and staircases to the Fat Lady's portrait, gives the password, and the group enters the Gryffindor common room.",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ]
+    }
+  ],
+  "policy": [
+    "Scene positions are temporary source-backed observations, not persistent NPC current_state.location_id values.",
+    "Unknown exact clock times and event durations remain null; sequence numbers express order only.",
+    "Only explicitly named roster NPCs are listed; group membership is marked incomplete where the novel does not enumerate everyone.",
+    "Knowledge events are one-to-one and source-scoped; they do not fan out to all NPCs or create omniscient knowledge.",
+    "The scene timeline does not create a live save, activate NPC autonomy, or force the player's character into the scene."
+  ]
+}
