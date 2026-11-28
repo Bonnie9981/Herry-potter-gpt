@@ -8,7 +8,7 @@ class LocationNavigationTests(unittest.TestCase):
         self.data = {
             "locations": [
                 {"location_id": "entrance", "connections": [
-                    {"target_id": "hall", "duration_minutes": 3, "status": "simulation_rule", "source_ids": [], "edge_id": "e1"}
+                    {"target_id": "hall", "duration_minutes": 3, "status": "simulation_rule", "source_ids": ["SRC-TEST-ROUTE"], "edge_id": "e1"}
                 ]},
                 {"location_id": "hall", "connections": [
                     {"target_id": "library", "duration_minutes": 4, "status": "simulation_rule", "source_ids": [], "edge_id": "e2"},
@@ -35,6 +35,10 @@ class LocationNavigationTests(unittest.TestCase):
             {"location_id": "b", "spatial_group_id": "castle", "connections": []},
         ]}
         self.assertEqual(find_route(data, "a", "b")["status"], "no_verified_route")
+
+    def test_edge_without_provenance_is_rejected(self):
+        self.data["locations"][0]["connections"][0]["source_ids"] = []
+        self.assertEqual(find_route(self.data, "entrance", "library")["status"], "no_verified_route")
 
     def test_unknown_or_untrusted_edges_are_ignored(self):
         self.data["locations"][0]["connections"][0]["status"] = "unverified"
@@ -63,6 +67,17 @@ class LocationNavigationTests(unittest.TestCase):
     def test_unknown_location_and_same_location(self):
         self.assertEqual(find_route(self.data, "missing", "library")["status"], "unknown_location")
         self.assertEqual(find_route(self.data, "library", "library")["status"], "already_there")
+
+    def test_actual_hogwarts_index_has_no_invented_routes(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
+        audit = audit_location_graph(actual)
+        self.assertEqual(audit["location_count"], 38)
+        self.assertEqual(audit["edge_count"], 0)
+        self.assertEqual(audit["usable_edge_count"], 0)
+        self.assertFalse(audit["route_graph_ready"])
 
     def test_graph_audit_reports_unusable_edges(self):
         audit = audit_location_graph(self.data)
