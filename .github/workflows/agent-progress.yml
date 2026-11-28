@@ -50,6 +50,8 @@ jobs:
         run: python scripts/validate_data.py
       - name: Audit location graph
         run: python scripts/audit_location_graph.py
+      - name: Audit PS7 opening route on its evidenced date
+        run: python scripts/audit_location_graph.py --date 1991-09-01
       - name: Validate location evidence
         run: python scripts/validate_location_evidence.py
       - name: Validate primary chapter locator audit
