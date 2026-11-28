@@ -47,3 +47,11 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 以 source_registry 連結原始專案文件，並新增四學院／幽靈、七人球隊、金探子計分及未知節慶日期測試。
 - 最新 CI：32 新版測試及 29 原始物件測試全部通過。
 - **仍 FAIL：** 地點路線、樓層、門禁與耗時沒有足夠來源，不可用這份參考庫假裝已完成可導航城堡地圖。
+
+
+## 後續補強：來源章節式空間分組（2026-11-28）
+- `database/locations.json` 新增 spatial_groups，依原始地點索引章節分為城堡公共空間、學院交誼廳、教學專用空間、校園周邊及校外聚落；對話恢復但無法分類的「交誼廳」維持 recovered_unclassified。
+- 六個對話恢復名稱（圖書館、大廳、庭院、魔咒學教室、溫室、黑湖）補上原始地點索引的交叉來源 ID；分組本身有來源章節 locator。
+- 明確聲明 spatial_group 只作分類，不表示父子包含、樓層、相鄰、路徑、距離、耗時或門禁；connections 與 travel_time 仍不虛構。
+- `validate_data.py` 與世界資料測試已加入分組 ID 及證據關聯檢查；待最新 CI 結果確認。
+- **仍 FAIL：** 可計算城堡路線圖及移動時間尚未建立。
