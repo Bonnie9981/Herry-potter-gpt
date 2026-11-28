@@ -41,3 +41,9 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 地點索引由 8 擴充至 29 個名稱，新增 parent/level/connections/travel time/access/source 欄位；未知值保留 null。
 - 新增 1991-1992 課程參考資料，包含七門一年級必修、飛行課、三年級起選修、教授及考試年級；未捏造週課表時間。
 - **仍 FAIL：** connections、樓層、門禁與移動耗時仍未有可核實資料，尚不能計算實際路線。
+
+### 第二輪資料整理（2026-11-28）
+- 新增 database/hogwarts_reference.json：四學院、代表幽靈、肖像規則、校規、級長制度、魁地奇球隊與計分、學年節點。
+- 以 source_registry 連結原始專案文件，並新增四學院／幽靈、七人球隊、金探子計分及未知節慶日期測試。
+- 最新 CI：32 新版測試及 29 原始物件測試全部通過。
+- **仍 FAIL：** 地點路線、樓層、門禁與耗時沒有足夠來源，不可用這份參考庫假裝已完成可導航城堡地圖。
