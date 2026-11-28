@@ -136,6 +136,6 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - unknown／conflict schedule、未知前置條件、無 evidence reference、未授權知識、未記錄目標與不可信行動來源均被阻擋。
 - verified／canon_confirmed 行動需 source_ids；候選平手回傳 conflict；planner 不會修改 NPC、時間或世界狀態。
 - 新增 15 項測試，包含純函式無副作用檢查。
-- Agent Review Progress #385 PASS：37 JSON、107 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #183 PASS。
+- Agent Review Progress #391 PASS：37 JSON、107 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #186 PASS。
 - 16 項行動規劃測試確認未知日程、未記錄目標、缺少前置證據、位置不一致、未知知識及不可信 action source 均會阻擋；最高優先權平手不任意選擇，planner 不修改輸入狀態。
 - **A03 維持 PASS WITH NOTES。** 這不是完整自主 agent：候選 action 仍需由已知目標／規則生成，且現有 NPC 缺少 live state、真實行程與位置圖。
