@@ -629,6 +629,43 @@
       "verification_status": "partially_verified",
       "scope": "Book-referenced secret passages; year and knowledge gating required",
       "url": "https://www.hp-lexicon.org/thing/secret-passages/"
+    },
+    {
+      "source_id": "SRC-BOOK-CHAMBER-SECRETS",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "Chapters 12–13: The Polyjuice Potion; The Very Secret Diary",
+      "verification_status": "partially_verified",
+      "scope": "1992–1993 second-year narrative; later than the target simulation year",
+      "title": "Harry Potter and the Chamber of Secrets"
+    },
+    {
+      "source_id": "SRC-BOOK-GOBLET-OF-FIRE",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "Chapters 17 and 21: The Four Champions; The House-Elf Liberation Front",
+      "verification_status": "partially_verified",
+      "scope": "1994–1995 fourth-year narrative; use only as later corroboration of persistent architecture, not as direct proof of 1991–1992 state",
+      "title": "Harry Potter and the Goblet of Fire"
+    },
+    {
+      "source_id": "SRC-BOOK-ORDER-OF-PHOENIX",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "Chapter 32: Out of the Fire",
+      "verification_status": "partially_verified",
+      "scope": "1995–1996 fifth-year narrative; not direct evidence for 1991–1992 floor placement",
+      "title": "Harry Potter and the Order of the Phoenix"
+    },
+    {
+      "source_id": "SRC-WW-HUFFLEPUFF-COMMON-ROOM",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "Official Rowling writing hosted by Wizarding World; external source",
+      "verification_status": "partially_verified",
+      "scope": "Authorial supplementary description of the corridor shared by the kitchens and Hufflepuff common-room entrance",
+      "title": "J.K. Rowling, Hufflepuff Common Room",
+      "url": "https://www.harrypotter.com/writing-by-jk-rowling/hufflepuff-common-room"
     }
   ],
   "claim_record_template": {
