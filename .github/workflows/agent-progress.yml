@@ -18,7 +18,8 @@ on:
       - "scripts/npc_action_planner.py"
       - "scripts/location_navigation.py"
       - "scripts/audit_location_graph.py"
-      - "scripts/validate_location_evidence.py"\n      - "scripts/validate_location_primary_locator_audit.py"
+      - "scripts/validate_location_evidence.py"
+      - "scripts/validate_location_primary_locator_audit.py"
       - "engine/LOCATION_NAVIGATION.md"
       - "tests/**"
       - ".github/workflows/agent-progress.yml"
@@ -87,6 +88,7 @@ jobs:
           path: |
             build/agent-progress.txt
             build/catalogue-source-index.json
-            build/npc-reference-index.json\n            database/location_primary_locator_audit.json
+            build/npc-reference-index.json
+            database/location_primary_locator_audit.json
           if-no-files-found: error
           retention-days: 30
