@@ -143,3 +143,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新版 41 tests PASS；原始物件互動 29 tests PASS。
 - 課程教師摘要皆有來源及範圍限制；不會將部分人物印象轉成完整人格或固定課堂行為。
 - 開局仍 BLOCKED：每週課表與可計算地點圖仍未完成。
+
+## 第八輪：NPC 家族與行為／知識邊界紅隊檢查（2026-11-28）
+- 新增家族網涵蓋 Weasley、Potter／Dursley、Malfoy、Longbottom；每條關係邊附來源 ID 與時間範圍，offstage relatives 不會自動成為 active NPC。
+- 風險控制：不將親屬關係推導成親密／信任，不將後世子女與婚姻提前，不把推測性 Weasley 祖系納入已確認圖。
+- 行為參考僅納入 9 位 roster NPC 的官方補充摘要；未被來源支持的私人目標、恐懼、日程與衝突反應保留 unknown。
+- 知識政策要求每筆 NPC knowledge 有取得管道、事件／人物／文件來源、取得時間、信心及揭露範圍；本輪未指定任何秘密持有人，避免錯誤洩漏劇情。
+- 新增測試覆蓋來源登錄、圖端點、roster 狀態、行為證據 provenance 與 knowledge template；待 CI 實際驗收。
+- 紅隊仍保留 P1：沒有 active NPC state、真實行程與自主決策引擎；此輪不能視為已解決 NPC autonomy。
