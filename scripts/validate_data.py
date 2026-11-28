@@ -63,6 +63,9 @@ def main() -> int:
     locations = safe_read("database/locations.json").get("locations", [])
     location_ids = {item.get("location_id") for item in locations}
     for i, item in enumerate(locations):
+        for source_id in item.get("source_ids", []):
+            if source_id not in source_ids:
+                errors.append(f"locations[{i}] references unknown source_id {source_id}")
         for field in ("parent_id", "level", "zone_type", "connections",
                       "travel_time_estimate_minutes", "access_rules", "source_ids"):
             if field not in item:
@@ -99,6 +102,12 @@ def main() -> int:
                     errors.append(f"{catalogue_name}.{collection}[{i}] references unknown source_id {source_id}")
 
     npcs = safe_read("database/npcs.json")
+    curriculum_ref = world.get("references", {}).get("curriculum")
+    if curriculum_ref:
+        curriculum = safe_read("database/" + curriculum_ref)
+        for source_id in curriculum.get("sources", []):
+            if source_id not in source_ids:
+                errors.append(f"curriculum references unknown source_id {source_id}")
     for roster_ref in npcs.get("reference_roster_refs", []):
         if not (ROOT / "database" / roster_ref).is_file():
             errors.append(f"NPC reference roster does not resolve: {roster_ref}")
