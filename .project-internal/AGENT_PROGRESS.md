@@ -245,7 +245,7 @@
 - 新增 `scripts/location_navigation.py`：以有向圖 Dijkstra 找最短時間路徑；只接受明確標記的可信邊，且每條邊都必須有 source/rule ID。移動樓梯未確認對齊、門禁未知／未授權、通道封閉或未驗證時拒絕通行；不自動補反向邊。
 - 新增 `scripts/audit_location_graph.py`、`engine/LOCATION_NAVIGATION.md` 與導航測試，包含最短路徑、方向性、未知路線、門禁、封閉通道、移動樓梯與來源缺失。
 - 加入來源登錄 `SRC-SIM-LOCATION-ROUTE-RULES`，明確區分模擬器路線規則與正典地圖來源。
-- **CI 驗收完成：** Agent Review Progress #437 PASS；Validate simulation data #207 PASS。38 個 JSON 檔通過；新版 unittest 125 tests PASS；原始物件互動 29 tests PASS；9 條地點證據通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
+- **CI 驗收完成：** Agent Review Progress #443 PASS；Validate simulation data #210 PASS。38 個 JSON 檔通過；新版 unittest 125 tests PASS；原始物件互動 29 tests PASS；9 條地點證據通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
 - 地點圖稽核輸出 38 nodes、0 edges、0 usable edges，route_graph_ready=false；此結果符合現有來源資料，不以零邊假裝已完成路線圖。
 - **A03 維持 PASS WITH NOTES；A09 開局仍 BLOCKED。** 目前沒有逐條原著定位的可用路線，沒有添加推測的樓層、走廊、門或移動時間。
 
