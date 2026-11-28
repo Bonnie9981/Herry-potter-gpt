@@ -99,3 +99,5 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 紅隊要求分組不得被誤讀成可通行地圖，因此明確禁止從分類推導 parent/adjacency/path/floor/distance/travel time/access；未知仍維持 null／空陣列。
 - 對話恢復的六個名稱增加原始索引交叉 source_id；validator 檢查 group id 與 evidence source id 必須附著於同一地點紀錄。
 - 最新 CI 尚待執行；不因新增分類就解除 RT-A09-02。
+
+- 第五輪地點分組變更已由 Agent Review Progress #141 PASS；26 JSON 檔驗證、來源索引建置、isolated dry-run、33 tests 與 29 項原始物件回歸全部通過。此結果只驗證分組與欄位一致性，不解除路線圖 P1。
