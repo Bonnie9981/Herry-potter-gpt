@@ -139,6 +139,25 @@
       "route_authorized": false,
       "travel_time_minutes": null,
       "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-008",
+      "from_id": "slytherin_dungeons",
+      "relation_type": "located_within",
+      "to_id": "dungeon_area",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1992-1993"
+      ],
+      "time_scope": "Chamber of Secrets Chapter 12; second-year scene",
+      "source_ids": [
+        "SRC-BOOK-CHAMBER-SECRETS"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The Slytherin common room is reached behind a concealed stone door in the underground dungeon passages and is itself described as a low underground room. This does not establish an Entrance Hall connection.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
     }
   ]
 }
