@@ -31,3 +31,9 @@
 - 新增跨午夜、時區偏移、英國夏令時間切換及 action event link 測試。
 - 最新 CI #92/#51：新版 29 tests PASS；原始物件 29 tests PASS。
 - **仍 FAIL：** 尚無完整路徑規劃、課表排程、NPC 決策與事件觸發引擎；此工具只負責確定性時間計算。
+
+
+### 最小整合路徑驗證（2026-11-28）
+- 新增隔離式 dry-run：空白 save template → action clock → event log → NPC observed knowledge provenance → inventory ownership invariant → JSON serialize/restore。
+- GitHub Actions #122 對應新版 33 tests PASS、原始物件互動 29 tests PASS，dry-run step PASS。
+- **仍 FAIL：** 這只是 mechanics smoke test，沒有真正的 NPC 決策、城堡 pathfinding、課表排程或完整世界事件引擎；不能以此核准正式開局。
