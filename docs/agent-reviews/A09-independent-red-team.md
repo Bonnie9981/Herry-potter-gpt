@@ -60,3 +60,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增 6 項時鐘測試；最新 GitHub Actions Agent Review Progress #92 PASS、Validate simulation data #51 PASS。
 - 最新測試數：新版 29 tests PASS，原始物件互動 29 tests PASS，共 58 tests；25 JSON 檔驗證通過。
 - 這項補強降低了時鐘計算風險，但不改變 RT-A09-04：尚未具備完整移動路徑、NPC 決策、課表排程與世界事件模擬，因此開局仍 BLOCKED。
+
+## 第二輪資料庫擴充（2026-11-28）
+- 新增 database/hogwarts_reference.json，結構化四學院、幽靈、肖像、校規、學生職務、魁地奇及學年節點。
+- 新增三項測試及來源／四學院／幽靈一致性驗證。
+- 最新 Actions Agent Review Progress #102 與 Validate simulation data #56 均 PASS；32 個新版測試、29 個原始物件測試及 26 個 JSON 檔驗證通過。
+- 尚未解除 RT-A09-02：資料庫仍沒有足以計算路線的城堡連接圖。
