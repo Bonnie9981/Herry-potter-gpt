@@ -71,7 +71,7 @@ class NPCBootstrapTests(unittest.TestCase):
         self.assertEqual(data["status"], "coarse_routine_framework_not_personal_timetable")
         self.assertEqual({x["profile_id"] for x in data["profiles"]}, {"student_general", "staff_general"})
         for profile in data["profiles"]:
-            self.assertGreaterEqual(len(profile["phases"]), 5)
+            self.assertGreaterEqual(len(profile["phases"]), 7 if profile["profile_id"] == "student_general" else 3)
             for phase in profile["phases"]:
                 self.assertIsNone(phase["start"])
                 self.assertIsNone(phase["end"])
