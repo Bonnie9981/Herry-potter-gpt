@@ -29,6 +29,8 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
         row = next(item for item in self.audit["records"] if item["claim_id"] == "LOC-EV-008")
         self.assertEqual(row["target_year_applicability"], "not_applicable_to_1991_1992_without_first_year_evidence")
         self.assertFalse(row["route_authorized"])
+        self.assertTrue(row["primary_text_checked"])
+        self.assertIn("does not explicitly state", row["primary_text_inspections"][0]["limitations"])
 
     def test_slytherin_common_room_has_second_year_primary_locator_only(self):
         row = next(item for item in self.audit["records"] if item["claim_id"] == "LOC-EV-005")
