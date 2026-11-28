@@ -105,7 +105,7 @@
       ],
       "goals": [],
       "fears": [],
-      "social_approach": "公開場合常以家世與身份建立優勢；具體對象反應仍需由事件決定",
+      "social_approach": null,
       "conflict_response": null,
       "habits": [],
       "unknown_dimensions": [
@@ -154,7 +154,14 @@
       "social_approach": null,
       "conflict_response": null,
       "habits": [
-        "與 George 共同策劃惡作劇"
+        {
+          "value": "與 George 共同策劃惡作劇",
+          "source_ids": [
+            "SRC-WW-FRED-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
       ],
       "unknown_dimensions": [
         "個人與 George 不同的心理特質",
@@ -179,7 +186,14 @@
       "social_approach": null,
       "conflict_response": null,
       "habits": [
-        "與 Fred 共同策劃惡作劇"
+        {
+          "value": "與 Fred 共同策劃惡作劇",
+          "source_ids": [
+            "SRC-WW-GEORGE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
       ],
       "unknown_dimensions": [
         "個人與 Fred 不同的心理特質",
