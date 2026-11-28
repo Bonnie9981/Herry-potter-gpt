@@ -159,3 +159,10 @@
 - dry-run fixture 同步補上 direct_observation acquisition channel；測試曾因 fixture 與新契約不一致而失敗，已修正並重新執行。
 - Agent Review Progress #275：PASS；33 JSON files validated；新版 50 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
 - 這是知識欄位與資料驗證層的進展，不代表已建立角色的活躍知識、秘密持有人或完整 NPC 自主生活。
+
+## 1991–1992 世界事件時間線擴充（2026-11-28）
+- 新增 `database/world_event_timeline_1991-1992.json`：14 個第一集主線事件節點，使用原著章節級 locator。
+- 時間精度分級：已知生日／學年／節慶日期才填 date；其他事件保留 null，order 僅表敘事先後。
+- location index 新增 8 個第一集場景名稱，皆標記 chapter-reference-only，未推導樓層、路線或耗時。
+- world.json 掛接事件時間線；新增 `tests/test_world_event_timeline.py` 4 項測試，檢查事件 ID／順序、來源與參與者／地點端點、日期精度及 NPC 知識不自動同步。
+- CI 待本輪提交觸發後驗收。
