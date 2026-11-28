@@ -166,3 +166,10 @@
 - location index 新增 8 個第一集場景名稱，皆標記 chapter-reference-only，未推導樓層、路線或耗時。
 - world.json 掛接事件時間線；新增 `tests/test_world_event_timeline.py` 4 項測試，檢查事件 ID／順序、來源與參與者／地點端點、日期精度及 NPC 知識不自動同步。
 - CI 待本輪提交觸發後驗收。
+
+### 第一學年事件時間線 CI 驗收（Agent Review Progress #297，2026-11-28）
+- 34 JSON files validated；新版 54 tests PASS；原始物件互動 29 tests PASS。
+- NPC source index 40/40 matched、0 unresolved；catalogue source index 83/83 matched、0 unresolved。
+- isolated mechanics dry-run PASS；事件時間線測試檢查 14 個事件的唯一 ID／順序、來源、參與者、地點端點、日期精度與知識不自動同步。
+- 首次測試發現聖誕事件使用未登錄的交誼廳 ID；已改用 roster 中的葛來分多塔交誼廳 ID，並補登霍格華茲特快車場景後重跑通過。
+- 本次驗收只證明事件骨架與引用一致，不代表所有事件日期、路線、目擊者及秘密知情者已完整恢復。
