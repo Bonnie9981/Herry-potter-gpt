@@ -24,7 +24,7 @@ class WorldDataIntegrityTests(unittest.TestCase):
         recovered=next(x for x in data["locations"] if x["location_id"]=="common_room")
         self.assertEqual(recovered["spatial_group_id"],"recovered_unclassified")
         edges = [edge for location in data["locations"] for edge in location["connections"]]
-        self.assertEqual(len(edges), 4)
+        self.assertEqual(len(edges), 9
         self.assertEqual({edge["valid_dates"][0] for edge in edges}, {"1991-09-01"})
         self.assertTrue(all(edge["duration_source_status"] == "simulation_rule" and edge["duration_note"] for edge in edges))
         self.assertTrue(all(edge["status"] == "simulation_rule" for edge in edges))
