@@ -237,3 +237,10 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 任何未驗證邊、無來源邊、門禁未確認、封閉通道、移動樓梯未對齊均不可使用。
 - 真實資料盤點結果：38 個地點、7 個 spatial groups、0 條 connections。當前地圖沒有可計算路線，故 route engine 只能通過合成圖測試。
 - **待 CI 驗收；開局維持 BLOCKED。** RT-A09-02（可計算且有證據的地圖）未解除；RT-A09-04 端到端移動仍未解除。
+
+
+## 第十七輪：位置證據庫獨立紅隊檢查（2026-11-28）
+- 位置證據採 claim-level provenance；外部 Lexicon 條目均標為 secondary_reference，不可單獨宣告 canon 或授權 route edge。
+- 9 條空間線索均 route_usable=false，保留多學年時間範圍與不確定語氣；沒有把 fan floor plan 當成官方地圖。
+- 新增驗證器檢查來源、地點、時間範圍及 secondary-to-canon 升格漏洞。
+- **開局維持 BLOCKED。** 目前 38 個地點、0 條路線邊；RT-A09-02 未解除。
