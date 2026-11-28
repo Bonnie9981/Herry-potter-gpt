@@ -79,3 +79,8 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新增 `database/npc_knowledge_policy.json`：強制知識個體化，要求 acquisition channel、事件／人物／文件來源、取得時間、信心與揭露範圍；秘密、傳聞、推論及玩家行動均有隔離規則。
 - 新增 7 項測試，檢查家族圖端點／來源、roster 與 offstage 狀態、行為主張來源與時間範圍、知識欄位及秘密隔離規則。
 - 本輪只建立 reference graph 與 knowledge policy；尚未替任何 NPC 建立 active knowledge、私密秘密持有人、真實日程或自主決策狀態。CI 尚待本次提交觸發後驗收。
+
+### CI 紅隊回饋與即時修正（Agent Review Progress #256）
+- 首次測試發現兩個資料契約問題：Ginny 在 1991-1992 尚未入學，不能標記為當學年 roster NPC；雙胞胎的 habits 使用純文字，未附 provenance。
+- 修正：Ginny 改為 offstage_reference；Fred／George 惡作劇習慣改為帶來源與時間範圍的 claim object；Draco 的無來源 social_approach 暫時清空。
+- 失敗測試暴露的資料契約已修正，等待下一次 CI 複驗。
