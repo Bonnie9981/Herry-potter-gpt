@@ -1,0 +1,1427 @@
+{
+  "schema_version": "1.0.0",
+  "roster_id": "ROSTER-HOGWARTS-1991-1992",
+  "status": "reference_profiles_not_active_simulation_states",
+  "purpose": "將1991-1992名冊中已知的人物身份與來源摘要整理成可供主持器查詢的人物參考層；不等同完整角色卡。",
+  "source_policy": [
+    "此檔只承接原始人物索引已有的事實；沒有來源支持的性格、秘密、家庭細節、日程與即時位置不得自行填入。",
+    "source_status 為 canon_partial 或 unverified 的人物不得升級為 canon_confirmed。",
+    "reference profile 不會自動建立為任何 SIM 的活躍 NPC 狀態。",
+    "人物的私人知識、秘密、記憶與關係必須逐筆建立來源和事件依據；不得從其他 NPC 複製。"
+  ],
+  "completeness_policy": {
+    "staff_behavioral_evidence": "只在原始教職員索引有明確摘要時收錄；摘要不是完整人格模型。",
+    "student_behavioral_evidence": "目前原始學生索引只提供身份／學院／年級／少數職務關係，不足以建立完整性格。",
+    "unknown_fields": "保留在 missing_data，不以常見印象或電影形象補齊。"
+  },
+  "summary": {
+    "staff": 17,
+    "students": 23,
+    "total": 40,
+    "active_states": 0
+  },
+  "profiles": [
+    {
+      "npc_id": "albus_dumbledore",
+      "name": "Albus Dumbledore",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "校長",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "校長"
+      ],
+      "behavioral_evidence": [
+        "備受尊敬的巫師",
+        "溫和而洞察力深",
+        "行事常保留餘地"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "阿不思・鄧不利多"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "minerva_mcgonagall",
+      "name": "Minerva McGonagall",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "副校長、變形學教授、葛來分多院長",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "副校長、變形學教授、葛來分多院長"
+      ],
+      "behavioral_evidence": [
+        "嚴格",
+        "公正",
+        "能力高",
+        "重視規矩與學生"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "米奈娃・麥"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "filius_flitwick",
+      "name": "Filius Flitwick",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "符咒學教授、雷文克勞院長",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "符咒學教授、雷文克勞院長"
+      ],
+      "behavioral_evidence": [
+        "擅長符咒",
+        "教學細緻",
+        "曾有決鬥高手名聲"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "菲力・孚立維"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "severus_snape",
+      "name": "Severus Snape",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "魔藥學教授、史萊哲林院長",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "魔藥學教授、史萊哲林院長"
+      ],
+      "behavioral_evidence": [
+        "精通魔藥",
+        "嚴厲",
+        "偏袒史萊哲林",
+        "與部分學生關係緊張"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "賽佛勒斯・石內卜"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "quirinus_quirrell",
+      "name": "Quirinus Quirrell",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "黑魔法防禦術教授",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "黑魔法防禦術教授"
+      ],
+      "behavioral_evidence": [
+        "外表緊張",
+        "說話結巴",
+        "其實際情況涉及第一年主線秘密；此處不展開秘密"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "奎里納斯・奎若"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "pomona_sprout",
+      "name": "Pomona Sprout",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "藥草學教授、赫夫帕夫院長",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "藥草學教授、赫夫帕夫院長"
+      ],
+      "behavioral_evidence": [
+        "務實",
+        "照料植物",
+        "重視學生安全"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "波莫娜・芽菜"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "cuthbert_binns",
+      "name": "Cuthbert Binns",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "魔法史教授",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "魔法史教授"
+      ],
+      "behavioral_evidence": [
+        "幽靈教授",
+        "授課方式枯燥",
+        "對學生反應不敏感"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "卡斯伯特・賓斯"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "aurora_sinistra",
+      "name": "Aurora Sinistra",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "天文學教授",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "天文學教授"
+      ],
+      "behavioral_evidence": [
+        "負責天文課與夜間觀測"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "奧羅拉・辛尼斯塔"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "rolanda_hooch",
+      "name": "Rolanda Hooch",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "飛行課教師、魁地奇裁判",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "飛行課教師、魁地奇裁判"
+      ],
+      "behavioral_evidence": [
+        "負責一年級飛行課",
+        "對飛行安全嚴格"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "羅蘭達・胡奇夫人"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "rubeus_hagrid",
+      "name": "Rubeus Hagrid",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "鑰匙管理員、獵場看守",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "鑰匙管理員、獵場看守"
+      ],
+      "behavioral_evidence": [
+        "與校園周邊及禁忌森林關係密切",
+        "1991年不是奇獸飼育學教授"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "魯霸・海格"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "argus_filch",
+      "name": "Argus Filch",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "管理員",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "管理員"
+      ],
+      "behavioral_evidence": [
+        "管理校舍",
+        "處理違規",
+        "對學生惡作劇深惡痛絕"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "阿各・飛七"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "poppy_pomfrey",
+      "name": "Poppy Pomfrey",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "校醫",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "校醫"
+      ],
+      "behavioral_evidence": [
+        "負責醫療翼與學生傷病"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "波比・龐芮夫人"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "sybill_trelawney",
+      "name": "Sybill Trelawney",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "算命學教師",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "算命學教師"
+      ],
+      "behavioral_evidence": [
+        "1991年任教算命學；個人性格資料未在本來源索引詳述"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "西碧・崔老妮"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "bathsheda_babbling",
+      "name": "Bathsheda Babbling",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "古代神秘文字研究教師；拼法待核對",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "古代神秘文字研究教師；拼法待核對"
+      ],
+      "behavioral_evidence": [
+        "選修課教師；姓名拼法仍待核對"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "芭絲妲・芭布玲"
+      ],
+      "source_status": "unverified",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "septima_vector",
+      "name": "Septima Vector",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "算術占卜學教師",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "算術占卜學教師"
+      ],
+      "behavioral_evidence": [
+        "選修課教師；人物性格資料未在本來源索引詳述"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "薛提瑪・維克多"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "charity_burbage",
+      "name": "Charity Burbage",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "麻瓜研究教師",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "麻瓜研究教師"
+      ],
+      "behavioral_evidence": [
+        "選修課教師；人物性格資料未在本來源索引詳述"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "凱瑞蒂・布巴吉"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "silvanus_kettleburn",
+      "name": "Silvanus Kettleburn",
+      "category": "staff",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": "奇獸飼育學前任教師，已退休",
+        "house": null,
+        "year": null
+      },
+      "public_facts": [
+        "奇獸飼育學前任教師，已退休"
+      ],
+      "behavioral_evidence": [
+        "1991年已退休；曾任奇獸飼育學教師"
+      ],
+      "behavioral_evidence_status": "source_summary",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_aliases": [
+        "席爾瓦努斯・凱特伯教授"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "harry_potter",
+      "name": "Harry Potter",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "哈利・波特"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "ron_weasley",
+      "name": "Ron Weasley",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "榮恩・衛斯理"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "hermione_granger",
+      "name": "Hermione Granger",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "妙麗・格蘭傑"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "neville_longbottom",
+      "name": "Neville Longbottom",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "奈威・隆巴頓"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "seamus_finnigan",
+      "name": "Seamus Finnigan",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "西莫・斐尼干"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "dean_thomas",
+      "name": "Dean Thomas",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "丁・湯瑪斯"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "draco_malfoy",
+      "name": "Draco Malfoy",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "史萊哲林",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：史萊哲林",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "馬份・跩哥"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "vincent_crabbe",
+      "name": "Vincent Crabbe",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "史萊哲林",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：史萊哲林",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "文森・克拉"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "gregory_goyle",
+      "name": "Gregory Goyle",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "史萊哲林",
+        "year": "一年級"
+      },
+      "public_facts": [
+        "學院：史萊哲林",
+        "年級／身份：一年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "葛果・高爾"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "hannah_abbott",
+      "name": "Hannah Abbott",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "public_facts": [
+        "學院：赫夫帕夫",
+        "年級／身份：同屆"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "漢娜・艾寶"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "susan_bones",
+      "name": "Susan Bones",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "public_facts": [
+        "學院：赫夫帕夫",
+        "年級／身份：同屆"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "蘇珊・波恩"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "ernie_macmillan",
+      "name": "Ernie Macmillan",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "public_facts": [
+        "學院：赫夫帕夫",
+        "年級／身份：同屆"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "厄尼・麥米蘭"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "justin_finch_fletchley",
+      "name": "Justin Finch-Fletchley",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "public_facts": [
+        "學院：赫夫帕夫",
+        "年級／身份：同屆"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "賈斯汀・方列"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "patil_name_unresolved",
+      "name": "帕蒂・巴提",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": null,
+        "year": "同屆；英文姓名／學院待核對"
+      },
+      "public_facts": [
+        "年級／身份：同屆；英文姓名／學院待核對"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "帕蒂・巴提"
+      ],
+      "source_status": "unverified",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "oliver_wood",
+      "name": "Oliver Wood",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "高年級；魁地奇隊長兼守門員"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：高年級；魁地奇隊長兼守門員"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "奧利佛・木透"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "percy_weasley",
+      "name": "Percy Weasley",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "五年級；級長"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：五年級；級長"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "派西・衛斯理"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "fred_weasley",
+      "name": "Fred Weasley",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "三年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：三年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "弗雷・衛斯理"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "george_weasley",
+      "name": "George Weasley",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "三年級"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：三年級"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "喬治・衛斯理"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "angelina_johnson",
+      "name": "Angelina Johnson",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "魁地奇隊員；年級待核對"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：魁地奇隊員；年級待核對"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "安潔莉娜・強生"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "alicia_spinnet",
+      "name": "Alicia Spinnet",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "魁地奇隊員；年級待核對"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：魁地奇隊員；年級待核對"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "艾莉西亞・史賓尼"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "katie_bell",
+      "name": "Katie Bell",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "魁地奇隊員；年級待核對"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：魁地奇隊員；年級待核對"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "凱蒂・貝爾"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "lee_jordan",
+      "name": "Lee Jordan",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "年級待核對"
+      },
+      "public_facts": [
+        "學院：葛來分多",
+        "年級／身份：年級待核對"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "李・喬丹"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    },
+    {
+      "npc_id": "cedric_diggory",
+      "name": "Cedric Diggory",
+      "category": "student",
+      "setting_period": "1991-1992",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "高年級；具體年級待核對"
+      },
+      "public_facts": [
+        "學院：赫夫帕夫",
+        "年級／身份：高年級；具體年級待核對"
+      ],
+      "behavioral_evidence": [],
+      "behavioral_evidence_status": "not_available_in_current_source",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_aliases": [
+        "卓克・塞德里克"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "missing_data": [
+        "精確年齡與生日",
+        "外觀細節",
+        "個性與行為證據",
+        "家庭與背景細節",
+        "私人目標與需求",
+        "個人秘密及知情者",
+        "日常行程與即時所在地",
+        "逐章原著定位"
+      ]
+    }
+  ]
+}
