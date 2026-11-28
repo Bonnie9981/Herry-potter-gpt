@@ -37,3 +37,8 @@ README、docs/MIGRATION_GAPS.md、docs/ORIGINAL_GPT_RECOVERED_SPEC.md、engine/M
 
 ## 建議下一步
 先做 source registry 與 timeline event provenance，不應先擴寫無來源百科條目。
+
+## 修正追蹤（2026-11-28）
+- 已新增 database/source_registry.json，將原始主持指令、NPC、物件、課程、地點、咒語及魔藥索引登錄為來源 ID。
+- 咒語／魔藥／地點／課程／roster 已連結 source_ids，CI 會驗證來源檔案與 ID。
+- **仍 FAIL：** source_locator 尚未逐項連至原著書名章節或官方頁面；原始專案索引不能代替原著章節證據。
