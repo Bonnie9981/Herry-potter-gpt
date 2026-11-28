@@ -37,6 +37,8 @@ jobs:
         run: python scripts/validate_data.py
       - name: Validate agent registry and progress board
         run: python scripts/check_agent_progress.py
+      - name: Run migration and world integrity tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Create progress snapshot
         run: |
           mkdir -p build
