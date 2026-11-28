@@ -1,0 +1,38 @@
+# A02 首輪審查：世界資料庫
+
+- 日期：2026-11-28
+- 檢查基準：development/agent-review-system，流程建立後 HEAD 4cc80e2857dd927639e0db9a1e66e5bae3ef6dfc
+- 結論：FAIL（世界資料不足以支援連續空間與校園日常模擬）
+
+## 檢查範圍
+database/world.json、database/locations.json、original/global/hogwarts/curriculum.md、original/global/hogwarts/canon-school-timeline.md、original/docs/霍格華茲資料庫完整度稽核.md。
+
+## 已確認
+1. world.json 的 calendar/time 全為 null，classes/items/events 為空陣列。
+2. locations.json 只有 8 個已確認名稱，source_status 為 conversation-summary，並非原始 GPT 匯出逐字稿。
+3. locations.json 沒有樓層、座標、相鄰關係、路線、距離、門禁、開放時間、常駐角色或逐地點來源欄位。
+4. curriculum.md 有七門一年級必修、飛行課與三年級起選修的摘要，但沒有可直接排課的每週課表。
+5. 資料庫完整度稽核本身已將地點、人物、課程與互動物件列為高優先缺口，且警告只增加名稱清單不代表可用。
+
+## 缺陷
+### A02-01｜P1｜地點無法構成可計算的空間圖
+- 證據：database/locations.json 僅有 location_id/name/status/interactions。
+- 影響：移動耗時、路線、相鄰房間、樓梯移動、門禁及 NPC 是否能及時抵達都只能臨場猜測。
+- 修正：新增 location schema，包含 parent_id、level、zone_type、connections、travel_time_estimate、access_rules、opening_hours、visibility、source_status、source_ids。未核實數值標 inference 或 unknown。
+
+### A02-02｜P1｜世界時鐘與課程表沒有可執行資料
+- 證據：world.json calendar/time 為 null；classes 為空；curriculum.md 只有科目摘要。
+- 影響：無法穩定判斷上課時間、課堂衝突、缺課、作業與 NPC 日程。
+- 修正：將原著可確認資料與 simulation_rule 課表分開；建立學期日曆、鐘點表模板與年級科目表，先標為推定，不冒充正典。
+
+### A02-03｜P2｜地點來源不可追溯到原始設定
+- 證據：locations.json 註明來源是對話摘要，圖書館第一事件內容未恢復。
+- 影響：可能誤把摘要或推測當成原始 GPT 設定。
+- 修正：保留目前八個名稱但標記來源層級；第一事件維持 not_recovered，等待原對話或附件。
+
+## 未確認
+- 原始 GPT 是否還有未匯出的城堡地圖或地點知識附件。
+- 原著沒有提供的精確距離、每週課表與開放時間不得推定為 canon。
+
+## 建議下一步
+先建立可標記 unknown 的空間圖與排課資料模型，再按可信來源填入；不要先大量新增未核實地點。
