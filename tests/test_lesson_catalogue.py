@@ -21,6 +21,10 @@ class LessonCatalogueTests(unittest.TestCase):
             self.assertFalse(subject["weekly_schedule_created"])
             if subject["teacher_id"] is not None:
                 self.assertIn(subject["teacher_id"], npc_ids, subject["subject_id"])
+            for evidence in subject.get("primary_text_lesson_evidence", []):
+                self.assertIn(evidence["source_id"], source_ids)
+                self.assertIn(evidence["teacher_id"], npc_ids)
+                self.assertIsNone(evidence["exact_clock_time"])
         creatures = next(x for x in subjects if x["subject_id"] == "care_of_magical_creatures")
         self.assertIsNone(creatures["teacher_id"])
         self.assertFalse(creatures["first_year_required"])
