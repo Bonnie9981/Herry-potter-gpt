@@ -1,0 +1,3301 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "reference_seed_not_live_simulation",
+  "scenario_start": {
+    "world_datetime": null,
+    "date": null,
+    "time": null,
+    "location_id": null,
+    "initialization_required": true
+  },
+  "source_policy": [
+    "本檔為選定 1991-1992 年代後可用的 NPC 初始狀態種子，不是已啟動的 SIM 存檔。",
+    "不替玩家選擇開局日期、時刻、角色或場景；未初始化前所有即時位置、活動與身體／情緒狀態均為 null/unknown。",
+    "僅預置 NPC 對自身姓名、已登錄職務、學院與年級的自我認知；不將全域百科內容複製成角色知識。",
+    "reference roster 明示非完整全校名冊；此 40 人不是全校所有 NPC。",
+    "後續場景、目擊、對話或文件閱讀產生的知識必須由事件引擎逐筆追加，不得回填到開局前。",
+    "官方補充資料的回顧性特徵不得自動成為 1991 年角色的私人目標、恐懼或記憶。"
+  ],
+  "counts": {
+    "staff": 17,
+    "students": 23,
+    "total": 40,
+    "live_states": 0,
+    "seeded_self_knowledge": 102
+  },
+  "state_contract": {
+    "current_state_requires_event_or_explicit_initialization": true,
+    "unknown_location_must_remain_null": true,
+    "unknown_schedule_must_remain_empty": true,
+    "relationship_values_require_evidence": true,
+    "private_goals_require_source_or_simulation_event": true,
+    "plot_secrets_require_explicit_holder_and_disclosure_gate": true
+  },
+  "records": [
+    {
+      "npc_id": "albus_dumbledore",
+      "name": "Albus Dumbledore",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "校長",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-ALBUS_DUMBLEDORE",
+            "claim": "本人身分為 Albus Dumbledore",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-ALBUS_DUMBLEDORE",
+            "claim": "本人職務為：校長",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "minerva_mcgonagall",
+      "name": "Minerva McGonagall",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "副校長、變形學教授、葛來分多院長",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-MINERVA_MCGONAGALL",
+            "claim": "本人身分為 Minerva McGonagall",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-MINERVA_MCGONAGALL",
+            "claim": "本人職務為：副校長、變形學教授、葛來分多院長",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "filius_flitwick",
+      "name": "Filius Flitwick",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "符咒學教授、雷文克勞院長",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-FILIUS_FLITWICK",
+            "claim": "本人身分為 Filius Flitwick",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-FILIUS_FLITWICK",
+            "claim": "本人職務為：符咒學教授、雷文克勞院長",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "severus_snape",
+      "name": "Severus Snape",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "魔藥學教授、史萊哲林院長",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-SEVERUS_SNAPE",
+            "claim": "本人身分為 Severus Snape",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-SEVERUS_SNAPE",
+            "claim": "本人職務為：魔藥學教授、史萊哲林院長",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "quirinus_quirrell",
+      "name": "Quirinus Quirrell",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "黑魔法防禦術教授",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-QUIRINUS_QUIRRELL",
+            "claim": "本人身分為 Quirinus Quirrell",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-QUIRINUS_QUIRRELL",
+            "claim": "本人職務為：黑魔法防禦術教授",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "pomona_sprout",
+      "name": "Pomona Sprout",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "藥草學教授、赫夫帕夫院長",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-POMONA_SPROUT",
+            "claim": "本人身分為 Pomona Sprout",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-POMONA_SPROUT",
+            "claim": "本人職務為：藥草學教授、赫夫帕夫院長",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "cuthbert_binns",
+      "name": "Cuthbert Binns",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "魔法史教授",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-CUTHBERT_BINNS",
+            "claim": "本人身分為 Cuthbert Binns",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-CUTHBERT_BINNS",
+            "claim": "本人職務為：魔法史教授",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "aurora_sinistra",
+      "name": "Aurora Sinistra",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "天文學教授",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-AURORA_SINISTRA",
+            "claim": "本人身分為 Aurora Sinistra",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-AURORA_SINISTRA",
+            "claim": "本人職務為：天文學教授",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "rolanda_hooch",
+      "name": "Rolanda Hooch",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "飛行課教師、魁地奇裁判",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-ROLANDA_HOOCH",
+            "claim": "本人身分為 Rolanda Hooch",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-ROLANDA_HOOCH",
+            "claim": "本人職務為：飛行課教師、魁地奇裁判",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "rubeus_hagrid",
+      "name": "Rubeus Hagrid",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "鑰匙管理員、獵場看守",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-RUBEUS_HAGRID",
+            "claim": "本人身分為 Rubeus Hagrid",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-RUBEUS_HAGRID",
+            "claim": "本人職務為：鑰匙管理員、獵場看守",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "argus_filch",
+      "name": "Argus Filch",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "管理員",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-ARGUS_FILCH",
+            "claim": "本人身分為 Argus Filch",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-ARGUS_FILCH",
+            "claim": "本人職務為：管理員",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "poppy_pomfrey",
+      "name": "Poppy Pomfrey",
+      "category": "staff",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "校醫",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-POPPY_POMFREY",
+            "claim": "本人身分為 Poppy Pomfrey",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-POPPY_POMFREY",
+            "claim": "本人職務為：校醫",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "sybill_trelawney",
+      "name": "Sybill Trelawney",
+      "category": "staff",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "算命學教師",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-SYBILL_TRELAWNEY",
+            "claim": "本人身分為 Sybill Trelawney",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-SYBILL_TRELAWNEY",
+            "claim": "本人職務為：算命學教師",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "bathsheda_babbling",
+      "name": "Bathsheda Babbling",
+      "category": "staff",
+      "source_status": "unverified",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "古代神秘文字研究教師；拼法待核對",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-BATHSHEDA_BABBLING",
+            "claim": "本人身分為 Bathsheda Babbling",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-BATHSHEDA_BABBLING",
+            "claim": "本人職務為：古代神秘文字研究教師；拼法待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "septima_vector",
+      "name": "Septima Vector",
+      "category": "staff",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "算術占卜學教師",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-SEPTIMA_VECTOR",
+            "claim": "本人身分為 Septima Vector",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-SEPTIMA_VECTOR",
+            "claim": "本人職務為：算術占卜學教師",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "charity_burbage",
+      "name": "Charity Burbage",
+      "category": "staff",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "麻瓜研究教師",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-CHARITY_BURBAGE",
+            "claim": "本人身分為 Charity Burbage",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-CHARITY_BURBAGE",
+            "claim": "本人職務為：麻瓜研究教師",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "silvanus_kettleburn",
+      "name": "Silvanus Kettleburn",
+      "category": "staff",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": "奇獸飼育學前任教師，已退休",
+        "house": null,
+        "year": null
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-SILVANUS_KETTLEBURN",
+            "claim": "本人身分為 Silvanus Kettleburn",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "ROLE-SILVANUS_KETTLEBURN",
+            "claim": "本人職務為：奇獸飼育學前任教師，已退休",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STAFF-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_role_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "staff_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "harry_potter",
+      "name": "Harry Potter",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-HARRY_POTTER",
+            "claim": "本人身分為 Harry Potter",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-HARRY_POTTER",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-HARRY_POTTER",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "ron_weasley",
+      "name": "Ron Weasley",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-RON_WEASLEY",
+            "claim": "本人身分為 Ron Weasley",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-RON_WEASLEY",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-RON_WEASLEY",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "hermione_granger",
+      "name": "Hermione Granger",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-HERMIONE_GRANGER",
+            "claim": "本人身分為 Hermione Granger",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-HERMIONE_GRANGER",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-HERMIONE_GRANGER",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "neville_longbottom",
+      "name": "Neville Longbottom",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-NEVILLE_LONGBOTTOM",
+            "claim": "本人身分為 Neville Longbottom",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-NEVILLE_LONGBOTTOM",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-NEVILLE_LONGBOTTOM",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "seamus_finnigan",
+      "name": "Seamus Finnigan",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-SEAMUS_FINNIGAN",
+            "claim": "本人身分為 Seamus Finnigan",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-SEAMUS_FINNIGAN",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-SEAMUS_FINNIGAN",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "dean_thomas",
+      "name": "Dean Thomas",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-DEAN_THOMAS",
+            "claim": "本人身分為 Dean Thomas",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-DEAN_THOMAS",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-DEAN_THOMAS",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "draco_malfoy",
+      "name": "Draco Malfoy",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "史萊哲林",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-DRACO_MALFOY",
+            "claim": "本人身分為 Draco Malfoy",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-DRACO_MALFOY",
+            "claim": "本人所屬學院為：史萊哲林",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-DRACO_MALFOY",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "vincent_crabbe",
+      "name": "Vincent Crabbe",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "史萊哲林",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-VINCENT_CRABBE",
+            "claim": "本人身分為 Vincent Crabbe",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-VINCENT_CRABBE",
+            "claim": "本人所屬學院為：史萊哲林",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-VINCENT_CRABBE",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "gregory_goyle",
+      "name": "Gregory Goyle",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "史萊哲林",
+        "year": "一年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-GREGORY_GOYLE",
+            "claim": "本人身分為 Gregory Goyle",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-GREGORY_GOYLE",
+            "claim": "本人所屬學院為：史萊哲林",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-GREGORY_GOYLE",
+            "claim": "本人年級為：一年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "hannah_abbott",
+      "name": "Hannah Abbott",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-HANNAH_ABBOTT",
+            "claim": "本人身分為 Hannah Abbott",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-HANNAH_ABBOTT",
+            "claim": "本人所屬學院為：赫夫帕夫",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-HANNAH_ABBOTT",
+            "claim": "本人年級為：同屆",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "susan_bones",
+      "name": "Susan Bones",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-SUSAN_BONES",
+            "claim": "本人身分為 Susan Bones",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-SUSAN_BONES",
+            "claim": "本人所屬學院為：赫夫帕夫",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-SUSAN_BONES",
+            "claim": "本人年級為：同屆",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "ernie_macmillan",
+      "name": "Ernie Macmillan",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-ERNIE_MACMILLAN",
+            "claim": "本人身分為 Ernie Macmillan",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-ERNIE_MACMILLAN",
+            "claim": "本人所屬學院為：赫夫帕夫",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-ERNIE_MACMILLAN",
+            "claim": "本人年級為：同屆",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "justin_finch_fletchley",
+      "name": "Justin Finch-Fletchley",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "同屆"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-JUSTIN_FINCH_FLETCHLEY",
+            "claim": "本人身分為 Justin Finch-Fletchley",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-JUSTIN_FINCH_FLETCHLEY",
+            "claim": "本人所屬學院為：赫夫帕夫",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-JUSTIN_FINCH_FLETCHLEY",
+            "claim": "本人年級為：同屆",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "patil_name_unresolved",
+      "name": "帕蒂・巴提",
+      "category": "student",
+      "source_status": "unverified",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": null,
+        "year": "同屆；英文姓名／學院待核對"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-PATIL_NAME_UNRESOLVED",
+            "claim": "本人身分為 帕蒂・巴提",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "YEAR-PATIL_NAME_UNRESOLVED",
+            "claim": "本人年級為：同屆；英文姓名／學院待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "oliver_wood",
+      "name": "Oliver Wood",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "高年級；魁地奇隊長兼守門員"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-OLIVER_WOOD",
+            "claim": "本人身分為 Oliver Wood",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-OLIVER_WOOD",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-OLIVER_WOOD",
+            "claim": "本人年級為：高年級；魁地奇隊長兼守門員",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "percy_weasley",
+      "name": "Percy Weasley",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "五年級；級長"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-PERCY_WEASLEY",
+            "claim": "本人身分為 Percy Weasley",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-PERCY_WEASLEY",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-PERCY_WEASLEY",
+            "claim": "本人年級為：五年級；級長",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "fred_weasley",
+      "name": "Fred Weasley",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "三年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-FRED_WEASLEY",
+            "claim": "本人身分為 Fred Weasley",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-FRED_WEASLEY",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-FRED_WEASLEY",
+            "claim": "本人年級為：三年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "george_weasley",
+      "name": "George Weasley",
+      "category": "student",
+      "source_status": "canon_confirmed",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "三年級"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-GEORGE_WEASLEY",
+            "claim": "本人身分為 George Weasley",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-GEORGE_WEASLEY",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-GEORGE_WEASLEY",
+            "claim": "本人年級為：三年級",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "angelina_johnson",
+      "name": "Angelina Johnson",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "魁地奇隊員；年級待核對"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-ANGELINA_JOHNSON",
+            "claim": "本人身分為 Angelina Johnson",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-ANGELINA_JOHNSON",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-ANGELINA_JOHNSON",
+            "claim": "本人年級為：魁地奇隊員；年級待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "alicia_spinnet",
+      "name": "Alicia Spinnet",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "魁地奇隊員；年級待核對"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-ALICIA_SPINNET",
+            "claim": "本人身分為 Alicia Spinnet",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-ALICIA_SPINNET",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-ALICIA_SPINNET",
+            "claim": "本人年級為：魁地奇隊員；年級待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "katie_bell",
+      "name": "Katie Bell",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "魁地奇隊員；年級待核對"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-KATIE_BELL",
+            "claim": "本人身分為 Katie Bell",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-KATIE_BELL",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-KATIE_BELL",
+            "claim": "本人年級為：魁地奇隊員；年級待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "lee_jordan",
+      "name": "Lee Jordan",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "葛來分多",
+        "year": "年級待核對"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-LEE_JORDAN",
+            "claim": "本人身分為 Lee Jordan",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-LEE_JORDAN",
+            "claim": "本人所屬學院為：葛來分多",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-LEE_JORDAN",
+            "claim": "本人年級為：年級待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    },
+    {
+      "npc_id": "cedric_diggory",
+      "name": "Cedric Diggory",
+      "category": "student",
+      "source_status": "canon_partial",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "lifecycle_status": "reference_seed_not_live",
+      "identity": {
+        "role": null,
+        "house": "赫夫帕夫",
+        "year": "高年級；具體年級待核對"
+      },
+      "current_state": {
+        "location_id": null,
+        "activity": null,
+        "updated_at": null,
+        "condition": "unknown",
+        "status": "not_spawned"
+      },
+      "inner_state": {
+        "long_term_goals": [],
+        "short_term_goals": [],
+        "needs": [],
+        "fears": [],
+        "stress_response": null,
+        "status": "not_seeded"
+      },
+      "knowledge": {
+        "confirmed": [
+          {
+            "knowledge_id": "SELF-CEDRIC_DIGGORY",
+            "claim": "本人身分為 Cedric Diggory",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_identity_seed"
+          },
+          {
+            "knowledge_id": "HOUSE-CEDRIC_DIGGORY",
+            "claim": "本人所屬學院為：赫夫帕夫",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_house_seed"
+          },
+          {
+            "knowledge_id": "YEAR-CEDRIC_DIGGORY",
+            "claim": "本人年級為：高年級；具體年級待核對",
+            "knowledge_type": "observed",
+            "acquisition_channel": "self_awareness",
+            "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+            "acquired_at": null,
+            "confidence": 1,
+            "is_secret": false,
+            "disclosure_scope": "self_only",
+            "verification_status": "reference_year_seed"
+          }
+        ],
+        "beliefs": [],
+        "witnessed_events": [],
+        "heard_information": [],
+        "secrets": []
+      },
+      "memory": [],
+      "relationships": [],
+      "schedule": [],
+      "routine_profile_id": "student_general",
+      "explicit_unknowns": [
+        "scenario start timestamp",
+        "current location",
+        "current activity",
+        "personal short-term goals",
+        "private knowledge and secret holders",
+        "individual timetable",
+        "current emotional and physical condition"
+      ]
+    }
+  ]
+}
