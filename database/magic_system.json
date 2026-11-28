@@ -1,0 +1,30 @@
+{
+  "source": "User preference in conversation dated 2026-11-25 12:53 UTC",
+  "source_status": "recovered preference; exact original formula unavailable",
+  "talents": {
+    "scale": {"min":0,"max":100},
+    "design_rule":"各項天賦分開記錄，且對不同活動產生不同效果；不以單一總能力值取代。",
+    "specific_talent_names":"not_recovered"
+  },
+  "capability_layers": {
+    "knowledge":{"definition":"角色理解的原理、咒語、魔藥知識"},
+    "proficiency":{"definition":"透過練習累積的長期熟練程度"},
+    "current_performance":{"definition":"單次施法／製作時的即時表現，受當下狀態與條件影響"}
+  },
+  "spell_resolution": {
+    "power_depends_on":["施作者能力","知識","熟練度","當下表現","當下條件"],
+    "exact_formula":"not_recovered",
+    "failure_and_cost_tables":"not_recovered"
+  },
+  "potion_resolution": {
+    "strength_depends_on":["製作者能力","知識","熟練度","當下表現","材料與製作條件"],
+    "exact_formula":"not_recovered",
+    "recipe_and_failure_tables":"not_recovered"
+  },
+  "creation": {
+    "unlimited_custom_spells_and_magic_allowed":true,
+    "unlimited_custom_potions_allowed":true,
+    "validation_required":["效果","限制","代價","風險","測試結果"],
+    "must_not_assume_automatic_success":true
+  }
+}
