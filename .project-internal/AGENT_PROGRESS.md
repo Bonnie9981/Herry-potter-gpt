@@ -341,3 +341,10 @@
 - 更新 potion_system partial_recipe_contract，禁止把部分材料與觀察操作拼成完整配方；更新 spell／potion source_locator 與 first-year 課堂脈絡。
 - **CI 驗收完成：** Agent Review Progress #715 PASS、Validate simulation data #353 PASS；41 JSON、183 tests、29 原始物件互動回歸通過；magic catalogue locator tests PASS；完整 PS7 入校路線與場景知識 bridge dry-run PASS。
 - A05 仍 FAIL：62 條咒語與 21 條魔藥多數尚未逐項核對，只有 2 條咒語與 2 條魔藥記錄有原著章節定位；魔藥仍沒有完整配方。
+
+ 
+## 第二十七輪：一年級魔法課程與原著條目交叉索引（2026-11-28）
+- 將 Wingardium Leviosa（PS10）連結至 Flitwick 的一年級符咒學實作課，日期精度為 1991-10-31；Alohomora（PS9）保留為 Hermione 在場景中的施法，不誤標為課堂教學。
+- 將 Cure for Boils（PS8）連結至 Snape 的一年級實作課；Draught of Living Death（PS8）只連結為教師理論講解。PS8 日期僅知開學第一週，沒有創造精確上課日期／時間。
+- lesson_catalogue 新增 primary_text_lesson_evidence，測試驗證 teacher_id、source_id、entity_id 與魔法目錄互相對應。
+- 本輪 CI 待最後提交驗收；魔藥完整配方仍未知。
