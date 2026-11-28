@@ -38,8 +38,8 @@ def validate(audit: dict, evidence: dict, registry: dict) -> list[str]:
         source_ids = row.get("candidate_primary_sources", [])
         if any(source_id not in registry_types for source_id in source_ids):
             errors.append(f"{label}: unresolved candidate source")
-        if any(registry_types.get(source_id) != "book_primary_source" for source_id in source_ids):
-            errors.append(f"{label}: candidate_primary_sources must reference book_primary_source records")
+        if any(registry_types.get(source_id) not in {"book_primary_source", "official_supplement"} for source_id in source_ids):
+            errors.append(f"{label}: candidate sources must be book_primary_source or official_supplement records")
         locator_sources = {
             source_id
             for locator in row.get("chapter_locators", [])
