@@ -72,7 +72,7 @@ def main() -> int:
     errors = validate(audit, evidence, registry)
     print(f"Audited {len(audit.get('records', []))} chapter-locator records.")
     if errors:
-        print("\\n".join(errors))
+        print("\n".join(errors))
         return 1
     print("Chapter locator coverage, source types, temporal boundaries and route-authorization gates passed.")
     return 0
