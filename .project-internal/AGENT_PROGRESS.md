@@ -332,3 +332,12 @@
 - 新增 scene timeline validator、知識橋接測試與 engine/OPENING_SCENE_TIMELINE.md；dry-run 已執行橋接並確認一對一 hearsay。
 - **CI 驗收完成：** Agent Review Progress #694 PASS、Validate simulation data #343 PASS；40 JSON、178 tests、29 原始物件互動回歸通過；timeline 8 events、locator 10/10（9/10 直接文本檢視）、spatial 15/15、route 9/9；full PS7 route 與 scene knowledge bridge dry-run PASS。
 - 目前仍是 scene reference + ephemeral knowledge snapshot，沒有把任何 NPC 變成持續運作的 live active state；開局仍受 A09 gate 管制。
+
+ 
+## 第二十六輪：咒語與魔藥原著定位補強（2026-11-28）
+- 直接檢視 PS8、PS9、PS10：Alohomora（PS9）只確認能開啟該場景中的上鎖門；Wingardium Leviosa（PS10）確認為一年級課堂教授的物件懸浮咒，保留發音與揮杖要求，不推定重量上限或精細操控能力。
+- Cure for Boils（PS8）只補入明示材料 dried nettles、snake fangs、horned slugs、porcupine quills；另記錄稱量、研磨、燉煮及「先移離火源再加 porcupine quills」順序限制。method_steps 仍空白，完整配方仍未知。
+- Draught of Living Death（PS8）只補入明示 powdered root of asphodel 與 infusion of wormwood；沒有份量、火候或完整步驟。
+- 更新 potion_system partial_recipe_contract，禁止把部分材料與觀察操作拼成完整配方；更新 spell／potion source_locator 與 first-year 課堂脈絡。
+- **CI 驗收完成：** Agent Review Progress #715 PASS、Validate simulation data #353 PASS；41 JSON、183 tests、29 原始物件互動回歸通過；magic catalogue locator tests PASS；完整 PS7 入校路線與場景知識 bridge dry-run PASS。
+- A05 仍 FAIL：62 條咒語與 21 條魔藥多數尚未逐項核對，只有 2 條咒語與 2 條魔藥記錄有原著章節定位；魔藥仍沒有完整配方。
