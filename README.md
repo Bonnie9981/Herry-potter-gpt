@@ -28,12 +28,13 @@
 21. [NPC 知識事件引擎](engine/NPC_KNOWLEDGE_ENGINE.md)：明確目擊、一對一轉述、秘密授權與敘事知識閘門。
 22. [NPC 日程解析器](engine/NPC_SCHEDULER.md)：解析已來源化的個別日程，處理例外與衝突；未知時不推測角色位置。
 23. [場景感知解析器](engine/SCENE_PERCEPTION.md)：僅根據逐 NPC 明確視聽證據授予觀察；未知視線、遮蔽、注意力或聲音條件一律 fail-closed。
+24. [NPC 行動規劃器](engine/NPC_ACTION_PLANNER.md)：只從明確目標、已解析日程與有證據的前置條件選擇行動，不自行創造意圖或執行狀態變更。
 
 ## 核心架構
 
 - `original/`：111 個舊版非網站原始檔案快照，保存舊版內容與路徑。
 - `database/`：新版世界資料、人物／能力模板、NPC 參考人物檔／事實庫／關係網／狀態種子／知識矩陣／日常節奏框架、天賦目錄、部分咒語與魔藥目錄、1991-1992 科目目錄及霍格華茲制度索引、來源登錄。
-- `engine/`：新版正式執行契約、回合規則、自我反思，以及 NPC 知識／日程／場景感知契約。
+- `engine/`：新版正式執行契約、回合規則、自我反思，以及 NPC 知識／日程／場景感知／行動規劃契約。
 - `saves/`：每次模擬獨立存檔；`SIM-TEMPLATE.json` 是空白模板。
 - `tests/`：品質門檻與原版測試來源。
 
@@ -67,7 +68,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #367 PASS、Validate simulation data #175 PASS；新版 91 tests PASS、原始物件互動 29 tests PASS；37 個 JSON 檔驗證通過；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83；isolated mechanics dry-run PASS。
+- 最近一次已確認驗證：Agent Review Progress #367 PASS、Validate simulation data #175 PASS；新版 91 tests PASS、原始物件互動 29 tests PASS；37 個 JSON 檔驗證通過；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83；isolated mechanics dry-run PASS。NPC 行動規劃器新增後的 CI 待驗收。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
