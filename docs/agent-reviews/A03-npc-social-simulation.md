@@ -155,3 +155,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 所有記錄明確標示 source type、time_scope、verification_status 與 route_usable=false；醫療翼跨年份位置差異不得回填 1991-1992。
 - 導航系統保持零真實邊，直到 primary book locator 或官方來源足以支持每一段路線。
 - 新增 validator 與 4 項測試；CI 驗收待跑。A03 維持 PASS WITH NOTES。
+
+
+## 第十一輪：位置證據與原著 locator 時間閘門（2026-11-28）
+- A03 依賴場景位置／感知輸入；本輪為 9 條位置線索增加候選原著章節定位，但未將二手地圖推論寫成路線。
+- PS8 動態階梯、GOF17／GOF21 空間細節、CS13／OP32 醫療翼描述分別保留原始年份；不得用後續學年資訊初始化 1991–1992 NPC 的位置知識。
+- 史萊哲林連通線索仍無原著定位；小前室與新生等候室的空間身份也未證明相同。
+- 在位置圖仍為零邊、NPC current location 未建立前，scene perception resolver 不可對真實 NPC 自動生成目擊／聽聞事件。A03 維持 PASS WITH NOTES。
