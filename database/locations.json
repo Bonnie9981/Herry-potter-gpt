@@ -24,7 +24,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -44,7 +46,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -64,7 +68,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -84,7 +90,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -105,7 +113,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -126,7 +136,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -146,7 +158,9 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
     },
     {
@@ -166,8 +180,409 @@
       "access_rules": [],
       "opening_hours": null,
       "visibility": "unknown",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-LOCATION-RECOVERY"
+      ],
       "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "entrance_hall",
+      "name": "入口大廳",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "public_space",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "infirmary",
+      "name": "醫療翼",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "medical",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "classroom_corridors",
+      "name": "禮堂／教室走廊",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "corridor",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "gryffindor_tower",
+      "name": "葛來分多塔交誼廳",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "common_room",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "hufflepuff_basement",
+      "name": "赫夫帕夫地下室交誼廳",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "common_room",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "ravenclaw_tower",
+      "name": "雷文克勞西塔樓交誼廳",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "common_room",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "slytherin_dungeons",
+      "name": "史萊哲林地牢交誼廳",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "common_room",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "transfiguration_classroom",
+      "name": "變形學教室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "classroom",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "potions_classroom",
+      "name": "魔藥學教室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "classroom",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "dungeon_storage",
+      "name": "地牢儲藏室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "storage",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "astronomy_tower",
+      "name": "天文塔",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "classroom",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "defence_classroom",
+      "name": "黑魔法防禦術教室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "classroom",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "history_classroom",
+      "name": "魔法史教室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "classroom",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "flying_grounds",
+      "name": "飛行場地",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "sports",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "quidditch_pitch",
+      "name": "魁地奇球場",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "sports",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "headmasters_office",
+      "name": "校長室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "staff_only",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "teachers_offices",
+      "name": "教師辦公室",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "staff_only",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "kitchens",
+      "name": "廚房與家養小精靈工作區",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "service",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "forbidden_forest",
+      "name": "禁忌森林",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "restricted_outdoor",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "hagrid_hut",
+      "name": "海格小屋",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "outdoor_building",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+    },
+    {
+      "location_id": "hogsmeade",
+      "name": "活米村",
+      "status": "source_indexed",
+      "interactions": [],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "external_settlement",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-HOGWARTS-LOCATIONS"
+      ],
+      "provenance": "original_project_location_index",
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
     }
   ],
   "notes": [
