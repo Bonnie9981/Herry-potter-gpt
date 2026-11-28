@@ -252,6 +252,46 @@
       "locator": "whole_document",
       "verification_status": "partially_verified",
       "scope": "年級考試、O.W.L.、N.E.W.T. 與成績等級"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-OVERVIEW",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/overview.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "學校總覽、位置、學年與寄宿制度"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-HOUSES",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/houses.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "四學院、創辦人、價值與分院原則"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-GHOSTS",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/ghosts-and-portraits.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "幽靈、肖像與城堡居民"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-RULES",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/rules-and-student-life.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "校規、學院積分、級長及處分"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-QUIDDITCH",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/quidditch-and-events.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "魁地奇球隊、球具、計分及校園活動"
     }
   ],
   "claim_record_template": {
