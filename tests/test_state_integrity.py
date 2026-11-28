@@ -3,13 +3,21 @@ from scripts.state_integrity import validate_npc_record, validate_inventory, val
 
 class NPCBoundaryTests(unittest.TestCase):
     def test_source_free_secret_is_rejected(self):
-        npc={"npc_id":"n1","knowledge":{"secrets":[{"claim":"secret","knowledge_type":"observed","is_secret":True,"disclosure_conditions":[]}]}}
+        npc={"npc_id":"n1","knowledge":{"secrets":[{"claim":"secret","knowledge_type":"observed","source_event_id":"evt-1","acquisition_channel":"witnessed","is_secret":True,"disclosure_conditions":[]}]}}
         errors=validate_npc_record(npc)
         self.assertTrue(any("provenance" in e for e in errors))
         self.assertTrue(any("disclosure" in e for e in errors))
     def test_inference_requires_basis(self):
-        npc={"npc_id":"n1","knowledge":{"beliefs":[{"claim":"guess","knowledge_type":"inferred","source_id":"evt-1"}]}}
+        npc={"npc_id":"n1","knowledge":{"beliefs":[{"claim":"guess","knowledge_type":"inferred","source_id":"evt-1","acquisition_channel":"inference"}]}}
         self.assertTrue(any("basis" in e for e in validate_npc_record(npc)))
+    def test_knowledge_requires_acquisition_channel(self):
+        npc={"npc_id":"n1","knowledge":{"confirmed":[{"claim":"saw it","knowledge_type":"observed","source_event_id":"evt-1"}]}}
+        self.assertTrue(any("acquisition channel" in e for e in validate_npc_record(npc)))
+
+    def test_invalid_knowledge_confidence_is_rejected(self):
+        npc={"npc_id":"n1","knowledge":{"beliefs":[{"claim":"guess","knowledge_type":"belief","source_person_id":"p1","acquisition_channel":"heard","confidence":1.5}]}}
+        self.assertTrue(any("confidence" in e for e in validate_npc_record(npc)))
+
     def test_overlapping_schedule_is_rejected(self):
         npc={"npc_id":"n1","schedule":[
           {"day_pattern":"Monday","start":"09:00","end":"10:00"},
