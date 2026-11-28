@@ -58,6 +58,7 @@ class MagicCatalogueTests(unittest.TestCase):
             self.assertEqual(source_types[item["primary_source_id"]], "book_primary_source")
             self.assertGreater(item["source_locator"]["chapter"], 0)
             self.assertEqual(item["source_locator"]["inspection_status"], "primary_text_inspected")
+            self.assertIn("not an authorized publisher-hosted edition", item["source_locator"]["inspection_limitations"])
 
     def test_potion_system_preserves_partial_recipe_contract(self):
         system=json.loads((ROOT/"database/potion_system.json").read_text(encoding="utf-8"))
