@@ -74,7 +74,7 @@ class LocationNavigationTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
         audit = audit_location_graph(actual)
-        self.assertEqual(audit["location_count"], 42)
+        self.assertEqual(audit["location_count"], 43)
         self.assertEqual(audit["edge_count"], 4)
         self.assertEqual(audit["usable_edge_count"], 0)
         self.assertFalse(audit["route_graph_ready"])
