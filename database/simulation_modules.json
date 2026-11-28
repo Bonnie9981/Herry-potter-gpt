@@ -1,16 +1,162 @@
 {
-  "source":"Recovered discussion dated 2026-11-25",
-  "source_status":"summary-level recovery; exact original schema not available",
-  "modules":[
-    {"id":"character_state","name":"角色狀態","fields_recovered":["需求","心理","技能","關係"],"full_field_list":"not_recovered"},
-    {"id":"world_calendar","name":"日期與天氣","fields_recovered":["日期","天氣"],"full_rules":"not_recovered"},
-    {"id":"class_schedule","name":"課表與課程","fields_recovered":["課表","課程"],"full_schedule":"not_recovered"},
-    {"id":"economy","name":"經濟系統","fields_recovered":["經濟"],"currency_and_prices":"not_recovered"},
-    {"id":"quests_events","name":"任務、事件與線索","fields_recovered":["任務","事件","線索","時間"],"full_event_catalog":"not_recovered"},
-    {"id":"creatures_plants","name":"生物與植物","fields_recovered":["生物","植物"],"catalog":"not_recovered"},
-    {"id":"magic","name":"魔法系統","fields_recovered":["天賦","知識","熟練度","當下施法表現","自創魔法"],"see":"magic_system.json"},
-    {"id":"object_interaction","name":"物件互動","fields_recovered":["檢查","使用","組合","消耗","交易"],"full_rules":"not_recovered"},
-    {"id":"npc_autonomy","name":"NPC 自主模擬","fields_recovered":["目標","行程","秘密","關係","記憶","資訊來源"],"full_npc_records":"not_recovered"},
-    {"id":"persistence","name":"跨回合持續性","fields_recovered":["存檔","讀檔","跨回合狀態維持"],"storage_implementation":"not_recovered"}
+  "source": "original/global/systems/; original/docs/霍格華茲模擬器完整指令.md",
+  "source_status": "full-system-specs-preserved; structured-module-index",
+  "modules": [
+    {
+      "id": "character_state",
+      "name": "角色狀態與成長",
+      "source": "../original/global/systems/character-state-and-progression.md",
+      "implementation": "../database/entity_templates.json",
+      "fields": [
+        "天賦",
+        "基礎能力",
+        "知識",
+        "技能熟練度",
+        "當下狀態",
+        "關係",
+        "聲望",
+        "成長紀錄"
+      ]
+    },
+    {
+      "id": "world_calendar",
+      "name": "日期、天氣與時間",
+      "fields": [
+        "日期",
+        "星期",
+        "學年",
+        "學期",
+        "時間段",
+        "天氣",
+        "時間成本"
+      ],
+      "status": "world_state_template"
+    },
+    {
+      "id": "class_schedule",
+      "name": "課表與課程",
+      "source": "../original/global/academics/",
+      "fields": [
+        "科目",
+        "教授",
+        "課程時段",
+        "地點",
+        "作業",
+        "考試",
+        "進度"
+      ],
+      "status": "source_preserved; timetable_requires_validation"
+    },
+    {
+      "id": "economy",
+      "name": "經濟與物品流向",
+      "source": "../original/global/systems/item-and-world-interaction.md",
+      "fields": [
+        "貨幣",
+        "餘額",
+        "交易",
+        "庫存",
+        "贈與",
+        "借用",
+        "遺失",
+        "沒收",
+        "歸還"
+      ],
+      "status": "rules_preserved; prices_require_sources"
+    },
+    {
+      "id": "quests_events",
+      "name": "任務、事件與線索",
+      "implementation": "../database/entity_templates.json",
+      "fields": [
+        "事件ID",
+        "時間",
+        "地點",
+        "參與者",
+        "目擊者",
+        "直接後果",
+        "延遲後果",
+        "知情狀態",
+        "資訊傳播",
+        "任務狀態"
+      ]
+    },
+    {
+      "id": "creatures_plants",
+      "name": "生物與植物",
+      "source": "../original/global/creatures/; ../original/global/plants/",
+      "fields": [
+        "物種",
+        "棲地",
+        "需求",
+        "行為",
+        "危險",
+        "照護",
+        "生長狀態"
+      ],
+      "status": "source_indexes_preserved; catalogue_requires_expansion"
+    },
+    {
+      "id": "magic",
+      "name": "天賦、咒語、魔藥與自創研究",
+      "source": "../original/global/systems/talent/; ../original/global/systems/casting/; ../original/global/systems/potions/",
+      "implementation": "../database/magic_system.json; ../database/talent_catalogue.json; ../database/casting_profiles.json; ../database/potion_system.json"
+    },
+    {
+      "id": "object_interaction",
+      "name": "物件與環境互動",
+      "source": "../original/global/systems/item-and-world-interaction.md",
+      "implementation": "../database/entity_templates.json",
+      "test_scenarios": "../original/global/systems/scenarios/items/",
+      "fields": [
+        "觀察",
+        "使用",
+        "組合",
+        "消耗",
+        "交易",
+        "狀態機",
+        "持有人",
+        "位置",
+        "時間與風險"
+      ]
+    },
+    {
+      "id": "npc_autonomy",
+      "name": "NPC 自主模擬",
+      "source": "../original/global/systems/npc-model.md",
+      "implementation": "../database/npcs.json; ../database/entity_templates.json",
+      "fields": [
+        "身份",
+        "內在設定",
+        "知識與秘密",
+        "關係網",
+        "日程",
+        "離屏行動",
+        "記憶"
+      ]
+    },
+    {
+      "id": "persistence",
+      "name": "跨回合與多模擬存檔",
+      "implementation": "../saves/SIM-TEMPLATE.json",
+      "fields": [
+        "獨立模擬ID",
+        "玩家狀態",
+        "世界時間",
+        "物品",
+        "能力",
+        "NPC",
+        "任務",
+        "事件",
+        "待決變更",
+        "待決行動"
+      ]
+    }
+  ],
+  "rules": [
+    "每次模擬使用獨立編號與資料夾。",
+    "只共用全域世界規則與百科，不共用角色、家庭、天賦、魔法掌握、人際關係及時間線。",
+    "洛夏 SIM-001 僅作隔離測試，不得作為通用角色或 NPC。",
+    "未知欄位保留 null 或 unknown，不得默默補造。"
   ]
 }
