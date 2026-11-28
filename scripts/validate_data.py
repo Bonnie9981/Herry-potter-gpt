@@ -102,8 +102,8 @@ def main() -> int:
         errors.extend(f"current-game: {error}" for error in validate_event_log(legacy.get("event_log", [])))
     for i, npc in enumerate(npcs.get("npc_records", [])):
         errors.extend(f"npc_records[{i}]: {error}" for error in validate_npc_record(npc))
-    for i, action in enumerate(template.get("event_log", [])):
-        errors.extend(f"SIM-TEMPLATE.event_log[{i}]: {error}" for error in validate_action(action))
+    if template.get("pending_action"):
+        errors.extend(f"SIM-TEMPLATE.pending_action: {error}" for error in validate_action(template["pending_action"]))
 
     print(f"Validated {checked} JSON files.")
     if errors:
