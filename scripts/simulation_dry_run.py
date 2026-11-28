@@ -60,6 +60,7 @@ def run_dry_run() -> dict:
                 "claim": "A test action occurred.",
                 "knowledge_type": "observed",
                 "source_event_id": event_id,
+                "acquisition_channel": "direct_observation",
             }]
         },
         "memory": [{"memory_id": "MEM-DRYRUN-001", "event_id": event_id}],
