@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import sys
 from pathlib import Path
+from state_integrity import validate_npc_record, validate_inventory, validate_event_log, validate_action
 
 ROOT = Path(__file__).resolve().parents[1]
 SCAN_ROOTS = ("database", "saves", "tests", "original/global/systems/scenarios/items", "original/simulations")
@@ -96,6 +97,13 @@ def main() -> int:
     legacy = safe_read("saves/current-game.json")
     if legacy and legacy.get("save_version") == "1.0.0" and legacy.get("save_id") != "main":
         errors.append("legacy current-game fixture identity changed unexpectedly")
+    if legacy:
+        errors.extend(f"current-game: {error}" for error in validate_inventory(legacy.get("inventory", [])))
+        errors.extend(f"current-game: {error}" for error in validate_event_log(legacy.get("event_log", [])))
+    for i, npc in enumerate(npcs.get("npc_records", [])):
+        errors.extend(f"npc_records[{i}]: {error}" for error in validate_npc_record(npc))
+    for i, action in enumerate(template.get("event_log", [])):
+        errors.extend(f"SIM-TEMPLATE.event_log[{i}]: {error}" for error in validate_action(action))
 
     print(f"Validated {checked} JSON files.")
     if errors:
