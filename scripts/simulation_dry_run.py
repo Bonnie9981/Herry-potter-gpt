@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Run an isolated mechanics smoke test; never touches a player save."""
+from __future__ import annotations
+
+import copy
+import json
+from pathlib import Path
+
+from scripts.state_integrity import (
+    validate_action, validate_event_log, validate_inventory, validate_npc_record,
+)
+from scripts.world_clock import build_action_record
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def run_dry_run() -> dict:
+    template = json.loads((ROOT / "saves" / "SIM-TEMPLATE.json").read_text(encoding="utf-8"))
+    save = copy.deepcopy(template)
+    save["save_id"] = "SIM-DRYRUN"
+    save["status"] = "test_only"
+    save["player"]["simulation_id"] = "SIM-DRYRUN"
+    save["player"]["name"] = "Mechanics Test Player"
+    save["player"]["location_id"] = "test-room-a"
+    save["world_clock"].update({
+        "date": "1991-09-01", "weekday": "Sunday", "school_year": "1991-1992",
+        "time": "08:00", "time_segment": "morning",
+    })
+
+    event_id = "EVT-DRYRUN-001"
+    action = build_action_record(
+        action_id="ACT-DRYRUN-001",
+        actor_id="dryrun-player",
+        action_type="observe_test_object",
+        start_iso="1991-09-01T08:00:00",
+        duration_minutes=10,
+        location_before="test-room-a",
+        location_after="test-room-a",
+        outcome="success",
+        event_id=event_id,
+        duration_source_status="simulation_rule",
+    )
+    event = {
+        "event_id": event_id,
+        "timestamp": action["ended_at"],
+        "location_id": "test-room-a",
+        "participants": ["dryrun-player", "dryrun-npc"],
+        "summary": "Isolated dry-run event; not part of Hogwarts canon or a player timeline.",
+        "source_kind": "simulation_rule",
+        "action_id": action["action_id"],
+    }
+    npc = {
+        "npc_id": "dryrun-npc",
+        "knowledge": {
+            "confirmed": [{
+                "claim": "A test action occurred.",
+                "knowledge_type": "observed",
+                "source_event_id": event_id,
+            }]
+        },
+        "memory": [{"memory_id": "MEM-DRYRUN-001", "event_id": event_id}],
+        "schedule": [],
+    }
+    save["inventory"] = [{
+        "item_id": "dryrun-book",
+        "name": "Test Book",
+        "quantity": 1,
+        "holder_id": "dryrun-player",
+        "location_id": None,
+        "source_kind": "simulation_rule",
+    }]
+    save["npc_states"] = [npc]
+    save["event_log"] = [event]
+    save["timeline"] = [action]
+    save["world_clock"]["time"] = action["ended_at"].split("T", 1)[1][:5]
+
+    errors = []
+    errors.extend(validate_inventory(save["inventory"]))
+    errors.extend(validate_event_log(save["event_log"]))
+    errors.extend(validate_action(action))
+    errors.extend(validate_npc_record(npc))
+    if errors:
+        raise AssertionError("; ".join(errors))
+
+    # Exercise the same JSON serialization boundary used by persisted saves.
+    restored = json.loads(json.dumps(save, ensure_ascii=False))
+    assert restored["save_id"] == "SIM-DRYRUN"
+    assert restored["world_clock"]["time"] == "08:10"
+    assert restored["event_log"][0]["event_id"] == event_id
+    assert restored["npc_states"][0]["knowledge"]["confirmed"][0]["source_event_id"] == event_id
+    assert restored["inventory"][0]["holder_id"] == "dryrun-player"
+    return {
+        "status": "PASS",
+        "save_id": restored["save_id"],
+        "clock_end": action["ended_at"],
+        "event_count": len(restored["event_log"]),
+        "npc_count": len(restored["npc_states"]),
+        "inventory_count": len(restored["inventory"]),
+        "save_round_trip": "PASS",
+        "scope": "mechanics-only; synthetic locations and entities; no canon claims",
+    }
+
+
+if __name__ == "__main__":
+    print(json.dumps(run_dry_run(), ensure_ascii=False, indent=2))
