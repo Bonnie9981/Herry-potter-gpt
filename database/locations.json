@@ -987,6 +987,34 @@
         "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
         "locator": "See event timeline chapter_locator"
       }
+    },
+    {
+      "location_id": "hogwarts_express",
+      "name": "霍格華茲特快車",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "Chapter 6 and Chapter 17"
+      }
     }
   ],
   "notes": [
