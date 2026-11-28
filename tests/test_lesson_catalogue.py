@@ -25,6 +25,19 @@ class LessonCatalogueTests(unittest.TestCase):
         self.assertIsNone(creatures["teacher_id"])
         self.assertFalse(creatures["first_year_required"])
 
+
+    def test_teacher_pedagogy_notes_have_provenance(self):
+        root = Path(__file__).resolve().parents[1]
+        registry = json.loads((root / "database/source_registry.json").read_text(encoding="utf-8"))
+        catalogue = json.loads((root / "database/lesson_catalogue_1991-1992.json").read_text(encoding="utf-8"))
+        source_ids = {x["source_id"] for x in registry["records"]}
+        for subject in catalogue["subjects"]:
+            evidence = subject.get("teacher_pedagogy_evidence")
+            if evidence:
+                self.assertTrue(evidence["notes"])
+                self.assertTrue(set(evidence["source_ids"]).issubset(source_ids))
+                self.assertIn("scope_note", evidence)
+
     def test_world_and_curriculum_reference_lesson_catalogue(self):
         root = Path(__file__).resolve().parents[1]
         world = json.loads((root / "database/world.json").read_text(encoding="utf-8"))
