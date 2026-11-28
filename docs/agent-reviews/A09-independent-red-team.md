@@ -279,3 +279,10 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 未提供日期或指定其他日期時，兩條邊均不可用；指定 1991-09-01 時才可得到 2 分鐘的局部路徑。dry-run 與 CI CLI 都已測試。
 - CI #576／#282 PASS：40 JSON、150 tests、29 原始物件回歸；42 nodes、2 date-scoped edges；一般圖 0 usable，1991-09-01 圖 2 usable；dry-run route PASS。
 - **RT-A09-02 仍 P1，開局 BLOCKED。** 目前只覆蓋一個入校場景，沒有整個城堡的可持續路線、通行權、樓梯狀態與時間資料。
+
+ 
+## 第二十二輪：導航邊證據對齊紅隊檢查（2026-11-28）
+- 新增 route validator，確保每條 connection 的起終點與 spatial relation 完全一致，日期／學年範圍不得超出原著證據，undated supplement 不得授權 route。
+- 模擬估時需附 simulator rule source 與 note；日期限定邊必須有 exact valid_dates 與 valid_school_years。
+- CI #592／#291 PASS：40 JSON、157 tests、29 原始物件回歸；spatial relation 8/8、route evidence 2/2；dry-run PASS。
+- **紅隊裁決：RT-A09-02 仍 P1，開局 BLOCKED。** 目前只存在 PS7 1991-09-01 入校場景的兩段局部路線，完整城堡路線、門禁、動態樓梯與 NPC 位置尚未完成。
