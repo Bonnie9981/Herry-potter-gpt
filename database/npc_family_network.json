@@ -60,8 +60,8 @@
     {
       "entity_id": "ginny_weasley",
       "name": "Ginny Weasley",
-      "node_type": "roster_npc",
-      "active_in_1991_1992": true
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
     },
     {
       "entity_id": "gideon_prewett",
