@@ -30,10 +30,17 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
         self.assertEqual(row["target_year_applicability"], "not_applicable_to_1991_1992_without_first_year_evidence")
         self.assertFalse(row["route_authorized"])
 
-    def test_slytherin_connection_stays_without_primary_locator(self):
+    def test_slytherin_common_room_has_second_year_primary_locator_only(self):
         row = next(item for item in self.audit["records"] if item["claim_id"] == "LOC-EV-005")
-        self.assertEqual(row["locator_status"], "no_primary_locator_found")
-        self.assertEqual(row["chapter_locators"], [])
+        self.assertEqual(row["locator_status"], "primary_text_inspected")
+        self.assertEqual(row["chapter_locators"][0]["chapter"], 12)
+        self.assertEqual(row["target_year_applicability"], "later_year_only_1992_1993")
+        self.assertFalse(row["route_authorized"])
+
+    def test_inspection_flag_requires_actual_inspection_record(self):
+        row = self.audit["records"][0]
+        row["primary_text_inspections"] = []
+        self.assertTrue(any("must match actual primary text inspection" in error for error in validate(self.audit, self.evidence, self.registry)))
 
     def test_unknown_candidate_source_is_rejected(self):
         row = self.audit["records"][0]
