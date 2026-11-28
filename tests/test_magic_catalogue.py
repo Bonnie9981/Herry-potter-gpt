@@ -65,6 +65,19 @@ class MagicCatalogueTests(unittest.TestCase):
         self.assertIn("complete ingredient list", contract["known_components_only"])
         self.assertIn("Keep method_steps empty", contract["method_steps"])
 
+    def test_first_year_lesson_catalogue_links_to_primary_magic_entries(self):
+        lessons=json.loads((ROOT/"database/lesson_catalogue_1991-1992.json").read_text(encoding="utf-8"))
+        spells=json.loads((ROOT/"database/spell_catalogue.json").read_text(encoding="utf-8"))["spells"]
+        potions=json.loads((ROOT/"database/potion_catalogue.json").read_text(encoding="utf-8"))["potions"]
+        spell_ids={x["spell_id"] for x in spells}
+        potion_ids={x["potion_id"] for x in potions}
+        charms=next(x for x in lessons["subjects"] if x["subject_id"]=="charms")
+        potions_subject=next(x for x in lessons["subjects"] if x["subject_id"]=="potions")
+        self.assertEqual(charms["primary_text_lesson_evidence"][0]["entity_id"], "wingardium-leviosa")
+        self.assertIn(charms["primary_text_lesson_evidence"][0]["entity_id"], spell_ids)
+        self.assertIn("cure-for-boils", {x["entity_id"] for x in potions_subject["primary_text_lesson_evidence"]})
+        self.assertTrue(all(x["entity_id"] in potion_ids for x in potions_subject["primary_text_lesson_evidence"]))
+
     def test_primary_spell_locators_are_registered_book_sources(self):
         spells=json.loads((ROOT/"database/spell_catalogue.json").read_text(encoding="utf-8"))["spells"]
         registry=json.loads((ROOT/"database/source_registry.json").read_text(encoding="utf-8"))
