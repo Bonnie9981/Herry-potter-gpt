@@ -112,7 +112,23 @@
         ],
         "source_status": "original_project_index_partially_verified",
         "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
-      }
+      },
+      "primary_text_lesson_evidence": [
+        {
+          "evidence_id": "LESSON-EV-CHARMS-PS10",
+          "entity_type": "spell",
+          "entity_id": "wingardium-leviosa",
+          "event_type": "first_year_practical_lesson",
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "chapter": 10,
+          "chapter_title": "Hallowe'en",
+          "date_scope": "1991-10-31",
+          "teacher_id": "filius_flitwick",
+          "location_id": null,
+          "exact_clock_time": null,
+          "notes": "Flitwick teaches first-years the levitation charm; the lesson directly demonstrates wrist movement, pronunciation and feather levitation."
+        }
+      ]
     },
     {
       "subject_id": "potions",
@@ -166,7 +182,37 @@
         ],
         "source_status": "original_project_index_partially_verified",
         "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
-      }
+      },
+      "primary_text_lesson_evidence": [
+        {
+          "evidence_id": "LESSON-EV-POTIONS-PS8",
+          "entity_type": "potion",
+          "entity_id": "cure-for-boils",
+          "event_type": "first_year_practical_lesson",
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "chapter": 8,
+          "chapter_title": "The Potions Master",
+          "date_scope": "first week of 1991-1992; exact date unknown",
+          "teacher_id": "severus_snape",
+          "location_id": "potions_classroom",
+          "exact_clock_time": null,
+          "notes": "Students are set to mix a simple Cure for Boils; only named materials and observed operations are recovered, not a complete recipe."
+        },
+        {
+          "evidence_id": "LESSON-EV-POTIONS-PS8-THEORY",
+          "entity_type": "potion",
+          "entity_id": "draught-of-living-death",
+          "event_type": "teacher_theoretical_explanation",
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "chapter": 8,
+          "chapter_title": "The Potions Master",
+          "date_scope": "first week of 1991-1992; exact date unknown",
+          "teacher_id": "severus_snape",
+          "location_id": "potions_classroom",
+          "exact_clock_time": null,
+          "notes": "Snape identifies the combination of asphodel and wormwood as the Draught of Living Death; this is a classroom explanation, not a student brewing event."
+        }
+      ]
     },
     {
       "subject_id": "history_of_magic",
