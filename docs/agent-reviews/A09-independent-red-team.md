@@ -262,3 +262,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增四個原著描述空間節點與 8 條 temporal-scoped spatial relations。所有 relation 明確 route_authorized=false、travel_time_minutes=null、coordinates=null，且不寫入 locations[].connections。
 - 新增 validator 與測試，確保端點、來源型別、學年、未知耗時／座標與路線授權閘門。CI #520／#252 PASS：40 JSON、139 tests、29 原始物件回歸；定位 9/9、空間關係 8/8；42 nodes、0 navigation edges。
 - **紅隊裁決：RT-A09-02 仍 P1，開局 BLOCKED。** 這輪改善空間資料可信度與粒度，但沒有製造可計算路線，也沒有 active NPC position、日程或完整感知幾何。
+
+ 
+## 第二十輪：學年空間證據解析器紅隊檢查（2026-11-28）
+- 新增 resolver 依 school_year 過濾 8 條空間證據；later-year evidence 不會進入 earlier-year simulation。
+- Undated Rowling supplement 以 undated_source_not_year_confirmed 保留，不能升格成 1991–1992 已驗證現況。
+- Resolver 純讀取，不建立 navigation edges、movement events、travel duration、coordinates 或 access grants；導航仍由獨立 route engine 管理。
+- 新增 6 項測試，涵蓋 1991–1992／1992–1993／1994–1995 範圍、方向性與零副作用。
+- **RT-A09-02 仍 P1，開局 BLOCKED。** 空間 evidence 已可按年份查詢，但仍沒有 1991–1992 可計算路線、時間估算或 active NPC position。
