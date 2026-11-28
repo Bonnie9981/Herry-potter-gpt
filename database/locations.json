@@ -48,7 +48,28 @@
       "parent_id": null,
       "level": null,
       "zone_type": "unknown",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-003",
+          "target_id": "gryffindor_portrait_entrance",
+          "traversal_type": "scene_traversal_sequence",
+          "duration_minutes": 10,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-009",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "十分鐘為包含多段走廊、樓梯與隱藏門的整段場景估時；原著未提供分鐘數，也未提供可重建的中間路線。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
@@ -1184,7 +1205,31 @@
       "parent_id": null,
       "level": null,
       "zone_type": "access_point",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-004",
+          "target_id": "gryffindor_tower",
+          "traversal_type": "password_controlled_portrait_entry",
+          "duration_minutes": 1,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "valid_school_years": [
+            "1991-1992"
+          ],
+          "evidence_relation_id": "SP-REL-010",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "一分鐘為肖像給出密碼並通過入口的模擬估時，不是原著旅行時間。",
+          "requires_access": true,
+          "access_granted": true,
+          "access_note": "僅反映 PS7 該場景：Percy 已向新生提供當次肖像密碼；其他時間或其他角色需重新確認密碼。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [
         "Requires current portrait password; password must be known or explicitly provided in scene."
