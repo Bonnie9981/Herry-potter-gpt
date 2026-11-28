@@ -234,4 +234,6 @@
 - 每個前置條件必須明確為 satisfied 且附 evidence_id／source_id／source_event_id；行動本身須使用可信 source_status，verified／canon_confirmed 還須附 source_ids。
 - 最高 priority 平手回傳 conflict；規劃器只輸出 plan，不推進時間、不建立事件、不改動 NPC 或物品。
 - 新增 `engine/NPC_ACTION_PLANNER.md` 與 15 項測試；測試涵蓋未知日程、時間窗、目標、證據、位置、知識、來源狀態、優先權衝突及無副作用。
-- **待 CI 驗收。** 目前 roster 沒有完整 active goals、日程與位置，故沒有任何正典 NPC 被賦予自主行動；本輪建立的是決策閘門，不是完整離屏自主生活。
+- **CI 驗收完成：** Agent Review Progress #385 PASS、Validate simulation data #183 PASS。37 個 JSON 檔驗證通過；新版 unittest 107 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
+- 16 項行動規劃測試涵蓋 schedule／goal／location／knowledge／evidence／source status／priority conflict／純函式無副作用。
+- **A03 維持 PASS WITH NOTES；A09 開局仍 BLOCKED。** 目前 roster 沒有完整 active goals、日程與位置，故沒有任何正典 NPC 被賦予自主行動；本輪建立的是決策閘門，不是完整離屏自主生活。
