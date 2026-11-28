@@ -189,3 +189,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 日常節奏只有 breakfast / lessons / lunch / evening 等通用階段；start/end 全為 null，不能用它判斷角色在某時刻的實際位置。
 - 新增測試檢查 roster 完整性、provenance、知識隔離、空白狀態與 runtime validator；待 CI 驗收。
 - **紅隊仍維持 BLOCKED。** 缺少實際 SIM 起始條件、個別秘密持有人、可計算日程、事件驅動知識更新與離屏行動排程器。
+
+### 第十一輪 CI 驗收（Agent Review Progress #331，2026-11-28）
+- 第一次 CI 因 staff routine 階段數測試門檻不適用而失敗；將測試改為依 profile 分別要求學生 7 階段、教職員 3 階段後重跑。
+- #331 PASS：37 JSON、60 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83 source-line index；mechanics dry-run PASS。
+- 狀態種子覆蓋 40 人，但全數仍是 reference_seed_not_live；知識矩陣只給 self-only，不會誤把角色變成全知。
+- **紅隊仍維持 BLOCKED。** 尚未有 event-driven knowledge propagation、實際秘密持有人、NPC action scheduler、個人課表及完整位置圖。
