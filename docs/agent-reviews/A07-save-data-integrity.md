@@ -32,3 +32,9 @@ saves/SIM-TEMPLATE.json、saves/current-game.json、database/schema.json、datab
 
 ## 建議下一步
 先定義 migration map 與 save status semantics，再改動存檔格式。保留原始 current-game 作為可回溯來源。
+
+## 修正追蹤（2026-11-28）
+- 新增 migrate_save.py，僅支援明確 1.0.0→2.0.0，要求指定 SIM ID，原始檔不覆寫，未知 top-level/player/world_clock 欄位保留。
+- 以 repository current-game fixture 與 synthetic unknown fields 執行遷移測試；5 項遷移測試通過。
+- 新增庫存、事件、行動及來源引用驗證；新版 CI 23 tests PASS。
+- **狀態調整：PASS WITH NOTES。** 舊檔仍不會自動遷移；使用者必須明確指定新 SIM ID 並檢視輸出。
