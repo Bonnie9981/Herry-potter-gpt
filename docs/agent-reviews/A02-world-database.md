@@ -96,3 +96,8 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 將劇情相關角色與實際現場參與者分開：巨怪事件不列 Quirrell；活板門地下最後對峙不列 Dumbledore。
 - 新增後續醫療翼場景，記錄 Harry 醒來後與 Dumbledore 的談話，並明確禁止將談話揭露提前同步至其他 NPC。
 - 時間線由 14 個事件節點擴充至 15 個；精確日期仍只限有來源的節點。
+
+### 15 節點事件時間線紅隊修正與 CI 驗收（Agent Review Progress #309）
+- 事件參與者經章節複查：移除巨怪事件的 Quirrell、地下最後對峙的 Dumbledore；新增醫療翼後續談話場景。
+- 時間線共 15 個事件節點，34 JSON、54 tests、29 原始物件回歸通過；Validate simulation data #151 PASS。
+- 日期精度與地點／人物端點測試通過；未解路線圖與逐日校曆仍列 P1。
