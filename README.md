@@ -65,8 +65,8 @@
 - [x] QA 門檻與紅隊回歸基線建立。
 - [x] 將原版物件互動情境回歸測試接入新版 CI；29 項測試已實際通過。
 - [ ] 逐條轉換完整紅隊 RT-01～RT-15 為可執行測試。
-- [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔、32 筆人物事實、13 條公開關係邊、13 門科目目錄、42 個地點索引、9 條逐項位置證據、8 條來源化空間關係（尚未形成可用路線圖）、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；來源引用已納入 CI。
-- [ ] 補齊 1991–1992 可用地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及其餘原著核對。
+- [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔、32 筆人物事實、13 條公開關係邊、13 門科目目錄、42 個地點索引、9 條逐項位置證據、8 條來源化空間關係、兩條僅適用 1991-09-01 的 PS7 場景路線（非完整路線圖）、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；來源引用已納入 CI。
+- [ ] 補齊完整 1991–1992 地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及其餘原著核對。
 - [x] 為 9 條位置線索建立原著章節 audit；8 條已直接檢視原著文本，2 條仍是醫療翼跨年份推論／地圖方法論。
 - [x] 新增 8 條年份受限的空間關係；這些不是導航邊，未填座標與耗時，路線圖仍保持 fail-closed。
 - [ ] 補齊原 GPT Builder 未匯出的 Knowledge 附件（若有）。
@@ -75,7 +75,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #543 PASS、Validate simulation data #265 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 145 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（其中 8/9 已直接檢視原著文本）、空間關係 8/8 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 42 nodes、0 edges、0 usable edges；空間關係不是導航邊。
+- 最近一次已確認驗證：Agent Review Progress #576 PASS、Validate simulation data #282 PASS；40 個 JSON 檔驗證通過；學年空間 resolver 已納入 dry-run 並通過 1991–1992 時間隔離；新版 unittest 150 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（其中 8/9 已直接檢視原著文本）、空間關係 8/8 通過；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。地點圖 42 nodes、2 條日期限定邊；未提供日期時 0 usable edges，指定 1991-09-01 時 2 usable edges、Entrance Hall → 新生等候室 → Great Hall 共 2 分鐘（模擬估時，非正典耗時）。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
