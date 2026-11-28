@@ -48,3 +48,10 @@ README、docs/MIGRATION_GAPS.md、docs/ORIGINAL_GPT_RECOVERED_SPEC.md、engine/M
 - 新增可重現來源索引，將 62 條咒語與 21 條魔藥全部匹配至 repo 保存的原始專案文件行（83/83）。
 - 索引輸出明確標記 locator 為 `project_source_line`，不會把專案整理文件冒充小說章節或官方原始資料。
 - **仍 FAIL：** 時間線事件及各項正典主張尚未逐條回查原著卷冊／章節；來源行定位只是改善專案內可追溯性。
+
+
+## 人物來源分層補強（2026-11-28）
+- source_registry 新增 7 筆官方 Wizarding World 人物補充來源，source_type=official_supplement，並以 URL 欄位與 repo 內部檔案路徑分開。
+- 新增 `database/npc_fact_records.json`，22 筆人物事實逐條綁定 source_ids、time_scope、source_status 與 narrative_use。
+- 對全系列回顧資料加上時間範圍限制；例如 Harry／Ron／Hermione 的友誼標為在 1991-1992 學年逐步形成，而不是開學前已達最終關係。
+- 官方補充來源只作人物資料補強，未被偽裝成原著章節；A01-01 的事件級小說章節定位及 A01-02 的完整正典 claim traceability 仍 FAIL。
