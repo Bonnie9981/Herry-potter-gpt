@@ -1,0 +1,470 @@
+{
+  "version": "1.0.0",
+  "status": "partial_index_migration",
+  "total_entries": 22,
+  "source_policy": "Entries are migrated from original project partial indexes. No full recipe is invented. Ingredients and method_steps remain empty until a verifiable source supplies them.",
+  "potions": [
+    {
+      "potion_id": "cure-for-boils",
+      "name": "Cure for Boils",
+      "effect": "治療疔瘡",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "一年級常見基礎魔藥；完整配方需核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "strengthening-solution",
+      "name": "Strengthening Solution",
+      "effect": "恢復或增強體力",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "原著提及；細節待核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "skele-gro",
+      "name": "Skele-Gro",
+      "effect": "促進骨骼再生",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "效果強烈且疼痛；非一般小傷藥水"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "wolfsbane-potion",
+      "name": "Wolfsbane Potion",
+      "effect": "使狼人變身期間保留理智",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不能治癒狼人症；複雜且昂貴"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "mandrake-restorative-draught",
+      "name": "Mandrake Restorative Draught",
+      "effect": "解除石化狀態",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需成熟曼德拉草；完整步驟未確認"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "essence-of-dittany",
+      "name": "Essence of Dittany",
+      "effect": "促進傷口癒合",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "草藥製劑；應與一般魔藥配方區分"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "pepperup-potion",
+      "name": "Pepperup Potion",
+      "effect": "緩解感冒症狀",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "可能冒出蒸氣；配方未詳"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "amortentia",
+      "name": "Amortentia",
+      "effect": "造成強烈迷戀或迷醉效果",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不會創造真正愛情；涉及操控倫理"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "felix-felicis",
+      "name": "Felix Felicis",
+      "effect": "在有限時間內帶來幸運",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不能保證所有願望實現；過量有危險"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "veritaserum",
+      "name": "Veritaserum",
+      "effect": "使飲用者難以抗拒說出真相",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "非絕對可靠測謊；存在抵抗與反制"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "memory-modifying-potions",
+      "name": "Memory-modifying potions",
+      "effect": "影響或抹除記憶",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需與記憶咒區分；具體藥劑未指定"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND"
+      ],
+      "source_locator": null,
+      "verification_status": "unverified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "draught-of-peace",
+      "name": "Draught of Peace",
+      "effect": "平息焦慮與激動",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "配方與劑量需逐項核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "draught-of-despair",
+      "name": "Draught of Despair",
+      "effect": "使飲用者陷入絕望",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "特殊劇情藥劑，不宜當一般課堂魔藥"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "elixir-of-life",
+      "name": "Elixir of Life",
+      "effect": "透過魔法石延續生命",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "依賴魔法石，不是一般獨立藥劑"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "potion-for-dreamless-sleep",
+      "name": "Potion for Dreamless Sleep",
+      "effect": "使人無夢睡眠",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "原著提及資料需逐項核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "ageing-potion",
+      "name": "Ageing Potion",
+      "effect": "使飲用者暫時變老",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "效果及限制需依原著情節核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "draught-of-living-death",
+      "name": "Draught of Living Death",
+      "effect": "使飲用者陷入極深沉睡眠",
+      "category": "sleep-awakening",
+      "tags": [
+        "sleep-awakening"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "高階魔藥；材料與製作要求嚴格"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "wideye-awakening-potion",
+      "name": "Wideye / Awakening Potion",
+      "effect": "使飲用者保持清醒或從睡眠狀態恢復",
+      "category": "sleep-awakening",
+      "tags": [
+        "sleep-awakening"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不等於解除所有昏迷原因"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "sleeping-draught",
+      "name": "Sleeping Draught",
+      "effect": "使飲用者入睡",
+      "category": "sleep-awakening",
+      "tags": [
+        "sleep-awakening"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "效果強度與持續時間依配方"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "polyjuice-potion",
+      "name": "Polyjuice Potion",
+      "effect": "使飲用者在有限時間內變成特定人物外貌與聲音",
+      "category": "transformation",
+      "tags": [
+        "transformation"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需目標身體樣本；不能複製思想、記憶與能力；完整配方未確認"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-TRANSFORMATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "shrinking-solution",
+      "name": "Shrinking Solution",
+      "effect": "使目標縮小",
+      "category": "transformation",
+      "tags": [
+        "transformation"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需確認適用對象及成品品質"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-TRANSFORMATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "swelling-solution",
+      "name": "Swelling Solution",
+      "effect": "使目標膨脹",
+      "category": "transformation",
+      "tags": [
+        "transformation"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "與縮身溶液效果相反；配方未詳"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-TRANSFORMATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    }
+  ]
+}
