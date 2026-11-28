@@ -55,6 +55,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "外表帶有古怪幽默感，但極具洞察力；不應因此被視為全知。",
+          "source_ids": [
+            "SRC-WW-DUMBLEDORE-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -165,6 +175,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "對非史萊哲林學生常表現出居高臨下或刻薄的態度；私人動機不得由公開表現直接推定。",
+          "source_ids": [
+            "SRC-WW-SNAPE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -377,6 +397,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "外表魁梧，對奇獸與生物十分溫柔；1991-1992 職務仍是獵場看守與鑰匙管理員。",
+          "source_ids": [
+            "SRC-WW-HAGRID-FACTFILE"
+          ],
+          "time_scope": "1991-1992",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -652,6 +682,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "嬰兒時期遭佛地魔施展索命咒後倖存，巫師界稱「活下來的男孩」。",
+          "source_ids": [
+            "SRC-WW-HARRY-FACTFILE"
+          ],
+          "time_scope": "before_1991",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -687,6 +727,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "忠誠、勇敢且無私；也會因與朋友比較而感到壓力。",
+          "source_ids": [
+            "SRC-WW-RON-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -722,6 +772,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "喜愛閱讀、學習能力強，並以知識與問題解決能力應對危險。",
+          "source_ids": [
+            "SRC-WW-HERMIONE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -757,6 +817,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "常被視為害羞、笨拙且容易遺失或弄壞物品；對草藥學有興趣與天分。",
+          "source_ids": [
+            "SRC-WW-NEVILLE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -862,6 +932,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "常與 Crabbe、Goyle 一同行動；喜歡對其他學生施展權勢。",
+          "source_ids": [
+            "SRC-WW-DRACO-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -1141,6 +1221,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "魁地奇隊長兼守門員，競爭心強，會進行較長的賽前戰術談話。",
+          "source_ids": [
+            "SRC-WW-OLIVER-FACTFILE"
+          ],
+          "time_scope": "1991-1992",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -1176,6 +1266,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "有抱負、較嚴肅，重視規則與職責；1991-1992 為五年級級長。",
+          "source_ids": [
+            "SRC-WW-PERCY-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -1211,6 +1311,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "常參與學校惡作劇；與 George 同為葛來分多魁地奇隊擊球手。",
+          "source_ids": [
+            "SRC-WW-FRED-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
@@ -1246,6 +1356,16 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "常與 Fred 惡作劇、捉弄哥哥 Percy；與 Fred 同為葛來分多魁地奇隊擊球手。",
+          "source_ids": [
+            "SRC-WW-GEORGE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "source_status": "official_supplement"
+        }
       ]
     },
     {
