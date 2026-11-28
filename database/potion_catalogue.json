@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "status": "partial_index_migration",
-  "total_entries": 22,
+  "total_entries": 21,
   "source_policy": "Entries are migrated from original project partial indexes. No full recipe is invented. Ingredients and method_steps remain empty until a verifiable source supplies them.",
   "potions": [
     {
@@ -40,7 +40,8 @@
       ],
       "recipe_known": false,
       "source_ids": [
-        "SRC-POTION-HEALING"
+        "SRC-POTION-HEALING",
+        "SRC-POTION-SLEEP"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -128,7 +129,8 @@
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "recipe_status": "not_recovered_do_not_infer"
+      "recipe_status": "not_recovered_do_not_infer",
+      "preparation_type": "herbal_essence_not_standard_potion"
     },
     {
       "potion_id": "pepperup-potion",
@@ -145,7 +147,8 @@
       ],
       "recipe_known": false,
       "source_ids": [
-        "SRC-POTION-HEALING"
+        "SRC-POTION-HEALING",
+        "SRC-POTION-SLEEP"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -187,7 +190,8 @@
       ],
       "recipe_known": false,
       "source_ids": [
-        "SRC-POTION-MIND"
+        "SRC-POTION-MIND",
+        "SRC-POTION-OTHER"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -215,27 +219,6 @@
       "recipe_status": "not_recovered_do_not_infer"
     },
     {
-      "potion_id": "memory-modifying-potions",
-      "name": "Memory-modifying potions",
-      "effect": "影響或抹除記憶",
-      "category": "mind-emotion",
-      "tags": [
-        "mind-emotion"
-      ],
-      "ingredients": [],
-      "method_steps": [],
-      "known_limits": [
-        "需與記憶咒區分；具體藥劑未指定"
-      ],
-      "recipe_known": false,
-      "source_ids": [
-        "SRC-POTION-MIND"
-      ],
-      "source_locator": null,
-      "verification_status": "unverified",
-      "recipe_status": "not_recovered_do_not_infer"
-    },
-    {
       "potion_id": "draught-of-peace",
       "name": "Draught of Peace",
       "effect": "平息焦慮與激動",
@@ -250,7 +233,8 @@
       ],
       "recipe_known": false,
       "source_ids": [
-        "SRC-POTION-OTHER"
+        "SRC-POTION-OTHER",
+        "SRC-POTION-SLEEP"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
@@ -380,7 +364,11 @@
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "recipe_status": "not_recovered_do_not_infer"
+      "recipe_status": "not_recovered_do_not_infer",
+      "aliases": [
+        "Wideye Potion",
+        "Awakening Potion"
+      ]
     },
     {
       "potion_id": "sleeping-draught",
@@ -479,6 +467,23 @@
       "category": "poisons",
       "source_id": "SRC-POTION-POISONS",
       "note": "原始文件是毒物與危險藥劑類別說明，未提供可確定的具體魔藥配方；不自行製作條目或配方。"
+    }
+  ],
+  "unresolved_categories": [
+    {
+      "name": "Antidotes",
+      "status": "generic_category_not_single_potion",
+      "note": "不同毒物需要不同解毒劑，沒有單一萬用配方。"
+    },
+    {
+      "name": "Memory-modifying potions",
+      "status": "generic_category_not_named_recipe",
+      "note": "原始索引只描述概念類別，未提供可確認的具體藥劑名稱與配方。"
+    },
+    {
+      "name": "Poisons",
+      "status": "dangerous_category_not_recipe",
+      "note": "毒藥與生物毒素須分開記錄；原始來源沒有可確認的具體配方。"
     }
   ]
 }
