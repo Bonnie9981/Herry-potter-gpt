@@ -162,3 +162,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - PS8 動態階梯、GOF17／GOF21 空間細節、CS13／OP32 醫療翼描述分別保留原始年份；不得用後續學年資訊初始化 1991–1992 NPC 的位置知識。
 - 史萊哲林連通線索仍無原著定位；小前室與新生等候室的空間身份也未證明相同。
 - 在位置圖仍為零邊、NPC current location 未建立前，scene perception resolver 不可對真實 NPC 自動生成目擊／聽聞事件。Agent Review Progress #468 PASS、Validate simulation data #226 PASS；locator audit 9/9、131 tests、29 原始物件回歸通過。A03 維持 PASS WITH NOTES。
+
+ 
+## 第十二輪：原著位置證據拆分與空間關係輸入（2026-11-28）
+- 位置 evidence 已修正：魔藥學地牢位置與入口大廳路線不再混為一談；廚房走廊與赫夫帕夫入口關係保留作者補充來源；史萊哲林交誼廳地下位置採 CS12 1992–1993 時間範圍。
+- 新增四個空間節點與 8 條時間化 spatial relations，但這些不會自動生成 NPC current_state.location_id 或觀察者名單。
+- 場景感知上游仍須提供明確的逐 NPC sight/hearing evidence；目前沒有幾何、遮蔽、注意力及活動位置模擬，不能讓 NPC 自動「看見」同場事件。
+- A03 維持 PASS WITH NOTES；沒有將後續學年位置回填到 1991–1992。
