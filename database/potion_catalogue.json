@@ -466,5 +466,19 @@
       "verification_status": "partially_verified",
       "recipe_status": "not_recovered_do_not_infer"
     }
+  ],
+  "open_questions": [
+    {
+      "name": "Wit-Sharpening Potion?",
+      "status": "unverified",
+      "note": "原始索引本身以問號標記名稱與效果，暫不收錄為確定正典藥劑。"
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "poisons",
+      "source_id": "SRC-POTION-POISONS",
+      "note": "原始文件是毒物與危險藥劑類別說明，未提供可確定的具體魔藥配方；不自行製作條目或配方。"
+    }
   ]
 }
