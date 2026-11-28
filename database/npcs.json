@@ -1,0 +1,23 @@
+{
+  "database_version": "1.0.0",
+  "npc_records": [],
+  "simulation_contract": {
+    "independent_schedules": true,
+    "independent_goals": true,
+    "private_secrets": true,
+    "persistent_memories": true,
+    "relationship_state": true,
+    "offscreen_world_progression": true,
+    "knowledge_is_perspective_limited": true,
+    "no_omniscient_npc": true
+  },
+  "rules": [
+    "NPC 只能使用自己親眼看到、親耳聽到、被可信人物告知或合理推斷的資訊。",
+    "秘密必須記錄知情者；未符合揭露條件不得直接告知玩家。",
+    "NPC 的行動須符合日程、目標、性格、能力、知識與當下環境。",
+    "玩家不在場時，NPC 仍可行動，但重要事件必須留下可追溯紀錄。",
+    "NPC 關係不可因單次對話無理由劇烈變化。",
+    "同一事件對不同 NPC 可形成不同甚至互相矛盾的記憶。"
+  ],
+  "source_policy": "NPC 詳細資料待從舊版對話與可靠原著來源逐筆匯入；空陣列不代表世界中沒有 NPC。"
+}
