@@ -185,7 +185,7 @@
     {
       "spell_id": "finite-incantatem",
       "name": "Finite Incantatem",
-      "effect": "終止部分魔法效果",
+      "effect": "終止部分正在生效的魔法效果",
       "tags": [
         "counter",
         "defence"
@@ -195,16 +195,31 @@
         "defence"
       ],
       "limits": [
-        "非所有魔法都能解除"
+        "CoS11直接示範停止 Tarantallegra 的舞蹈效果；不是萬能解除咒。"
       ],
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS",
         "SRC-SPELL-DEFENCE"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Chamber of Secrets",
+        "chapter": 11,
+        "chapter_title": "The Dueling Club",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+        "inspection_note": "Snape casts Finite Incantatem and Harry's dancing feet stop.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locator is recorded; no edition-specific page number is inferred."
+      },
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Chamber of Secrets Chapter 11 directly demonstrates the described effect; broader limits and universal success conditions remain unverified.",
+      "primary_source_id": "SRC-BOOK-CHAMBER-SECRETS",
+      "source_context": {
+        "context_type": "observed_spell_use",
+        "school_year": "1992-1993",
+        "source_scene": "Chamber of Secrets Chapter 11",
+        "instructional_status": "observed use in a narrative scene; not evidence of a first-year lesson"
+      }
     },
     {
       "spell_id": "incendio",
@@ -249,22 +264,37 @@
     {
       "spell_id": "lumos",
       "name": "Lumos",
-      "effect": "使魔杖發光",
+      "effect": "使魔杖發出照明光",
       "tags": [
         "light",
         "utility"
       ],
       "category": "charms",
       "limits": [
-        "照明咒"
+        "CoS16直接示範魔杖重新發光；原著此處未量化亮度、照明距離或持續時間。"
       ],
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Chamber of Secrets",
+        "chapter": 16,
+        "chapter_title": "The Chamber of Secrets",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+        "inspection_note": "Harry mutters Lumos and his wand lights again in the dark tunnel.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locator is recorded; no edition-specific page number is inferred."
+      },
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Chamber of Secrets Chapter 16 directly demonstrates the described effect; broader limits and universal success conditions remain unverified.",
+      "primary_source_id": "SRC-BOOK-CHAMBER-SECRETS",
+      "source_context": {
+        "context_type": "observed_spell_use",
+        "school_year": "1992-1993",
+        "source_scene": "Chamber of Secrets Chapter 16",
+        "instructional_status": "observed use in a narrative scene; not evidence of a first-year lesson"
+      }
     },
     {
       "spell_id": "muffliato",
@@ -499,22 +529,37 @@
     {
       "spell_id": "tarantallegra",
       "name": "Tarantallegra",
-      "effect": "迫使雙腿跳舞",
+      "effect": "使目標雙腿不受控制地跳舞",
       "tags": [
         "jinx",
         "movement-control"
       ],
       "category": "dark",
       "limits": [
-        "控制效果"
+        "CoS11直接示範目標雙腿開始不受控制地跳動；不推定效果持續時間或其他身體控制能力。"
       ],
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-DARK"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Chamber of Secrets",
+        "chapter": 11,
+        "chapter_title": "The Dueling Club",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+        "inspection_note": "Malfoy casts Tarantallegra on Harry, causing his legs to jerk around uncontrollably.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locator is recorded; no edition-specific page number is inferred."
+      },
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Chamber of Secrets Chapter 11 directly demonstrates the described effect; broader limits and universal success conditions remain unverified.",
+      "primary_source_id": "SRC-BOOK-CHAMBER-SECRETS",
+      "source_context": {
+        "context_type": "observed_spell_use",
+        "school_year": "1992-1993",
+        "source_scene": "Chamber of Secrets Chapter 11",
+        "instructional_status": "observed use in a narrative scene; not evidence of a first-year lesson"
+      }
     },
     {
       "spell_id": "locomotor-mortis",
@@ -697,22 +742,37 @@
     {
       "spell_id": "expelliarmus",
       "name": "Expelliarmus",
-      "effect": "解除對手武裝",
+      "effect": "解除對手武裝，使魔杖或手持物脫手",
       "tags": [
         "disarming",
         "defence"
       ],
       "category": "defence",
       "limits": [
-        "目標可能失去魔杖或手持物"
+        "CoS11直接示範繳械效果；不推定所有目標或情境均有相同飛行距離。"
       ],
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-DEFENCE"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Chamber of Secrets",
+        "chapter": 11,
+        "chapter_title": "The Dueling Club",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+        "inspection_note": "Snape disarms Lockhart; Lockhart identifies it as a Disarming Charm. Harry later disarms Malfoy.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locator is recorded; no edition-specific page number is inferred."
+      },
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Chamber of Secrets Chapter 11 directly demonstrates the described effect; broader limits and universal success conditions remain unverified.",
+      "primary_source_id": "SRC-BOOK-CHAMBER-SECRETS",
+      "source_context": {
+        "context_type": "observed_spell_use",
+        "school_year": "1992-1993",
+        "source_scene": "Chamber of Secrets Chapter 11",
+        "instructional_status": "observed use in a narrative scene; not evidence of a first-year lesson"
+      }
     },
     {
       "spell_id": "protego",
