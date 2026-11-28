@@ -6,9 +6,11 @@ from typing import Any
 
 from scripts.npc_knowledge import knowledge_access
 
+TRUSTED_ACTION_STATUSES = {"verified", "canon_confirmed", "simulation_rule", "player_custom"}
+
 
 def _explicit_goals(npc: dict) -> set[str]:
-    profile = npc.get("inner_profile", {})
+    profile = npc.get("inner_profile") or {}
     goals = set()
     for key in ("short_term_goals", "long_term_goals"):
         values = profile.get(key, [])
@@ -29,6 +31,10 @@ def _validate_candidate(candidate: dict) -> str | None:
         return "duration_must_be_positive_integer"
     if not candidate.get("schedule_id"):
         return "missing_schedule_binding"
+    if candidate.get("source_status") not in TRUSTED_ACTION_STATUSES:
+        return "action_source_status_not_trusted"
+    if candidate.get("source_status") in {"verified", "canon_confirmed"} and not candidate.get("source_ids"):
+        return "verified_action_missing_source_ids"
     if not isinstance(candidate.get("preconditions"), list):
         return "preconditions_must_be_list"
     for condition in candidate["preconditions"]:
@@ -36,8 +42,11 @@ def _validate_candidate(candidate: dict) -> str | None:
             return "malformed_precondition"
         if condition.get("status") != "satisfied":
             return "precondition_not_explicitly_satisfied"
-    if not isinstance(candidate.get("required_knowledge", []), list):
-        return "required_knowledge_must_be_list"
+        if not any(condition.get(key) for key in ("evidence_id", "source_id", "source_event_id")):
+            return "precondition_missing_evidence_reference"
+    required_knowledge = candidate.get("required_knowledge", [])
+    if not isinstance(required_knowledge, list) or any(not isinstance(item, str) or not item.strip() for item in required_knowledge):
+        return "required_knowledge_must_be_list_of_claims"
     return None
 
 
@@ -92,7 +101,7 @@ def plan_npc_action(
 
     schedule_id = schedule_result.get("schedule_id")
     scheduled_location = schedule_result.get("location_id")
-    current_location = npc.get("current_state", {}).get("location_id")
+    current_location = (npc.get("current_state") or {}).get("location_id")
     goals = _explicit_goals(npc)
     eligible = []
 
