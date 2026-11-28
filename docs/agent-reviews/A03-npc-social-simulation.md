@@ -139,3 +139,11 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - Agent Review Progress #391 PASS：37 JSON、107 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #186 PASS。
 - 16 項行動規劃測試確認未知日程、未記錄目標、缺少前置證據、位置不一致、未知知識及不可信 action source 均會阻擋；最高優先權平手不任意選擇，planner 不修改輸入狀態。
 - **A03 維持 PASS WITH NOTES。** 這不是完整自主 agent：候選 action 仍需由已知目標／規則生成，且現有 NPC 缺少 live state、真實行程與位置圖。
+
+
+## 第九輪：地點導航與移動前置條件審查（2026-11-28）
+- 盤點原始地點索引：38 locations、7 spatial groups、0 explicit connections；原始 `locations.md` 為分類性索引，不含可計算完整路線。
+- 新增 directed weighted route resolver 與 graph audit；只有具來源 ID 的可信 edges 可用。不得從同群組、父子關係或地點命名推定鄰接。
+- 門禁、封閉、移動樓梯 alignment 未確認均 fail-closed；不推定雙向通行。
+- 新增測試涵蓋最短路徑、方向、未驗證邊、無來源、封閉與門禁。
+- **待 CI 驗收。** 真實圖仍為零邊，無法提供霍格華茲路線或時間；A03 維持 PASS WITH NOTES。
