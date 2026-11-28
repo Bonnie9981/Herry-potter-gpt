@@ -558,6 +558,15 @@
       "verification_status": "partially_verified",
       "scope": "Petunia as Lily's sister, Petunia/Vernon marriage and Dudley as their son; Harry's aunt/uncle/cousin relationships",
       "url": "https://www.harrypotter.com/features/why-did-harry-potter-live-with-the-dursleys"
+    },
+    {
+      "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "J.K. Rowling, Harry Potter and the Philosopher's Stone (US title: Sorcerer's Stone), chapters 1–17; chapter-level locators are used, no page numbers inferred",
+      "verification_status": "partially_verified",
+      "scope": "1991–1992 first-year narrative sequence; exact calendar dates only when independently supported, otherwise relative order or broad period",
+      "title": "Harry Potter and the Philosopher's Stone"
     }
   ],
   "claim_record_template": {
