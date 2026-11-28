@@ -1,0 +1,57 @@
+# A09 獨立紅隊複查：第一輪修正
+
+- 日期：2026-11-28
+- 複查基準：development/agent-review-system，HEAD 77b9c24a9bd7ed37d741a13d8d3cb840725429bb
+- CI：GitHub Actions Agent Review Progress #80 PASS；Validate simulation data #42 PASS
+- 測試：新版 23 tests PASS；原始物件互動回歸 29 tests PASS；共 52 tests
+- 結論：PASS WITH NOTES；無已確認 P0，但仍有多項 P1 未完成，因此不核准開局。
+
+## 獨立檢查範圍
+重新檢視 scripts/validate_data.py、scripts/state_integrity.py、scripts/migrate_save.py、tests/test_*.py、database/source_registry.json、database/locations.json、database/npcs.json、database/rosters/1991-1992.json、database/curriculum/1991-1992.json、database/spell_catalogue.json、database/potion_catalogue.json、engine/STATE_TRANSITION_CONTRACT.md、.github/workflows/agent-progress.yml 及原始物件互動測試。
+
+## 已確認修正有效
+1. CI 實際執行資料驗證、Agent 進度驗證、23 個新測試及 29 個原始物件互動測試，全部通過。
+2. 存檔遷移明確限定 1.0.0→2.0.0，原始檔不覆寫；舊版未知 player、top-level、world_clock 欄位保留在 legacy_fields。
+3. NPC 知識來源、推論依據、秘密揭露條件、記憶來源與日程衝突已有可執行驗證函式。
+4. 物件數量拒絕 bool／NaN，行動耗時要求非負整數並檢查起訖時間。
+5. 1991-1992 參考名冊與課程資料分離於 active save；未核實姓名與任課資訊保留 unverified/null。
+6. 29 個地點名稱已有空間圖欄位；未知樓層、路線與耗時仍維持 null，不虛構地圖。
+7. 咒語 62 條、具名魔藥 21 條已建立逐項索引；來源引用通過驗證，未補造魔藥配方。
+8. 原始物件互動測試 29 項持續通過。
+
+## 仍未解決缺陷
+
+### RT-A09-01｜P1｜NPC reference roster 尚未形成可直接運作的 NPC 狀態
+- 證據：database/npcs.json 的 npc_records 仍為空；1991-1992 roster 只是參考名單，角色性格、秘密、行程與知識仍需逐人來源。
+- 影響：主持者若未先選定年代及載入角色狀態，仍可能臨場生成 NPC 細節。
+- 修正：選定 SIM 年代後，建立核心 NPC 的 active-state fixture；只填來源支持的欄位，未知保留 null。
+
+### RT-A09-02｜P1｜地點資料仍不足以計算移動
+- 證據：29 個地點的 connections 目前仍空，level、travel_time_estimate_minutes 等未核實。
+- 影響：可識別地點但不能可靠計算路線、移動耗時、門禁及 NPC 抵達時間。
+- 修正：依原著／可靠地圖資料逐區補連接；無法核實時標 simulation_rule，並對移動建立人工 dry-run。
+
+### RT-A09-03｜P1｜魔法百科仍為部分索引，未達完整
+- 證據：spell_catalogue 62 條來自專案原始部分索引；potion_catalogue 21 條，完整配方未恢復且 source_locator 多為 null。
+- 影響：未列出的咒語、反制、藥劑材料及步驟仍可能在主持時被遺漏或臨場猜測。
+- 修正：逐條核對書籍／官方來源定位，擴充別名、反制、前置與限制；魔藥只在來源提供時補配方。
+
+### RT-A09-04｜P1｜目前狀態檢查器不是完整模擬執行引擎
+- 證據：scripts/state_integrity.py 驗證狀態不變條件，但不負責世界時間推進、路徑規劃、NPC 決策、課表排程或關係因果計算。
+- 影響：CI 綠燈只能證明資料與規則樣本符合檢查，不能證明每回合主持品質。
+- 修正：維持「主持規則＋資料檢查器」的明確定位；完成端到端 dry-run，記錄時間、移動、NPC、物件及存檔恢復。
+
+### RT-A09-05｜P2｜正典主張尚未逐條連到原著章節
+- 證據：source_registry 已有來源檔案 ID，但不少資料 source_locator 仍為 null 或 whole_document。
+- 影響：可以追溯到專案索引，仍無法快速定位小說章節以確認細節。
+- 修正：逐條補 source_locator（書名／章節／官方資料定位）及 verification_status；禁止猜測頁碼或章節。
+
+## CI／自動化檢查
+- scripts/validate_data.py：PASS，掃描 25 個 JSON 檔。
+- scripts/check_agent_progress.py：PASS，9 個 Agent 登錄及進度列齊全。
+- 新版 unittest：23 tests PASS。
+- 原始物件互動 unittest：29 tests PASS。
+- Actions Artifact：agent-progress-80 已上傳。
+
+## 開局裁決
+BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍須完成或經玩家明確接受風險；且至少要完成一次端到端模擬 dry-run 與存檔恢復，才能重新評估開局。
