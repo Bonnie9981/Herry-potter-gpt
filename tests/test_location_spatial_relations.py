@@ -15,7 +15,7 @@ class LocationSpatialRelationsTests(unittest.TestCase):
 
     def test_all_spatial_relations_validate(self):
         self.assertEqual(validate(self.data, self.locations, self.registry), [])
-        self.assertEqual(len(self.data["records"]), 8)
+        self.assertEqual(len(self.data["records"]), 10)
 
     def test_later_year_route_clue_keeps_fourth_year_scope(self):
         row = next(x for x in self.data["records"] if x["relation_id"] == "SP-REL-004")
@@ -44,6 +44,17 @@ class LocationSpatialRelationsTests(unittest.TestCase):
         row = self.data["records"][0]
         row["source_ids"] = ["SRC-DOES-NOT-EXIST"]
         self.assertTrue(any("unresolved source_ids" in x for x in validate({"records": [row]}, self.locations, self.registry)))
+
+    def test_gryffindor_portrait_entry_declares_password_gate(self):
+        row = next(x for x in self.data["records"] if x["relation_id"] == "SP-REL-010")
+        self.assertEqual(row["relation_type"], "doorway_entry_via_password")
+        self.assertTrue(row["access_controlled"])
+        self.assertEqual(row["access_method"], "portrait_password")
+
+    def test_password_doorway_requires_access_metadata(self):
+        row = next(x for x in self.data["records"] if x["relation_id"] == "SP-REL-010")
+        row["access_controlled"] = False
+        self.assertTrue(any("must declare its access gate" in x for x in validate({"records": [row]}, self.locations, self.registry)))
 
     def test_hufflepuff_shared_corridor_requires_authorial_source(self):
         row = next(x for x in self.data["records"] if x["relation_id"] == "SP-REL-006")
