@@ -29,6 +29,10 @@
 - 找不到路徑時回傳 `no_verified_route`，不以「同一棟城堡」或同一 spatial group 當捷徑。
 - `audit_location_graph` 與 `scripts/audit_location_graph.py` 會統計地點、邊、可用邊與錯誤；CLI 可用 `python scripts/audit_location_graph.py --date 1991-09-01` 檢查指定日期。
 
+## Route evidence gate
+
+Before a route edge is treated as a project data record, `scripts/validate_location_routes.py` checks that its directed endpoints match a spatial-relation record, that the edge's school-year scope is a subset of the evidence scope, and that a simulation-rule duration cites the simulator route rules and includes a plain-language estimate note. Undated authorial supplements cannot authorize route edges.
+
 ## 現有資料狀態
 
 目前索引有 42 個地點、7 個 spatial groups。只建立了兩條 PS7 場景限定邊：入口大廳 → 新生等候室 → 大廳，僅適用 1991-09-01；每段 1 分鐘是明確標記的 simulation_rule 估時，不是 canon travel time。\n\n未提供日期時，這兩條邊均不可用；`python scripts/audit_location_graph.py --date 1991-09-01` 才會顯示 2 條可用邊。其他年份、其他路線仍未知。不得把這個局部場景路徑宣稱為完整霍格華茲地圖。
