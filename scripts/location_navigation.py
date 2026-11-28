@@ -7,7 +7,7 @@ from typing import Any
 TRUSTED_EDGE_STATUSES = {"verified", "canon_confirmed", "simulation_rule", "player_custom"}
 
 
-def _edge_is_usable(edge: Any, known_ids: set[str]) -> tuple[bool, str]:
+def _edge_is_usable(edge: Any, known_ids: set[str], simulation_date: str | None = None) -> tuple[bool, str]:
     if not isinstance(edge, dict):
         return False, "edge_must_be_object"
     target = edge.get("target_id")
@@ -16,6 +16,14 @@ def _edge_is_usable(edge: Any, known_ids: set[str]) -> tuple[bool, str]:
     status = edge.get("status")
     if status not in TRUSTED_EDGE_STATUSES:
         return False, "edge_status_not_trusted"
+    valid_dates = edge.get("valid_dates")
+    if valid_dates is not None:
+        if not isinstance(valid_dates, list) or not valid_dates or any(not isinstance(day, str) or not day.strip() for day in valid_dates):
+            return False, "invalid_edge_date_scope"
+        if simulation_date is None:
+            return False, "edge_date_scope_required"
+        if simulation_date not in valid_dates:
+            return False, "edge_date_scope_mismatch"
     duration = edge.get("duration_minutes")
     if type(duration) is not int or duration <= 0:
         return False, "invalid_duration"
@@ -37,7 +45,7 @@ def _edge_is_usable(edge: Any, known_ids: set[str]) -> tuple[bool, str]:
     return True, "usable"
 
 
-def audit_location_graph(location_data: dict) -> dict:
+def audit_location_graph(location_data: dict, simulation_date: str | None = None) -> dict:
     locations = location_data.get("locations", [])
     ids = {item.get("location_id") for item in locations if isinstance(item, dict)}
     errors = []
@@ -51,10 +59,10 @@ def audit_location_graph(location_data: dict) -> dict:
         source_id = item.get("location_id")
         for index, edge in enumerate(item.get("connections", [])):
             edge_count += 1
-            usable, reason = _edge_is_usable(edge, ids)
+            usable, reason = _edge_is_usable(edge, ids, simulation_date)
             if usable:
                 usable_count += 1
-            elif reason in {"edge_status_not_trusted", "moving_staircase_alignment_unknown", "edge_closed", "access_not_confirmed"}:
+            elif reason in {"edge_status_not_trusted", "moving_staircase_alignment_unknown", "edge_closed", "access_not_confirmed", "edge_date_scope_required", "edge_date_scope_mismatch"}:
                 warnings.append({"from": source_id, "index": index, "reason": reason})
             else:
                 errors.append({"from": source_id, "index": index, "reason": reason})
@@ -65,10 +73,11 @@ def audit_location_graph(location_data: dict) -> dict:
         "errors": errors,
         "warnings": warnings,
         "route_graph_ready": usable_count > 0 and not errors,
+        "simulation_date": simulation_date,
     }
 
 
-def find_route(location_data: dict, origin_id: str, destination_id: str) -> dict:
+def find_route(location_data: dict, origin_id: str, destination_id: str, simulation_date: str | None = None) -> dict:
     """Find the least-time directed path using only explicit, trusted edges."""
     locations = location_data.get("locations", [])
     by_id = {item.get("location_id"): item for item in locations if isinstance(item, dict)}
@@ -87,7 +96,7 @@ def find_route(location_data: dict, origin_id: str, destination_id: str) -> dict
             return {"status": "route_found", "route": path, "total_minutes": elapsed}
         item = by_id[current]
         for edge in item.get("connections", []):
-            usable, _ = _edge_is_usable(edge, set(by_id))
+            usable, _ = _edge_is_usable(edge, set(by_id), simulation_date)
             if not usable:
                 continue
             target = edge["target_id"]
@@ -99,5 +108,6 @@ def find_route(location_data: dict, origin_id: str, destination_id: str) -> dict
         "status": "no_verified_route",
         "route": [],
         "total_minutes": None,
-        "reason": "No directed path exists using explicit trusted edges; spatial proximity and shared groups are not routes.",
+        "reason": "No directed path exists using explicit trusted edges and the supplied date scope; spatial proximity and shared groups are not routes.",
+        "simulation_date": simulation_date,
     }
