@@ -34,6 +34,17 @@ class LocationEvidenceValidationTests(unittest.TestCase):
         self.assertTrue(any("unresolved entity_ids" in x for x in errors))
         self.assertTrue(any("unresolved source_ids" in x for x in errors))
 
+    def test_source_type_must_match_registry(self):
+        record = self.evidence["records"][0]
+        record["source_type"] = "book_primary_source"
+        errors = validate({"records": [record]}, self.locations, self.registry)
+        self.assertTrue(any("source_type does not match" in x for x in errors))
+
+    def test_duplicate_claim_ids_are_rejected(self):
+        record = self.evidence["records"][0]
+        errors = validate({"records": [record, dict(record)]}, self.locations, self.registry)
+        self.assertTrue(any("duplicate claim_id" in x for x in errors))
+
     def test_missing_time_scope_is_rejected(self):
         record = self.evidence["records"][0]
         record["time_scope"] = ""
