@@ -1,0 +1,75 @@
+import unittest
+
+from scripts.location_navigation import audit_location_graph, find_route
+
+
+class LocationNavigationTests(unittest.TestCase):
+    def setUp(self):
+        self.data = {
+            "locations": [
+                {"location_id": "entrance", "connections": [
+                    {"target_id": "hall", "duration_minutes": 3, "status": "simulation_rule", "source_ids": [], "edge_id": "e1"}
+                ]},
+                {"location_id": "hall", "connections": [
+                    {"target_id": "library", "duration_minutes": 4, "status": "simulation_rule", "source_ids": [], "edge_id": "e2"},
+                    {"target_id": "library", "duration_minutes": 9, "status": "simulation_rule", "source_ids": [], "edge_id": "e3"}
+                ]},
+                {"location_id": "library", "connections": []},
+                {"location_id": "tower", "connections": []},
+            ]
+        }
+
+    def test_finds_lowest_time_route(self):
+        result = find_route(self.data, "entrance", "library")
+        self.assertEqual(result["status"], "route_found")
+        self.assertEqual(result["route"], ["entrance", "hall", "library"])
+        self.assertEqual(result["total_minutes"], 7)
+
+    def test_graph_is_directed_no_implicit_reverse(self):
+        result = find_route(self.data, "library", "entrance")
+        self.assertEqual(result["status"], "no_verified_route")
+
+    def test_shared_spatial_group_does_not_create_route(self):
+        data = {"locations": [
+            {"location_id": "a", "spatial_group_id": "castle", "connections": []},
+            {"location_id": "b", "spatial_group_id": "castle", "connections": []},
+        ]}
+        self.assertEqual(find_route(data, "a", "b")["status"], "no_verified_route")
+
+    def test_unknown_or_untrusted_edges_are_ignored(self):
+        self.data["locations"][0]["connections"][0]["status"] = "unverified"
+        self.assertEqual(find_route(self.data, "entrance", "library")["status"], "no_verified_route")
+
+    def test_moving_staircase_requires_alignment(self):
+        edge = dict(self.data["locations"][0]["connections"][0], is_moving_staircase=True, movement_state="unknown")
+        self.data["locations"][0]["connections"] = [edge]
+        self.assertEqual(find_route(self.data, "entrance", "library")["status"], "no_verified_route")
+
+    def test_closed_edge_is_not_used(self):
+        edge = dict(self.data["locations"][0]["connections"][0], closed=True)
+        self.data["locations"][0]["connections"] = [edge]
+        self.assertEqual(find_route(self.data, "entrance", "library")["status"], "no_verified_route")
+
+    def test_access_gate_requires_confirmation(self):
+        edge = dict(self.data["locations"][0]["connections"][0], requires_access=True, access_granted=False)
+        self.data["locations"][0]["connections"] = [edge]
+        self.assertEqual(find_route(self.data, "entrance", "library")["status"], "no_verified_route")
+
+    def test_verified_edges_require_source_ids(self):
+        edge = dict(self.data["locations"][0]["connections"][0], status="verified", source_ids=[])
+        self.data["locations"][0]["connections"] = [edge]
+        self.assertEqual(find_route(self.data, "entrance", "library")["status"], "no_verified_route")
+
+    def test_unknown_location_and_same_location(self):
+        self.assertEqual(find_route(self.data, "missing", "library")["status"], "unknown_location")
+        self.assertEqual(find_route(self.data, "library", "library")["status"], "already_there")
+
+    def test_graph_audit_reports_unusable_edges(self):
+        audit = audit_location_graph(self.data)
+        self.assertEqual(audit["location_count"], 4)
+        self.assertEqual(audit["edge_count"], 3)
+        self.assertFalse(audit["route_graph_ready"])
+
+
+if __name__ == "__main__":
+    unittest.main()
