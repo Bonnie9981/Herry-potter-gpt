@@ -33,6 +33,7 @@
 26. [地點證據紀錄](database/location_evidence_records.json)：逐條保存位置關係線索、來源與時間範圍；二手地圖重建不會自動成為正典路線。
 27. [位置原著章節定位稽核](database/location_primary_locator_audit.json)：9 條線索逐項追查章節，8 條已直接檢視原著文本；保留後續年份旁證、作者補充與未解推論。
 28. [空間關係資料庫](database/location_spatial_relations.json)：8 條有來源的場景移動／空間關係，含適用學年；不含虛構座標、耗時，也不自動授權導航。
+29. [空間關係解析契約](engine/LOCATION_SPATIAL_RELATIONS.md)：依模擬學年過濾原著空間證據，不把場景移動直接變成可走路線。
 
 ## 核心架構
 
