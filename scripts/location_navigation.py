@@ -36,8 +36,8 @@ def _edge_is_usable(edge: Any, known_ids: set[str], simulation_date: str | None 
             return False, "invalid_simulation_date"
         if simulation_date not in valid_dates:
             return False, "edge_date_scope_mismatch"
-        if status == "simulation_rule" and (edge.get("duration_source_status") != "simulation_rule" or not edge.get("duration_note")):
-            return False, "simulation_duration_provenance_missing"
+    if status == "simulation_rule" and (edge.get("duration_source_status") != "simulation_rule" or not edge.get("duration_note")):
+        return False, "simulation_duration_provenance_missing"
     duration = edge.get("duration_minutes")
     if type(duration) is not int or duration <= 0:
         return False, "invalid_duration"
