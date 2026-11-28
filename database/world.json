@@ -31,7 +31,8 @@
     "event_timeline": "world_event_timeline_1991-1992.json",
     "npc_state_bootstrap": "npc_state_bootstrap_1991-1992.json",
     "npc_knowledge_matrix": "npc_knowledge_matrix_1991-1992.json",
-    "npc_daily_routines": "npc_daily_routine_framework.json"
+    "npc_daily_routines": "npc_daily_routine_framework.json",
+    "location_evidence": "location_evidence_records.json"
   },
   "classes": [],
   "items": [],
