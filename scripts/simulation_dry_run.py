@@ -56,6 +56,12 @@ def run_dry_run() -> dict:
         raise AssertionError("PS7 password-gated Gryffindor Tower route failed")
     if find_route(location_data, "great_hall", "gryffindor_tower", simulation_date="1991-09-02")["status"] != "no_verified_route":
         raise AssertionError("PS7 password-gated scene route leaked beyond its evidenced date")
+    arrival_route = find_route(location_data, "black_lake_boat_shore", "gryffindor_tower", simulation_date="1991-09-01")
+    expected_arrival = ["black_lake_boat_shore", "underground_harbour", "castle_shadow_grass", "castle_front_steps", "castle_oak_front_door", "entrance_hall", "first_year_waiting_chamber", "great_hall", "gryffindor_portrait_entrance", "gryffindor_tower"]
+    if arrival_route.get("route") != expected_arrival:
+        raise AssertionError("Full PS7 first-year arrival sequence failed")
+    if find_route(location_data, "black_lake_boat_shore", "gryffindor_tower", simulation_date="1991-09-02")["status"] != "no_verified_route":
+        raise AssertionError("Full PS7 arrival sequence leaked beyond its evidenced date")
 
     event_id = "EVT-DRYRUN-001"
     action = build_action_record(
@@ -135,6 +141,8 @@ def run_dry_run() -> dict:
         "date_scoped_opening_route_minutes": opening_route["total_minutes"],
         "date_scoped_gryffindor_route": "1991-09-01; PASS",
         "gryffindor_route_minutes": tower_route["total_minutes"],
+        "full_ps7_arrival_route": "1991-09-01; PASS",
+        "full_ps7_arrival_route_minutes": arrival_route["total_minutes"],
         "scope": "mechanics-only; synthetic locations and entities; no canon claims",
     }
 
