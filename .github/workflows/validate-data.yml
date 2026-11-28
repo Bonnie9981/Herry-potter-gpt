@@ -1,0 +1,39 @@
+name: Validate simulation data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "database/**"
+      - "saves/**"
+      - "tests/**"
+      - "original/global/systems/scenarios/items/**"
+      - "original/simulations/**"
+      - "scripts/validate_data.py"
+      - ".github/workflows/validate-data.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "database/**"
+      - "saves/**"
+      - "tests/**"
+      - "original/global/systems/scenarios/items/**"
+      - "original/simulations/**"
+      - "scripts/validate_data.py"
+      - ".github/workflows/validate-data.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate JSON and simulation data
+        run: python scripts/validate_data.py
