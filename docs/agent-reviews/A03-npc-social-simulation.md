@@ -146,7 +146,7 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新增 directed weighted route resolver 與 graph audit；只有具來源 ID 的可信 edges 可用。不得從同群組、父子關係或地點命名推定鄰接。
 - 門禁、封閉、移動樓梯 alignment 未確認均 fail-closed；不推定雙向通行。
 - 新增測試涵蓋最短路徑、方向、未驗證邊、無來源、封閉與門禁。
-- Agent Review Progress #437 PASS；Validate simulation data #207 PASS。38 JSON、125 tests、29 原始物件互動回歸通過；9 location evidence records 驗證；NPC 40/40、catalogue 83/83；dry-run PASS。
+- Agent Review Progress #443 PASS；Validate simulation data #210 PASS。38 JSON、125 tests、29 原始物件互動回歸通過；9 location evidence records 驗證；NPC 40/40、catalogue 83/83；dry-run PASS。
 - 真實圖仍為零邊，無法提供霍格華茲路線或時間；位置證據只作研究索引，沒有授權路線。A03 維持 PASS WITH NOTES。
 
 
