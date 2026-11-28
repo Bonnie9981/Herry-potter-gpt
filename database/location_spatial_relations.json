@@ -200,6 +200,101 @@
       "access_controlled": true,
       "access_method": "portrait_password",
       "access_grant_context": "Percy provides the password to the first-years in this scene."
+    },
+    {
+      "relation_id": "SP-REL-011",
+      "from_id": "black_lake_boat_shore",
+      "relation_type": "scene_traversal_sequence",
+      "to_id": "underground_harbour",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The first-years board boats at the shore, cross the lake, pass through an ivy-hidden opening in the cliff and dark tunnel, and reach an underground harbour.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-012",
+      "from_id": "underground_harbour",
+      "relation_type": "scene_transition",
+      "to_id": "castle_shadow_grass",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The first-years climb a passageway in the rock and emerge onto smooth, damp grass in the castle's shadow.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-013",
+      "from_id": "castle_shadow_grass",
+      "relation_type": "scene_transition",
+      "to_id": "castle_front_steps",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The first-years walk from the grass in the castle's shadow to a flight of stone steps.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-014",
+      "from_id": "castle_front_steps",
+      "relation_type": "scene_transition",
+      "to_id": "castle_oak_front_door",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The first-years walk up the stone steps and crowd around the huge oak front door.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-015",
+      "from_id": "castle_oak_front_door",
+      "relation_type": "scene_transition",
+      "to_id": "entrance_hall",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "McGonagall opens the oak door and leads the first-years into the Entrance Hall.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
     }
   ]
 }
