@@ -1,0 +1,215 @@
+{
+  "version": "1.0.0",
+  "reference_id": "CURRICULUM-1991-1992",
+  "setting_period": "1991-1992",
+  "status": "year_scoped_curriculum_reference_not_timetable",
+  "sources": [
+    "SRC-HOGWARTS-CURRICULUM",
+    "SRC-HOGWARTS-STAFF-1991",
+    "SRC-HOGWARTS-TIMETABLE",
+    "SRC-HOGWARTS-EXAMS"
+  ],
+  "school_year_structure": {
+    "start_date": "09-01",
+    "start_date_precision": "month-day confirmed in project reference",
+    "end_date": null,
+    "end_date_precision": "unknown exact date",
+    "seven_year_program": true,
+    "usual_entry_age": 11
+  },
+  "first_year": {
+    "required_subjects": [
+      {
+        "subject_id": "transfiguration",
+        "name": "變形學",
+        "teacher_id": "minerva_mcgonagall",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      },
+      {
+        "subject_id": "charms",
+        "name": "符咒學",
+        "teacher_id": "filius_flitwick",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      },
+      {
+        "subject_id": "potions",
+        "name": "魔藥學",
+        "teacher_id": "severus_snape",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      },
+      {
+        "subject_id": "history_of_magic",
+        "name": "魔法史",
+        "teacher_id": "cuthbert_binns",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      },
+      {
+        "subject_id": "defence_against_dark_arts",
+        "name": "黑魔法防禦術",
+        "teacher_id": "quirinus_quirrell",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      },
+      {
+        "subject_id": "astronomy",
+        "name": "天文學",
+        "teacher_id": "aurora_sinistra",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      },
+      {
+        "subject_id": "herbology",
+        "name": "藥草學",
+        "teacher_id": "pomona_sprout",
+        "required": true,
+        "weekly_slots": null,
+        "lesson_order": null,
+        "source_status": "partial_year_reference"
+      }
+    ],
+    "additional_course": {
+      "subject_id": "flying",
+      "name": "飛行課",
+      "teacher_id": "rolanda_hooch",
+      "required_for_year_level": false,
+      "weekly_slots": null,
+      "lesson_order": null,
+      "source_status": "partial_year_reference",
+      "note": "一年級另有基礎掃帚課；實際日期與週次未確認。"
+    }
+  },
+  "electives_from_year_3": [
+    {
+      "subject_id": "arithmancy",
+      "name": "算術占卜學",
+      "teacher_id": "septima_vector"
+    },
+    {
+      "subject_id": "muggle_studies",
+      "name": "麻瓜研究",
+      "teacher_id": "charity_burbage"
+    },
+    {
+      "subject_id": "divination",
+      "name": "算命學",
+      "teacher_id": "sybill_trelawney"
+    },
+    {
+      "subject_id": "study_of_ancient_runes",
+      "name": "古代神秘文字研究",
+      "teacher_id": "bathsheda_babbling",
+      "teacher_name_status": "spelling_to_verify"
+    },
+    {
+      "subject_id": "care_of_magical_creatures",
+      "name": "奇獸飼育學",
+      "teacher_id": null,
+      "teacher_assignment_status": "1991-1992 teacher not confirmed in source; Hagrid is not assigned as teacher in this period"
+    }
+  ],
+  "advanced_study": {
+    "owls": {
+      "year_level": 5,
+      "full_date": null,
+      "source_status": "year_level_confirmed_date_unknown"
+    },
+    "newts": {
+      "year_levels": [
+        6,
+        7
+      ],
+      "requirements": "依 O.W.L. 成績及教授要求",
+      "full_date": null
+    },
+    "alchemy": {
+      "availability": "可能於高年級視需求開設",
+      "fixed_availability": false
+    }
+  },
+  "daily_rhythm": [
+    {
+      "period": "早餐與公告",
+      "start": null,
+      "end": null
+    },
+    {
+      "period": "上午課程",
+      "start": null,
+      "end": null
+    },
+    {
+      "period": "午餐",
+      "start": null,
+      "end": null
+    },
+    {
+      "period": "下午課程與實作",
+      "start": null,
+      "end": null
+    },
+    {
+      "period": "晚餐",
+      "start": null,
+      "end": null
+    },
+    {
+      "period": "作業、自習、圖書館、交誼廳與社交",
+      "start": null,
+      "end": null
+    },
+    {
+      "period": "宵禁後宿舍休息",
+      "start": null,
+      "end": null
+    }
+  ],
+  "timetable_policy": [
+    "小說沒有公開完整固定的全校鐘點表；不得將粉絲固定週課表當成正典。",
+    "weekly_slots=null means unknown, not no class.",
+    "Only instantiate lesson slots after a simulation chooses a school year and the schedule is explicitly labelled as simulation_rule or sourced from a reliable locator.",
+    "Teacher assignment is year-specific; do not apply later-year teachers retroactively."
+  ],
+  "school_year_events": [
+    {
+      "event": "開學列車與分院宴會",
+      "date": "09-01",
+      "date_precision": "month-day"
+    },
+    {
+      "event": "萬聖節晚宴",
+      "date": null,
+      "date_precision": "seasonal_event_only"
+    },
+    {
+      "event": "聖誕假期",
+      "date": null,
+      "date_precision": "seasonal_period"
+    },
+    {
+      "event": "復活節假期",
+      "date": null,
+      "date_precision": "seasonal_period"
+    },
+    {
+      "event": "期末考試與學院盃",
+      "date": null,
+      "date_precision": "end_of_school_year"
+    }
+  ]
+}
