@@ -567,6 +567,14 @@
       "verification_status": "partially_verified",
       "scope": "1991–1992 first-year narrative sequence; exact calendar dates only when independently supported, otherwise relative order or broad period",
       "title": "Harry Potter and the Philosopher's Stone"
+    },
+    {
+      "source_id": "SRC-SIM-LOCATION-ROUTE-RULES",
+      "source_type": "simulation_rule",
+      "path": "engine/LOCATION_NAVIGATION.md",
+      "locator": "whole_document",
+      "verification_status": "not_applicable",
+      "scope": "Simulator contract for directed route edges, travel-time routing, provenance gates and unknown-route handling; not a canon map source."
     }
   ],
   "claim_record_template": {
