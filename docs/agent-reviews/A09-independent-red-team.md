@@ -165,3 +165,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 參與者不等於所有目擊者；事件資料不自動生成 NPC knowledge。知情者需透過事件目擊與傳播機制另行建立。
 - 新增 4 項時間線測試；等待 CI 驗收。
 - RT-A09-02 仍未解除：地點名稱與場景識別不等於可計算的移動圖。
+
+### 第一學年時間線複驗（Agent Review Progress #297，2026-11-28）
+- 事件測試曾發現 EVT-1991-008 的 `gryffindor_common_room` 不在 location index；已改用現有 `gryffindor_tower`，並補登 `hogwarts_express`。
+- 14 個事件的 participant、location、source references 與日期精度均通過；不自動建立 NPC knowledge。
+- CI #297 PASS：34 JSON；54 新版 tests；29 原始物件回歸；NPC 40/40、catalogue 83/83 source-line indexes。
+- 紅隊維持 RT-A09-02 P1：地點名稱索引仍不是可計算地圖；時間線也不是完整逐日校曆。
