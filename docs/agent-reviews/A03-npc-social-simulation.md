@@ -112,3 +112,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - `knowledge_access` 提供敘事端的 epistemic framing，避免將傳聞當成客觀事實。
 - 新增 8 項知識傳播測試；Agent Review Progress #340 PASS：37 JSON、69 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；mechanics dry-run PASS。
 - **A03 維持 PASS WITH NOTES。** 尚未實作自動視線／聽力模型、事件場景 perception resolver、秘密持有人資料與離屏 NPC 行動排程。
+
+## 第六輪：NPC 日程解析器與 CI（2026-11-28）
+- 新增 `scripts/npc_scheduler.py`，只使用已驗證或明確配置的 schedule entry；沒有資料回傳 unknown，不視為 free。
+- 支援 once/daily/weekly、exceptions、明確地點欄位；同優先級衝突回傳 conflict，未提供 location_id 不會猜位置。
+- 8 項測試涵蓋 recurrence、例外、來源狀態、衝突及 unknown 行為。
+- Agent Review Progress #347 PASS：37 JSON、77 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。
+- A03 仍 PASS WITH NOTES：目前 40 位 NPC 個人日程尚未填入，location graph／移動耗時尚未接入解析器；此輪完成 scheduler，不代表 NPC 已開始自主生活。
