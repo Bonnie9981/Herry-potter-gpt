@@ -296,3 +296,11 @@
 - dry-run 現在實際查詢入口大廳到大廳路線：1991-09-01 得到兩段路徑、總估時 2 分鐘；1991-09-02 必須回傳 no_verified_route。
 - **CI 驗收完成：** Agent Review Progress #576 PASS、Validate simulation data #282 PASS；40 JSON、150 tests、29 原始物件互動回歸通過；位置 evidence 9/9、locator audit 9/9（8/9 直接檢視原著文本）、spatial relations 8/8；NPC 40/40、catalogue 83/83；dry-run PASS。
 - 一般未指定日期時，42 nodes、2 edges、0 usable edges；指定 1991-09-01 時，2 usable edges、route_graph_ready=true。這是第一個有明確日期證據的局部路線，不代表完整城堡地圖。
+
+ 
+## 第二十二輪：導航邊證據對齊驗證（2026-11-28）
+- 新增 scripts/validate_location_routes.py：逐條驗證 navigation connection 的 source IDs、edge ID 唯一性、起終點方向、evidence_relation_id、valid_dates、valid_school_years、duration_source_status 與 duration_note。
+- 路線學年範圍必須是 spatial relation 證據範圍的子集；未定年份的作者補充不能授權任何 route edge；simulation_rule 路線必須明確引用 SRC-SIM-LOCATION-ROUTE-RULES。
+- 新增 7 項 route evidence 測試並納入 CI；新增文件說明導航邊與空間證據的雙重驗證。
+- **CI 驗收完成：** Agent Review Progress #592 PASS、Validate simulation data #291 PASS；40 JSON、157 tests、29 原始物件互動回歸通過；locator 9/9（8/9 直接文本檢視）、spatial relations 8/8、navigation route evidence 2/2；dry-run PASS。
+- 一般圖稽核 42 nodes、2 edges、0 usable；指定 1991-09-01 時 2 usable edges、route_graph_ready=true；入口至大廳路線總估時 2 分鐘，明確為 simulation_rule，不是 canon time。
