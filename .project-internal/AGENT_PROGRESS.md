@@ -348,3 +348,10 @@
 - 將 Cure for Boils（PS8）連結至 Snape 的一年級實作課；Draught of Living Death（PS8）只連結為教師理論講解。PS8 日期僅知開學第一週，沒有創造精確上課日期／時間。
 - lesson_catalogue 新增 primary_text_lesson_evidence，測試驗證 teacher_id、source_id、entity_id 與魔法目錄互相對應。
 - 本輪 CI 待最後提交驗收；魔藥完整配方仍未知。
+
+ 
+## 第二十八輪：第二集四項咒語原著定位（2026-11-28）
+- 直接檢視 CoS11《The Dueling Club》：Expelliarmus（繳械）、Tarantallegra（雙腿跳舞）、Finite Incantatem（停止該舞蹈效果）；另檢視 CoS16 的 Lumos（魔杖照明）。
+- 為四筆咒語新增 primary source locator、inspection note、檢視本限制與 1992–1993 場景脈絡；效果描述只限原著直接展示的範圍。
+- 咒語目錄目前 6/62 有 primary locator；魔藥目錄 2/21 有 primary locator。其他條目仍維持 partially_verified，未自行補造。
+- CI #737／#365 PASS：41 JSON、184 tests、29 原始物件互動回歸通過。
