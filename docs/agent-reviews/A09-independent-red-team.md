@@ -218,3 +218,12 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - Agent Review Progress #367 PASS：37 JSON、91 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #175 PASS。
 - 整合測試確認感知輸出能正確寫入 knowledge，未知視線與被遮蔽的觀察不會寫入。這只證明 evidence gate 的邏輯，不驗證上游證據是否符合真實城堡空間。
 - **開局維持 BLOCKED。** RT-A09-01（active NPC state）、RT-A09-02（可計算地圖）、RT-A09-03（百科完整度）、RT-A09-04（完整端到端模擬）均未解除。
+
+
+## 第十五輪：NPC 行動規劃器獨立紅隊檢查（2026-11-28）
+- planner 只挑選呼叫端提供的候選，不自行產生目標；目標必須逐字存在 NPC 已記錄的短期／長期目標。
+- schedule 必須已解析且涵蓋當前時間；候選 schedule_id 必須相符。location 有值時要求 NPC current_state.location_id 明確相同。
+- 每個 satisfied 前置條件都必須有 evidence reference；行動來源狀態需可信；required_knowledge 必須通過 NPC 個體知識閘門。
+- 同優先級平手回傳 conflict；純規劃，不執行或改寫狀態。
+- 紅隊限制：candidate action 仍是上游輸入；此模組不會自主產生候選，也不會計算 NPC 是否能在時間內移動。空白日程、目標與位置仍會使 NPC 無法行動。
+- **待 CI 驗收；開局維持 BLOCKED。** RT-A09-01、RT-A09-02、RT-A09-04 仍未解除。
