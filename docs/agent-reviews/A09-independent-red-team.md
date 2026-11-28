@@ -92,3 +92,10 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - isolated mechanics dry-run：PASS，確認 10 分鐘行動、事件建立、NPC 知識來源、物品持有者、時間線及 JSON round-trip 的最小流程。
 - 重要界線：83/83 只表示找到 repo 內原始整理文件的行號，不是原著章節／頁碼；dry-run 只測機制整合，不是完整世界模擬。
 - 開局裁決仍 BLOCKED：NPC 活躍狀態、可計算的地點移動、完整魔法／魔藥條目、真實情境的完整主持與存檔恢復演練仍未完成。
+
+
+## 第五輪：地點分組證據檢查（2026-11-28）
+- 將地點原始文件章節轉為 spatial_groups：城堡公共空間、學院交誼廳、教學專用空間、校園周邊、校外聚落及未分類恢復名稱。
+- 紅隊要求分組不得被誤讀成可通行地圖，因此明確禁止從分類推導 parent/adjacency/path/floor/distance/travel time/access；未知仍維持 null／空陣列。
+- 對話恢復的六個名稱增加原始索引交叉 source_id；validator 檢查 group id 與 evidence source id 必須附著於同一地點紀錄。
+- 最新 CI 尚待執行；不因新增分類就解除 RT-A09-02。
