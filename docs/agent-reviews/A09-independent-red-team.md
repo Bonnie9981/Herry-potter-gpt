@@ -215,4 +215,6 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 正向觀察只分配給 evidence 中明確列出的 NPC；participants 與 location_id 不會自動傳播感知。
 - 紅隊限制：解析器本身不計算座標、視線、聲學、距離或遮蔽物，只驗證上游提供的 evidence。若上游造假或錯誤標記 clear/audible，這一層無法識別。
 - 目前無可計算地圖與真實 NPC 位置，因此沒有任何正典角色被自動賦予感知。此項不能解除 RT-A09-01、RT-A09-02 或 RT-A09-04。
-- **待 CI 驗收；開局維持 BLOCKED。**
+- Agent Review Progress #367 PASS：37 JSON、91 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #175 PASS。
+- 整合測試確認感知輸出能正確寫入 knowledge，未知視線與被遮蔽的觀察不會寫入。這只證明 evidence gate 的邏輯，不驗證上游證據是否符合真實城堡空間。
+- **開局維持 BLOCKED。** RT-A09-01（active NPC state）、RT-A09-02（可計算地圖）、RT-A09-03（百科完整度）、RT-A09-04（完整端到端模擬）均未解除。
