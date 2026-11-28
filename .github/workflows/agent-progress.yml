@@ -6,6 +6,8 @@ on:
     paths:
       - ".project-internal/**"
       - "docs/AGENT_TEAM.md"
+      - "docs/agent-reviews/**"
+      - "docs/NARRATIVE_QA_CHECKLIST.md"
       - "tests/agent_review_matrix.json"
       - "scripts/check_agent_progress.py"
       - "scripts/validate_data.py"
