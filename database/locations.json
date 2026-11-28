@@ -25,7 +25,8 @@
       "opening_hours": null,
       "visibility": "unknown",
       "source_ids": [
-        "SRC-LOCATION-RECOVERY"
+        "SRC-LOCATION-RECOVERY",
+        "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "recovered_name_only",
       "spatial_group_id": "castle_public_spaces",
@@ -53,7 +54,8 @@
       "opening_hours": null,
       "visibility": "unknown",
       "source_ids": [
-        "SRC-LOCATION-RECOVERY"
+        "SRC-LOCATION-RECOVERY",
+        "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "recovered_name_only",
       "spatial_group_id": "castle_public_spaces",
@@ -81,7 +83,8 @@
       "opening_hours": null,
       "visibility": "unknown",
       "source_ids": [
-        "SRC-LOCATION-RECOVERY"
+        "SRC-LOCATION-RECOVERY",
+        "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "recovered_name_only",
       "spatial_group_id": "castle_public_spaces",
@@ -138,7 +141,8 @@
       "opening_hours": null,
       "visibility": "unknown",
       "source_ids": [
-        "SRC-LOCATION-RECOVERY"
+        "SRC-LOCATION-RECOVERY",
+        "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "recovered_name_only",
       "spatial_group_id": "castle_teaching_spaces",
@@ -167,7 +171,8 @@
       "opening_hours": null,
       "visibility": "unknown",
       "source_ids": [
-        "SRC-LOCATION-RECOVERY"
+        "SRC-LOCATION-RECOVERY",
+        "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "recovered_name_only",
       "spatial_group_id": "hogwarts_grounds",
@@ -223,7 +228,8 @@
       "opening_hours": null,
       "visibility": "unknown",
       "source_ids": [
-        "SRC-LOCATION-RECOVERY"
+        "SRC-LOCATION-RECOVERY",
+        "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "recovered_name_only",
       "spatial_group_id": "hogwarts_grounds",
