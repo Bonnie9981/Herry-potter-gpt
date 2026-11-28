@@ -12,7 +12,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "阿不思・鄧不利多"
+      ]
     },
     {
       "npc_id": "minerva_mcgonagall",
@@ -22,7 +25,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "米奈娃・麥"
+      ]
     },
     {
       "npc_id": "filius_flitwick",
@@ -32,7 +38,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "菲力・孚立維"
+      ]
     },
     {
       "npc_id": "severus_snape",
@@ -42,7 +51,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "賽佛勒斯・石內卜"
+      ]
     },
     {
       "npc_id": "quirinus_quirrell",
@@ -52,7 +64,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "奎里納斯・奎若"
+      ]
     },
     {
       "npc_id": "pomona_sprout",
@@ -62,7 +77,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "波莫娜・芽菜"
+      ]
     },
     {
       "npc_id": "cuthbert_binns",
@@ -72,7 +90,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "卡斯伯特・賓斯"
+      ]
     },
     {
       "npc_id": "aurora_sinistra",
@@ -82,7 +103,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "奧羅拉・辛尼斯塔"
+      ]
     },
     {
       "npc_id": "rolanda_hooch",
@@ -92,7 +116,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "羅蘭達・胡奇夫人"
+      ]
     },
     {
       "npc_id": "rubeus_hagrid",
@@ -102,7 +129,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "魯霸・海格"
+      ]
     },
     {
       "npc_id": "argus_filch",
@@ -112,7 +142,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "阿各・飛七"
+      ]
     },
     {
       "npc_id": "poppy_pomfrey",
@@ -122,7 +155,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "波比・龐芮夫人"
+      ]
     },
     {
       "npc_id": "sybill_trelawney",
@@ -132,7 +168,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "西碧・崔老妮"
+      ]
     },
     {
       "npc_id": "bathsheda_babbling",
@@ -142,7 +181,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "unverified",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "芭絲妲・芭布玲"
+      ]
     },
     {
       "npc_id": "septima_vector",
@@ -152,7 +194,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "薛提瑪・維克多"
+      ]
     },
     {
       "npc_id": "charity_burbage",
@@ -162,7 +207,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "凱瑞蒂・布巴吉"
+      ]
     },
     {
       "npc_id": "silvanus_kettleburn",
@@ -172,7 +220,10 @@
         "SRC-HOGWARTS-STAFF-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "席爾瓦努斯・凱特伯教授"
+      ]
     }
   ],
   "students": [
@@ -185,7 +236,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "哈利・波特"
+      ]
     },
     {
       "npc_id": "ron_weasley",
@@ -196,7 +250,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "榮恩・衛斯理"
+      ]
     },
     {
       "npc_id": "hermione_granger",
@@ -207,7 +264,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "妙麗・格蘭傑"
+      ]
     },
     {
       "npc_id": "neville_longbottom",
@@ -218,7 +278,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "奈威・隆巴頓"
+      ]
     },
     {
       "npc_id": "seamus_finnigan",
@@ -229,7 +292,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "西莫・斐尼干"
+      ]
     },
     {
       "npc_id": "dean_thomas",
@@ -240,7 +306,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "丁・湯瑪斯"
+      ]
     },
     {
       "npc_id": "draco_malfoy",
@@ -251,7 +320,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "馬份・跩哥"
+      ]
     },
     {
       "npc_id": "vincent_crabbe",
@@ -262,7 +334,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "文森・克拉"
+      ]
     },
     {
       "npc_id": "gregory_goyle",
@@ -273,7 +348,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "葛果・高爾"
+      ]
     },
     {
       "npc_id": "hannah_abbott",
@@ -284,7 +362,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "漢娜・艾寶"
+      ]
     },
     {
       "npc_id": "susan_bones",
@@ -295,7 +376,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "蘇珊・波恩"
+      ]
     },
     {
       "npc_id": "ernie_macmillan",
@@ -306,7 +390,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "厄尼・麥米蘭"
+      ]
     },
     {
       "npc_id": "justin_finch_fletchley",
@@ -317,7 +404,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "賈斯汀・方列"
+      ]
     },
     {
       "npc_id": "patil_name_unresolved",
@@ -328,7 +418,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "unverified",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "帕蒂・巴提"
+      ]
     },
     {
       "npc_id": "oliver_wood",
@@ -339,7 +432,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "奧利佛・木透"
+      ]
     },
     {
       "npc_id": "percy_weasley",
@@ -350,7 +446,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "派西・衛斯理"
+      ]
     },
     {
       "npc_id": "fred_weasley",
@@ -361,7 +460,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "弗雷・衛斯理"
+      ]
     },
     {
       "npc_id": "george_weasley",
@@ -372,7 +474,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_confirmed",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "喬治・衛斯理"
+      ]
     },
     {
       "npc_id": "angelina_johnson",
@@ -383,7 +488,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "安潔莉娜・強生"
+      ]
     },
     {
       "npc_id": "alicia_spinnet",
@@ -394,7 +502,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "艾莉西亞・史賓尼"
+      ]
     },
     {
       "npc_id": "katie_bell",
@@ -405,7 +516,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "凱蒂・貝爾"
+      ]
     },
     {
       "npc_id": "lee_jordan",
@@ -416,7 +530,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "李・喬丹"
+      ]
     },
     {
       "npc_id": "cedric_diggory",
@@ -427,7 +544,10 @@
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
       "source_status": "canon_partial",
-      "active_state_created": false
+      "active_state_created": false,
+      "source_aliases": [
+        "卓克・塞德里克"
+      ]
     }
   ],
   "activation_rules": [
