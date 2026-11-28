@@ -104,3 +104,11 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 首次 CI 暴露 routine test 對 staff/student 套用同一階段數的錯誤；修正角色別門檻後全數通過。
 - 6 項 bootstrap 測試確認 40 人 roster 對齊、狀態未假裝 live、self-only knowledge 有 provenance、無跨 NPC／秘密授權、routine 無虛構鐘點，並通過 runtime validator。
 - A03 仍 PASS WITH NOTES：事件驅動知識傳播、秘密持有人與離屏自主排程器仍未實作。
+
+## 第五輪：事件驅動知識引擎與回歸驗收（2026-11-28）
+- 新增 `scripts/npc_knowledge.py`，以事件 ID 與明確 perception list 建立觀察；事件參與者不會自動看到／聽到所有細節。
+- 一對一報告必須有 sender 已持有該 claim；recipient 只記錄為 reported/hearsay，且保留 source_person_id、source_event_id 與取得時間。
+- 秘密轉述預設拒絕；需逐次明確授權，並限制在 recipient_only。無自動群體廣播或 transitive propagation。
+- `knowledge_access` 提供敘事端的 epistemic framing，避免將傳聞當成客觀事實。
+- 新增 8 項知識傳播測試；Agent Review Progress #340 PASS：37 JSON、69 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；mechanics dry-run PASS。
+- **A03 維持 PASS WITH NOTES。** 尚未實作自動視線／聽力模型、事件場景 perception resolver、秘密持有人資料與離屏 NPC 行動排程。
