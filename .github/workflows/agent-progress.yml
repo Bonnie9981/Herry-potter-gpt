@@ -10,6 +10,8 @@ on:
       - "scripts/check_agent_progress.py"
       - "scripts/validate_data.py"
       - "scripts/build_source_index.py"
+      - "scripts/simulation_dry_run.py"
+      - "tests/**"
       - ".github/workflows/agent-progress.yml"
       - "database/**"
       - "engine/**"
@@ -38,6 +40,8 @@ jobs:
         run: python scripts/validate_data.py
       - name: Build catalogue source-line index
         run: python scripts/build_source_index.py
+      - name: Run isolated end-to-end mechanics dry-run
+        run: python scripts/simulation_dry_run.py
       - name: Validate agent registry and progress board
         run: python scripts/check_agent_progress.py
       - name: Run migration and world integrity tests
