@@ -147,3 +147,8 @@
 - 新增 `database/npc_knowledge_policy.json`：NPC 知識必須個體化，逐筆記錄來源、取得管道、時間、信心與揭露範圍；新增秘密、傳聞、推論與玩家行動的隔離規則。
 - 新增 `tests/test_npc_reference_expansion.py`：7 項測試覆蓋家族圖端點／來源、roster 狀態、行為證據 provenance 與知識隔離欄位。
 - 本輪 CI 尚待 GitHub Actions 執行；未通過前不宣稱驗收完成。
+
+### 第三輪首次 CI 紅隊修正（Agent Review Progress #256）
+- 測試初次失敗 2 項：Ginny 被錯列為 1991-1992 active roster；Fred／George habits 缺少 claim-level provenance。
+- 已依學年時間線將 Ginny 標為 offstage_reference，並為雙胞胎 habits 補來源與時間範圍；無來源的 Draco social_approach 改為 unknown。
+- 不掩蓋首次失敗；待後續 CI 重新驗收。
