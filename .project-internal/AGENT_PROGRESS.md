@@ -258,3 +258,12 @@
 - 新增 `scripts/validate_location_evidence.py` 與 4 項測試，檢查 claim ID、地點 ID、來源 ID、時間範圍及「二手來源不能直接建立 canon route」規則。
 - CI 新增位置圖稽核與地點證據驗證步驟；本輪新增測試及驗收待 CI。
 - **核心缺口仍在：** 38 個節點、0 條可用路線。研究線索已整理，但不會為了看起來完整而把粉絲重建地圖抄成正典。
+
+
+## 第十八輪：九項位置線索原著章節定位稽核（2026-11-28）
+- 逐條追查既有 9 筆 location evidence：PS7（入口大廳／大廳基本空間）、PS8（142 階梯與動態空間限制）、GOF17（入口大廳樓梯／大廳後方小前室）、GOF21（廚房方向的下行樓梯）、CS13 與 OP32（醫療翼後續年份位置線索）。
+- 加入 Rowling 官方補充〈Hufflepuff Common Room〉，確認廚房與赫夫帕夫交誼廳入口位於同一走廊；這是作者補充，不偽裝成原著章節。
+- 重要區分：PS8 只能支持城堡樓梯動態特徵與魔藥學地牢背景，不能單獨證明「入口大廳某門直達魔藥學教室」；史萊哲林交誼廳連通仍無原著章節定位；PS7 的一年級等候室與 GOF17 的大廳後方小前室尚未證明是同一空間。
+- 新增 database/location_primary_locator_audit.json、scripts/validate_location_primary_locator_audit.py 與 6 項測試；CI 新增 locator audit 驗證。所有 9 筆 primary_text_checked=false、route_authorized=false，章節定位只代表找到候選章節，不代表已完成逐字原著核對。
+- 後續年份（GOF／CS／OP）只作空間描述旁證，不會回填成 1991–1992 的已知位置；醫療翼樓層尤其保留年份界線。
+- 本輪尚待 CI 實際驗收；38 個地點仍無可用連接邊，開局維持 BLOCKED。
