@@ -1,0 +1,82 @@
+{
+  "save_id": "SIM-NNN",
+  "save_version": "2.0.0",
+  "status": "not_started",
+  "created_at": null,
+  "updated_at": null,
+  "provenance_policy": "原著、推論、模擬器規則、玩家自訂與未核實內容分層記錄。",
+  "player": {
+    "simulation_id": "SIM-NNN",
+    "name": null,
+    "birthday": null,
+    "gender_or_pronouns": null,
+    "house": null,
+    "year": null,
+    "heritage": null,
+    "family": {
+      "members": [],
+      "atmosphere": null,
+      "economic_status": null
+    },
+    "personality": [],
+    "wand": {
+      "wood": null,
+      "core": null,
+      "length": null,
+      "source_status": "unknown"
+    },
+    "pets": [],
+    "interests": [],
+    "talents": [],
+    "basic_abilities": {},
+    "knowledge": [],
+    "skills": [],
+    "condition": {
+      "health": null,
+      "injuries": [],
+      "fatigue": null,
+      "hunger": null,
+      "thirst": null,
+      "stress": null,
+      "focus": null,
+      "magic_load": null
+    },
+    "location_id": null,
+    "known_information": [],
+    "player_ooc_information": [],
+    "created_fields_pending_confirmation": []
+  },
+  "world_clock": {
+    "date": null,
+    "weekday": null,
+    "term": null,
+    "school_year": null,
+    "time": null,
+    "time_segment": null,
+    "weather": null
+  },
+  "world_state": {
+    "location_states": [],
+    "active_events": [],
+    "house_points": {},
+    "economy": {
+      "currency": null,
+      "balance": null,
+      "ledger": []
+    }
+  },
+  "inventory": [],
+  "spells": [],
+  "potions": [],
+  "class_progress": [],
+  "relationships": [],
+  "npc_states": [],
+  "quests": [],
+  "event_log": [],
+  "timeline": [],
+  "pending_changes": [],
+  "continuity_notes": [],
+  "pending_action": null,
+  "snapshot_policy": "重要場景結束、跨日、長途移動、重大決策、受傷、關係重大變化或任務完成後建立快照。",
+  "isolation_policy": "此存檔只屬於本 SIM-NNN，不得自動複製至其他模擬。"
+}
