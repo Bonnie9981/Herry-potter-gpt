@@ -79,3 +79,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 這能讓條目回到 repo 內原始整理文件，改善 P2 的「專案來源定位」；但不等於原著章節／頁碼定位，也不代表條目已獲得獨立正典驗證。
 - 本次尚待 GitHub Actions 實際執行後確認匹配率；未匹配條目會留在 unresolved，不會以猜測填補。
 - RT-A09-01、RT-A09-02、RT-A09-03、RT-A09-04 仍未解除，開局狀態維持 BLOCKED。
+
+## 第四輪：端到端機制 smoke test（2026-11-28）
+- 新增 `scripts/simulation_dry_run.py` 與 `tests/test_simulation_dry_run.py`。流程從空白 SIM 模板建立隔離存檔，推進世界時間、建立 action/event、記錄 NPC 透過事件取得的觀察知識、檢查 inventory holder invariant，最後做 JSON save/restore round-trip。
+- 測試地點與角色均為 synthetic fixture，不能據此宣稱城堡路線、NPC 真實行程或正典劇情已可模擬；也不讀寫 `saves/current-game.json` 或任何玩家存檔。
+- GitHub Actions 已加入 smoke test。待 CI 通過後，只能將「時間／事件／NPC 知識來源／物品欄位／JSON 恢復的最小整合路徑」列為已測，不代表完整世界模擬引擎完成。
+- RT-A09-04 由「完全沒有端到端樣本」縮小為「有一條機制 smoke test，但仍缺真實年份／地點／NPC／物件情境的完整主持演練」。其餘 P1 仍未解除，開局仍 BLOCKED。
