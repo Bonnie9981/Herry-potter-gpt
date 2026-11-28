@@ -220,6 +220,38 @@
       "locator": "whole_document",
       "verification_status": "partially_verified",
       "scope": "變形、外貌與身分類魔藥索引"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/locations.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "霍格華茲城堡與校園地點部分索引"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-CURRICULUM",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/curriculum.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "年級課程與必修／選修規則"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-SCHOOL-YEAR",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/school-year.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "學年節點與校園生活摘要"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-EXAMS",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/exams-and-grading.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "年級考試、O.W.L.、N.E.W.T. 與成績等級"
     }
   ],
   "claim_record_template": {
