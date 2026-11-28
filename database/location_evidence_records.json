@@ -159,6 +159,27 @@
       "time_scope": "methodological note",
       "route_usable": false,
       "notes": "Use as leads for research only; never ingest its proposed adjacency graph as canon."
+    },
+    {
+      "claim_id": "LOC-EV-010",
+      "entity_ids": [
+        "black_lake_boat_shore",
+        "underground_harbour",
+        "castle_shadow_grass",
+        "castle_front_steps",
+        "castle_oak_front_door",
+        "entrance_hall"
+      ],
+      "claim": "On 1 September 1991, the first-years travel by boat from the Black Lake shore through an ivy-hidden opening in the cliff and a dark tunnel to an underground harbour; they climb a rock passage to grass in the castle's shadow, walk up stone steps to the oak front door, and enter the Entrance Hall.",
+      "relation": "observed_arrival_sequence",
+      "verification_status": "verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "route_usable": false,
+      "notes": "The ordered scene locations are explicit in PS7. The novel does not provide travel durations, coordinates, exact geometry, or a general route outside this arrival scene; any route duration is a separate simulation_rule estimate."
     }
   ]
 }
