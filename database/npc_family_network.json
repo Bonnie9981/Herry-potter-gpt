@@ -1,0 +1,558 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "partial_source_backed_family_graph",
+  "policy": [
+    "只記錄來源明確支持的親屬關係；不得由姓氏、血統標籤或同住推導親密程度。",
+    "節點分為 roster_npc 與 offstage_reference；不在 1991-1992 roster 的親屬不會自動生成活躍 NPC。",
+    "關係邊記錄方向、來源與時間範圍；後世婚姻、子女、職涯等資訊不得提前進入 1991-1992 世界狀態。",
+    "未知親屬、爭議家譜與僅有推測的連結維持 unknown，不補齊。"
+  ],
+  "nodes": [
+    {
+      "entity_id": "arthur_weasley",
+      "name": "Arthur Weasley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "molly_weasley",
+      "name": "Molly Weasley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "bill_weasley",
+      "name": "Bill Weasley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "charlie_weasley",
+      "name": "Charlie Weasley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "percy_weasley",
+      "name": "Percy Weasley",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "fred_weasley",
+      "name": "Fred Weasley",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "george_weasley",
+      "name": "George Weasley",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "ron_weasley",
+      "name": "Ron Weasley",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "ginny_weasley",
+      "name": "Ginny Weasley",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "gideon_prewwett",
+      "name": "Gideon Prewett",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "fabian_prewwett",
+      "name": "Fabian Prewett",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "james_potter",
+      "name": "James Potter",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "lily_potter",
+      "name": "Lily Potter",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "harry_potter",
+      "name": "Harry Potter",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "petunia_dursley",
+      "name": "Petunia Dursley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "vernon_dursley",
+      "name": "Vernon Dursley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "dudley_dursley",
+      "name": "Dudley Dursley",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "fleamont_potter",
+      "name": "Fleamont Potter",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "euphemia_potter",
+      "name": "Euphemia Potter",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "lucius_malfoy",
+      "name": "Lucius Malfoy",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "narcissa_malfoy",
+      "name": "Narcissa Malfoy",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "draco_malfoy",
+      "name": "Draco Malfoy",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "abraxas_malfoy",
+      "name": "Abraxas Malfoy",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "frank_longbottom",
+      "name": "Frank Longbottom",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "alice_longbottom",
+      "name": "Alice Longbottom",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    },
+    {
+      "entity_id": "neville_longbottom",
+      "name": "Neville Longbottom",
+      "node_type": "roster_npc",
+      "active_in_1991_1992": true
+    },
+    {
+      "entity_id": "augusta_longbottom",
+      "name": "Augusta Longbottom",
+      "node_type": "offstage_reference",
+      "active_in_1991_1992": false
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "FAM-001",
+      "from_id": "arthur_weasley",
+      "to_id": "molly_weasley",
+      "relation": "spouse",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-002",
+      "from_id": "arthur_weasley",
+      "to_id": "bill_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-003",
+      "from_id": "arthur_weasley",
+      "to_id": "charlie_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-004",
+      "from_id": "arthur_weasley",
+      "to_id": "percy_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-005",
+      "from_id": "arthur_weasley",
+      "to_id": "fred_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-006",
+      "from_id": "arthur_weasley",
+      "to_id": "george_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-007",
+      "from_id": "arthur_weasley",
+      "to_id": "ron_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-008",
+      "from_id": "arthur_weasley",
+      "to_id": "ginny_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-009",
+      "from_id": "molly_weasley",
+      "to_id": "bill_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-010",
+      "from_id": "molly_weasley",
+      "to_id": "charlie_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-011",
+      "from_id": "molly_weasley",
+      "to_id": "percy_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-012",
+      "from_id": "molly_weasley",
+      "to_id": "fred_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-013",
+      "from_id": "molly_weasley",
+      "to_id": "george_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-014",
+      "from_id": "molly_weasley",
+      "to_id": "ron_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-015",
+      "from_id": "molly_weasley",
+      "to_id": "ginny_weasley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-016",
+      "from_id": "fred_weasley",
+      "to_id": "george_weasley",
+      "relation": "twin_sibling_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-WEASLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-017",
+      "from_id": "molly_weasley",
+      "to_id": "gideon_prewwett",
+      "relation": "sibling_of",
+      "time_scope": "historical",
+      "source_ids": [
+        "SRC-WW-SACRED-28"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-018",
+      "from_id": "molly_weasley",
+      "to_id": "fabian_prewwett",
+      "relation": "sibling_of",
+      "time_scope": "historical",
+      "source_ids": [
+        "SRC-WW-SACRED-28"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-019",
+      "from_id": "james_potter",
+      "to_id": "lily_potter",
+      "relation": "spouse",
+      "time_scope": "before_1981-10-31",
+      "source_ids": [
+        "SRC-WW-POTTER-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-020",
+      "from_id": "james_potter",
+      "to_id": "harry_potter",
+      "relation": "parent_of",
+      "time_scope": "before_1981-10-31",
+      "source_ids": [
+        "SRC-WW-POTTER-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-021",
+      "from_id": "lily_potter",
+      "to_id": "harry_potter",
+      "relation": "parent_of",
+      "time_scope": "before_1981-10-31",
+      "source_ids": [
+        "SRC-WW-POTTER-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-022",
+      "from_id": "fleamont_potter",
+      "to_id": "james_potter",
+      "relation": "parent_of",
+      "time_scope": "historical",
+      "source_ids": [
+        "SRC-WW-POTTER-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-023",
+      "from_id": "euphemia_potter",
+      "to_id": "james_potter",
+      "relation": "parent_of",
+      "time_scope": "historical",
+      "source_ids": [
+        "SRC-WW-POTTER-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-024",
+      "from_id": "lily_potter",
+      "to_id": "petunia_dursley",
+      "relation": "sibling_of",
+      "time_scope": "before_1981-10-31",
+      "source_ids": [
+        "SRC-WW-DURSLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-025",
+      "from_id": "petunia_dursley",
+      "to_id": "vernon_dursley",
+      "relation": "spouse",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-DURSLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-026",
+      "from_id": "petunia_dursley",
+      "to_id": "dudley_dursley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-DURSLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-027",
+      "from_id": "vernon_dursley",
+      "to_id": "dudley_dursley",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-DURSLEY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-028",
+      "from_id": "lucius_malfoy",
+      "to_id": "narcissa_malfoy",
+      "relation": "spouse",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-MALFOY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-029",
+      "from_id": "lucius_malfoy",
+      "to_id": "draco_malfoy",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-MALFOY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-030",
+      "from_id": "narcissa_malfoy",
+      "to_id": "draco_malfoy",
+      "relation": "parent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-MALFOY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-031",
+      "from_id": "abraxas_malfoy",
+      "to_id": "lucius_malfoy",
+      "relation": "parent_of",
+      "time_scope": "historical",
+      "source_ids": [
+        "SRC-WW-MALFOY-FAMILY"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-032",
+      "from_id": "frank_longbottom",
+      "to_id": "neville_longbottom",
+      "relation": "parent_of",
+      "time_scope": "before_1991-09-01",
+      "source_ids": [
+        "SRC-WW-SACRED-28"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-033",
+      "from_id": "alice_longbottom",
+      "to_id": "neville_longbottom",
+      "relation": "parent_of",
+      "time_scope": "before_1991-09-01",
+      "source_ids": [
+        "SRC-WW-SACRED-28"
+      ],
+      "status": "official_supplement_relationship"
+    },
+    {
+      "edge_id": "FAM-034",
+      "from_id": "augusta_longbottom",
+      "to_id": "neville_longbottom",
+      "relation": "grandparent_of",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-SACRED-28"
+      ],
+      "status": "official_supplement_relationship"
+    }
+  ],
+  "limitations": [
+    "此圖不表示角色間信任、好感、敵意、照顧品質或互動頻率。",
+    "未記錄 Weasley 更早世代的推測性譜系；Cedrella Black 與 Septimus Weasley 的關係不在此版採用。",
+    "Neville 父母與祖母資料只作主持者背景；其具體知情程度、對話內容與可接觸性需另設知識／事件規則。",
+    "James、Lily、Fleamont、Euphemia 等已故人物是背景節點，不是可互動 NPC。",
+    "Family graph 是局部圖，不宣稱涵蓋所有角色或完整家譜。"
+  ]
+}
