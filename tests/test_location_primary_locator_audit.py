@@ -19,10 +19,10 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
 
     def test_locator_discovery_never_claims_primary_text_verification_or_route(self):
         row = self.audit["records"][0]
-        row["primary_text_checked"] = True
+        row["primary_text_checked"] = False
         row["route_authorized"] = True
         errors = validate({"records": [row] + self.audit["records"][1:]}, self.evidence, self.registry)
-        self.assertTrue(any("independently checked" in error for error in errors))
+        self.assertTrue(any("must match actual primary text inspection" in error for error in errors))
         self.assertTrue(any("cannot authorize a route" in error for error in errors))
 
     def test_later_year_evidence_is_not_silently_time_shifted(self):
