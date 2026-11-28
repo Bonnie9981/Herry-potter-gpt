@@ -52,7 +52,19 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "嚴格",
+          "公正",
+          "重視規矩與學生"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "charms",
@@ -90,7 +102,17 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "教學細緻"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "potions",
@@ -132,7 +154,19 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "嚴厲",
+          "偏袒史萊哲林",
+          "與部分學生關係緊張"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "history_of_magic",
@@ -170,7 +204,19 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "幽靈教授",
+          "授課方式枯燥",
+          "對學生反應不敏感"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "defence_against_dark_arts",
@@ -203,7 +249,18 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "外表緊張",
+          "說話結巴"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "astronomy",
@@ -241,7 +298,17 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "負責天文課與夜間觀測"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "herbology",
@@ -282,7 +349,19 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "務實",
+          "照料植物",
+          "重視學生安全"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "flying",
@@ -322,7 +401,17 @@
       "source_status": "original_project_index_partially_verified",
       "weekly_slots": null,
       "lesson_order": null,
-      "weekly_schedule_created": false
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "對飛行安全嚴格"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
     },
     {
       "subject_id": "arithmancy",
