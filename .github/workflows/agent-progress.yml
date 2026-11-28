@@ -94,5 +94,6 @@ jobs:
             build/catalogue-source-index.json
             build/npc-reference-index.json
             database/location_primary_locator_audit.json
+            database/location_spatial_relations.json
           if-no-files-found: error
           retention-days: 30
