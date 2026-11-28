@@ -34,7 +34,8 @@
     "npc_daily_routines": "npc_daily_routine_framework.json",
     "location_evidence": "location_evidence_records.json",
     "location_primary_locator_audit": "location_primary_locator_audit.json",
-    "location_spatial_relations": "location_spatial_relations.json"
+    "location_spatial_relations": "location_spatial_relations.json",
+    "scene_timeline_1991_09_01": "scene_timeline_1991-09-01.json"
   },
   "classes": [],
   "items": [],
