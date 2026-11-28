@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "evidence_limited_behavior_reference",
+  "purpose": "將可追溯的人物行為證據整理成主持參考；不把它當成完整人格、心理診斷或逐場固定劇本。",
+  "rules": [
+    "每項 trait、goal、fear、habit 或 conflict_response 都必須附 source_ids、time_scope、evidence_type。",
+    "evidence_type 僅可為 explicit_canon、official_supplement、simulation_policy；不可混為一談。",
+    "沒有足夠證據時使用 null 或 unknown；不得因角色學院、血統或劇情功能推導心理特質。",
+    "同一人物可在不同情境表現不同；不得把單一行為固定成永遠不變的性格。",
+    "全系列回顧資料需標記 retrospective，禁止提前套用後續成長。"
+  ],
+  "profile_template": {
+    "npc_id": null,
+    "traits": [],
+    "goals": [],
+    "fears": [],
+    "social_approach": null,
+    "conflict_response": null,
+    "habits": [],
+    "unknown_dimensions": []
+  },
+  "profiles": [
+    {
+      "npc_id": "harry_potter",
+      "traits": [
+        {
+          "value": "勇於面對危險，對不公平特別敏感",
+          "source_ids": [
+            "SRC-WW-HARRY-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "1991年入學前的完整日常習慣",
+        "各關係對象的信任程度",
+        "當下情緒與個人目標"
+      ]
+    },
+    {
+      "npc_id": "ron_weasley",
+      "traits": [
+        {
+          "value": "忠誠且重視朋友；有時會受不安全感影響",
+          "source_ids": [
+            "SRC-WW-RON-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "1991年逐場情緒反應",
+        "私人目標與恐懼強度",
+        "家庭成員間動態關係"
+      ]
+    },
+    {
+      "npc_id": "hermione_granger",
+      "traits": [
+        {
+          "value": "勤奮、好學、重視規則與知識",
+          "source_ids": [
+            "SRC-WW-HERMIONE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "私下習慣",
+        "未被原著呈現的興趣",
+        "關係信任值"
+      ]
+    },
+    {
+      "npc_id": "draco_malfoy",
+      "traits": [
+        {
+          "value": "重視家族地位與純血身份，常以優越感對待他人",
+          "source_ids": [
+            "SRC-WW-MALFOY-FAMILY",
+            "SRC-WW-DRACO-FACTFILE"
+          ],
+          "time_scope": "1991-1992_public_presentation",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": "公開場合常以家世與身份建立優勢；具體對象反應仍需由事件決定",
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "未公開的私人恐懼",
+        "家庭內部真實互動",
+        "是否對特定對象信任"
+      ]
+    },
+    {
+      "npc_id": "neville_longbottom",
+      "traits": [
+        {
+          "value": "在校園中常顯得害羞、笨拙；對草藥學有興趣",
+          "source_ids": [
+            "SRC-WW-NEVILLE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "1991年實際能力上限",
+        "未被旁人看見的堅持",
+        "家庭私下互動"
+      ]
+    },
+    {
+      "npc_id": "fred_weasley",
+      "traits": [
+        {
+          "value": "喜歡惡作劇，常與 George 合作",
+          "source_ids": [
+            "SRC-WW-FRED-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [
+        "與 George 共同策劃惡作劇"
+      ],
+      "unknown_dimensions": [
+        "個人與 George 不同的心理特質",
+        "對 Percy 的當下情緒",
+        "私下目標"
+      ]
+    },
+    {
+      "npc_id": "george_weasley",
+      "traits": [
+        {
+          "value": "喜歡惡作劇，常與 Fred 合作",
+          "source_ids": [
+            "SRC-WW-GEORGE-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [
+        "與 Fred 共同策劃惡作劇"
+      ],
+      "unknown_dimensions": [
+        "個人與 Fred 不同的心理特質",
+        "對 Percy 的當下情緒",
+        "私下目標"
+      ]
+    },
+    {
+      "npc_id": "percy_weasley",
+      "traits": [
+        {
+          "value": "重視規則、成就與職務責任",
+          "source_ids": [
+            "SRC-WW-PERCY-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "1991年個人目標細節",
+        "與每位手足的互動差異",
+        "壓力下反應"
+      ]
+    },
+    {
+      "npc_id": "oliver_wood",
+      "traits": [
+        {
+          "value": "對魁地奇投入且具競爭性",
+          "source_ids": [
+            "SRC-WW-OLIVER-FACTFILE"
+          ],
+          "time_scope": "school_years_retrospective",
+          "evidence_type": "official_supplement"
+        }
+      ],
+      "goals": [],
+      "fears": [],
+      "social_approach": null,
+      "conflict_response": null,
+      "habits": [],
+      "unknown_dimensions": [
+        "魁地奇以外的生活",
+        "對隊員的私下態度",
+        "課業與作息"
+      ]
+    }
+  ],
+  "global_unknowns": [
+    "每位 NPC 的精確短期目標",
+    "未公開的恐懼與創傷觸發點",
+    "個人語言習慣、幽默節奏與微表情",
+    "所有非原著場景中的日程與選擇"
+  ]
+}
