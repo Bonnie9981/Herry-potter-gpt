@@ -12,7 +12,7 @@
 - 開局狀態：BLOCKED（暫不開始遊戲）
 - Agent 審查：A01–A08 首輪已執行；A01/A02/A04/A05 FAIL，A03/A06/A07/A08 PASS WITH NOTES
 - 獨立 Critic：PASS WITH NOTES；A09 已完成獨立紅隊複查，仍有 4 項 P1 阻擋開局
-- 自動化：GitHub Actions 已實跑通過；新版 23 tests + 原始物件 29 tests，25 JSON 檔驗證通過
+- 自動化：GitHub Actions 已實跑通過；新版 29 tests + 原始物件 29 tests，25 JSON 檔驗證通過
 - 完成率：不以主觀百分比計算；依驗收項目證據更新
 
 ## Agent 工作佇列
@@ -42,7 +42,7 @@
 - 新增 source_registry.json，登錄來源檔案及狀態；逐事件／逐條正典章節定位仍待補。
 - 新增 migrate_save.py，提供明確 1.0.0→2.0.0 遷移；未知欄位保留在 legacy_fields，原始檔不覆寫。
 - 新增存檔遷移、世界資料完整性測試；CI 接入原始物件互動回歸測試。
-- 新增敘事 QA 清單及 STATE_TRANSITION_CONTRACT。
+- 新增敘事 QA 清單及 STATE_TRANSITION_CONTRACT；新增 world_clock.py，支援 IANA 時區與夏令時間正確推進。
 - 建立 62 條咒語與 21 條具名魔藥的部分目錄；沒有補造魔藥配方，通用類別及未核實名稱另行標記。
 - A09 紅隊複查完成：無已確認 P0，但列出 4 項未解 P1，故維持 BLOCKED。
 
@@ -69,5 +69,5 @@
 - 建立 development/agent-review-system 分支。
 - 建立 A01–A09 多 Agent 分工制度。
 - A01–A08 首輪審查報告已完成，位於 docs/agent-reviews/。
-- GitHub Actions #80/#42 通過；25 JSON 檔驗證通過，新版 23 tests 與原始物件互動 29 tests 全部通過。
+- GitHub Actions #80/#42 通過；25 JSON 檔驗證通過，新版 29 tests 與原始物件互動 29 tests 全部通過，共 58 tests。
 - A09 獨立紅隊報告位於 docs/agent-reviews/A09-independent-red-team.md；結論 PASS WITH NOTES，仍有 P1 阻擋開局。
