@@ -286,3 +286,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 模擬估時需附 simulator rule source 與 note；日期限定邊必須有 exact valid_dates 與 valid_school_years。
 - CI #592／#291 PASS：40 JSON、157 tests、29 原始物件回歸；spatial relation 8/8、route evidence 2/2；dry-run PASS。
 - **紅隊裁決：RT-A09-02 仍 P1，開局 BLOCKED。** 目前只存在 PS7 1991-09-01 入校場景的兩段局部路線，完整城堡路線、門禁、動態樓梯與 NPC 位置尚未完成。
+
+ 
+## 第二十三輪：葛來分多肖像密碼入口紅隊檢查（2026-11-28）
+- PS7 直接描述新生跟隨 Percy 從 Great Hall 經多段樓梯／走廊抵達胖女士肖像；Percy 提供密碼，肖像打開後進入葛來分多交誼廳。
+- 新增 portrait entrance node、兩條 spatial relations 與兩條日期限定 route edges。密碼門 edge 必須有 access_granted 與 access_note，並且對應 spatial relation 明確標記 access_controlled=password。
+- 10 分鐘／1 分鐘均為 simulation_rule estimates；不得說成原著明示耗時。密碼只在該場景被 Percy 提供，其他角色／日期必須重新確認。
+- CI #623／#307 PASS：40 JSON、162 tests、29 原始物件回歸；spatial relations 10/10、navigation routes 4/4；43 nodes、4 edges；指定 1991-09-01 有 4 usable edges，其他日期不啟用。
+- **RT-A09-02 仍 P1，開局 BLOCKED。** 目前仍只覆蓋 1991-09-01 的局部新生路線；其餘城堡、移動樓梯、通行權、NPC 位置與可持續時間表尚未建成。
