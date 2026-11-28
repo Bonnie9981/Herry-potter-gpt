@@ -169,8 +169,7 @@
       "participants": [
         "harry_potter",
         "ron_weasley",
-        "hermione_granger",
-        "quirinus_quirrell"
+        "hermione_granger"
       ],
       "location_ids": [
         "girls_bathroom"
@@ -298,7 +297,7 @@
     },
     {
       "event_id": "EVT-1992-013",
-      "title": "通過活板門並面對魔法石守護關卡",
+      "title": "活板門下方的防護關卡與最後對峙",
       "date": null,
       "date_precision": "unknown",
       "order": 13,
@@ -308,18 +307,17 @@
         "harry_potter",
         "hermione_granger",
         "ron_weasley",
-        "quirinus_quirrell",
-        "albus_dumbledore"
+        "quirinus_quirrell"
       ],
       "location_ids": [
         "trapdoor_chambers"
       ],
-      "summary": "Harry、Ron、Hermione 追查魔法石並闖過地下防護關卡，事件以與 Quirrell 的對峙告終。",
+      "summary": "Harry、Ron、Hermione 追查魔法石並闖過地下防護關卡；Harry 最後獨自面對 Quirrell。",
       "source_ids": [
         "SRC-BOOK-PHILOSOPHERS-STONE"
       ],
       "event_status": "canon_baseline",
-      "host_notes": "此事件涉及高敏感劇情秘密；本時間線不建立知情者清單，也不向 NPC 自動揭露真相。"
+      "host_notes": "三人會在不同關卡分開；Ron、Hermione 不可被寫成全程陪同 Harry 進入最後一間房。Dumbledore 不在地下對峙現場。"
     },
     {
       "event_id": "EVT-1992-014",
@@ -346,6 +344,28 @@
       ],
       "event_status": "canon_baseline",
       "host_notes": "精確宴會日期、各院分數與玩家世界線變動須由實際事件紀錄處理。"
+    },
+    {
+      "event_id": "EVT-1992-015",
+      "title": "Harry 在醫療翼醒來並與 Dumbledore 談話",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 15,
+      "period": "after_final_confrontation",
+      "chapter_locator": "Chapter 17",
+      "participants": [
+        "harry_potter",
+        "albus_dumbledore"
+      ],
+      "location_ids": [
+        "infirmary"
+      ],
+      "summary": "Harry 在醫療翼醒來後，與 Dumbledore 討論魔法石事件及部分真相。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "Dumbledore 只在此後續場景與 Harry 對話；談話中各項秘密的揭露對象與時間必須逐項限制，不得回填成全校 NPC 早已知情。"
     }
   ],
   "limitations": [
