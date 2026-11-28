@@ -246,3 +246,13 @@
 - 新增 `scripts/audit_location_graph.py`、`engine/LOCATION_NAVIGATION.md` 與導航測試，包含最短路徑、方向性、未知路線、門禁、封閉通道、移動樓梯與來源缺失。
 - 加入來源登錄 `SRC-SIM-LOCATION-ROUTE-RULES`，明確區分模擬器路線規則與正典地圖來源。
 - **待 CI 驗收。** 目前 38 個地點的 connections 仍為空，導航引擎可測但沒有真實路線可查。這輪沒有添加任何推測的樓層、走廊、門或移動時間。
+
+
+## 第十七輪：位置證據資料庫與二手地圖隔離（2026-11-28）
+- 外部研究核對：Harry Potter Lexicon 說明霍格華茲不存在可完整固定的靜態平面圖；其 Atlas 樓層圖是根據書中細節與建築慣例所作的研究重建，明確不是 canon map。來源已登錄為 secondary_reference，不能直接授權路線。
+- 新增 `database/location_evidence_records.json`：9 條位置線索，涵蓋入口大廳／大廳相對位置、入口樓梯、魔藥學地牢通道、廚房與赫夫帕夫交誼廳入口、史萊哲林可能連通關係、大廳前室、變動樓梯、醫療翼年份變化及地圖可靠度限制。
+- 所有 9 條均標記 `route_usable=false`；保留二手來源性質與時間範圍，尤其不把跨學年資訊直接套入 1991-1992。
+- 新增 6 筆 HP Lexicon secondary source registry records，並把 location evidence 檔掛入 world references。
+- 新增 `scripts/validate_location_evidence.py` 與 4 項測試，檢查 claim ID、地點 ID、來源 ID、時間範圍及「二手來源不能直接建立 canon route」規則。
+- CI 新增位置圖稽核與地點證據驗證步驟；本輪新增測試及驗收待 CI。
+- **核心缺口仍在：** 38 個節點、0 條可用路線。研究線索已整理，但不會為了看起來完整而把粉絲重建地圖抄成正典。
