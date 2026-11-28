@@ -203,3 +203,11 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 完整路徑是場景位置序列，不代表每個 NPC 都在同一船、同一時刻或已建立即時位置。名冊仍只是 reference roster。
 - 路線 23 分鐘為 simulator estimate；角色進入葛來分多塔時仍須依場景確認 Percy 提供的密碼，不能把密碼授權複製給其他人。
 - CI #664／#326 PASS：164 tests、29 原始物件回歸；A03 維持 PASS WITH NOTES，尚未生成任何 NPC active state 或 persistent location。
+
+ 
+## 第十八輪：PS7 開場知識事件的 NPC 視角橋接（2026-11-28）
+- 新增八事件開場時間線與 ephemeral knowledge bridge。Harry 只得到自己直接觀察到的教師外觀／注視與傷疤疼痛；Percy 的 Snape 身分說明只傳給 Harry。
+- Percy 必須先有 source-backed claim 才能報告；Harry 收到的是 hearsay，不能在敘事中說成親自確認。Ron、Hermione與其他新生不會因同場而自動獲得此資訊。
+- 場景時間線不生成 persistent NPC position、memory 或 active state。這些仍需玩家選定模擬開始點後另行建立。
+- CI #694／#343 PASS：178 tests、29 原始物件回歸；dry-run 確認 Percy-to-Harry one-to-one hearsay。
+- A03 維持 PASS WITH NOTES。
