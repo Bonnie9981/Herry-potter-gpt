@@ -19,10 +19,11 @@ def _edge_is_usable(edge: Any, known_ids: set[str]) -> tuple[bool, str]:
     duration = edge.get("duration_minutes")
     if type(duration) is not int or duration <= 0:
         return False, "invalid_duration"
-    if status in {"verified", "canon_confirmed"} and not edge.get("source_ids"):
-        return False, "verified_edge_missing_source_ids"
-    if not isinstance(edge.get("source_ids", []), list):
+    source_ids = edge.get("source_ids")
+    if not isinstance(source_ids, list):
         return False, "source_ids_must_be_list"
+    if not source_ids or any(not isinstance(source_id, str) or not source_id.strip() for source_id in source_ids):
+        return False, "edge_missing_provenance"
     if edge.get("is_moving_staircase") and edge.get("movement_state") not in {"aligned", "confirmed"}:
         return False, "moving_staircase_alignment_unknown"
     if edge.get("closed") is True:
