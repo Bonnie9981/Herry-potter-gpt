@@ -33,6 +33,9 @@
     "npc_relationship_reference.json",
     "npc_family_network.json",
     "npc_behavior_reference.json",
-    "npc_knowledge_policy.json"
+    "npc_knowledge_policy.json",
+    "npc_state_bootstrap_1991-1992.json",
+    "npc_knowledge_matrix_1991-1992.json",
+    "npc_daily_routine_framework.json"
   ]
 }
