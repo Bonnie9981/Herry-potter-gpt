@@ -20,10 +20,11 @@
     "magic": "magic_system.json",
     "talents": "talent_catalogue.json",
     "casting": "casting_profiles.json",
-    "potions": "potion_system.json",
+    "potions": "potion_catalogue.json",
     "modules": "simulation_modules.json",
     "schema": "schema.json",
-    "source_registry": "source_registry.json"
+    "source_registry": "source_registry.json",
+    "spells": "spell_catalogue.json"
   },
   "classes": [],
   "items": [],
