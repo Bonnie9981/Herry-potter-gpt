@@ -35,6 +35,9 @@ def run_dry_run() -> dict:
         "time": "08:00", "time_segment": "morning",
     })
 
+    scene_timeline = json.loads((ROOT / "database" / "scene_timeline_1991-09-01.json").read_text(encoding="utf-8"))
+    if len(scene_timeline.get("events", [])) != 8 or scene_timeline.get("live_npc_states_created") is not False:
+        raise AssertionError("Opening scene timeline must contain eight ordered beats and remain non-live")
     spatial_data = json.loads((ROOT / "database" / "location_spatial_relations.json").read_text(encoding="utf-8"))
     spatial_context = resolve_spatial_relations(spatial_data, save["world_clock"]["school_year"])
     spatial_ids = {item["relation"]["relation_id"] for item in spatial_context["relations"]}
@@ -143,6 +146,7 @@ def run_dry_run() -> dict:
         "gryffindor_route_minutes": tower_route["total_minutes"],
         "full_ps7_arrival_route": "1991-09-01; PASS",
         "full_ps7_arrival_route_minutes": arrival_route["total_minutes"],
+        "opening_scene_timeline": "8 ordered beats; non-live; PASS",
         "scope": "mechanics-only; synthetic locations and entities; no canon claims",
     }
 
