@@ -24,7 +24,8 @@
     "modules": "simulation_modules.json",
     "schema": "schema.json",
     "source_registry": "source_registry.json",
-    "spells": "spell_catalogue.json"
+    "spells": "spell_catalogue.json",
+    "curriculum": "curriculum/1991-1992.json"
   },
   "classes": [],
   "items": [],
