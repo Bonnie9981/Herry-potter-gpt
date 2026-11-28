@@ -27,6 +27,14 @@
     "高天賦可更快看出材料狀態、操作誤差及調整方向。",
     "不同魔藥容錯率不同。",
     "材料品質、器具、環境與配方版本都會影響成品。",
-    "原著未公開完整配方時，不得自行補成正典。"
-  ]
+    "原著未公開完整配方時，不得自行補成正典。",
+    "部分材料、觀察到的操作與單一順序限制可分欄保存；不得把它們合併成完整配方。"
+  ],
+  "partial_recipe_contract": {
+    "known_components_only": "Ingredients may be listed when the primary text explicitly names them, but this does not imply a complete ingredient list.",
+    "observed_operations": "Operations narrated in a scene are observations, not a complete or ordered method.",
+    "sequence_constraints": "A sequence constraint may be recorded only when the source explicitly states the order, such as removing the cauldron from heat before adding porcupine quills.",
+    "method_steps": "Keep method_steps empty until a complete source-backed sequence is recovered.",
+    "recipe_known": "Must remain false when quantities, full ingredient list, complete sequence, timing or temperatures are unknown."
+  }
 }
