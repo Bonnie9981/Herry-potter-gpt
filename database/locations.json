@@ -1246,6 +1246,146 @@
         "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
         "locator": "Philosopher's Stone, Chapter 7"
       }
+    },
+    {
+      "location_id": "black_lake_boat_shore",
+      "name": "黑湖新生登船岸邊",
+      "status": "novel_described_location",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "directly_described_in_PS7"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "shore",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "primary_novel_scene_description",
+      "spatial_group_id": "canon_referenced_spatial_entities",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "Philosopher's Stone, Chapter 7"
+      }
+    },
+    {
+      "location_id": "underground_harbour",
+      "name": "城堡下方地下港口",
+      "status": "novel_described_location",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "directly_described_in_PS7"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "underground_harbour",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "primary_novel_scene_description",
+      "spatial_group_id": "canon_referenced_spatial_entities",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "Philosopher's Stone, Chapter 7"
+      }
+    },
+    {
+      "location_id": "castle_shadow_grass",
+      "name": "城堡陰影下的濕草地",
+      "status": "novel_described_location",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "directly_described_in_PS7"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "grass_area",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "primary_novel_scene_description",
+      "spatial_group_id": "canon_referenced_spatial_entities",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "Philosopher's Stone, Chapter 7"
+      }
+    },
+    {
+      "location_id": "castle_front_steps",
+      "name": "城堡橡木正門前石階",
+      "status": "novel_described_location",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "directly_described_in_PS7"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "stairway",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "primary_novel_scene_description",
+      "spatial_group_id": "canon_referenced_spatial_entities",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "Philosopher's Stone, Chapter 7"
+      }
+    },
+    {
+      "location_id": "castle_oak_front_door",
+      "name": "霍格華茲橡木正門",
+      "status": "novel_described_location",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "directly_described_in_PS7"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "doorway",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "primary_novel_scene_description",
+      "spatial_group_id": "canon_referenced_spatial_entities",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "Philosopher's Stone, Chapter 7"
+      }
     }
   ],
   "notes": [
