@@ -32,7 +32,7 @@ def main() -> int:
         "database/casting_profiles.json", "database/potion_system.json",
         "database/entity_templates.json", "database/source_registry.json",
         "database/spell_catalogue.json", "database/potion_catalogue.json",
-        "database/hogwarts_reference.json",
+        "database/hogwarts_reference.json", "database/location_evidence_records.json",
         "saves/SIM-TEMPLATE.json", "tests/quality_gates.json",
         "tests/agent_review_matrix.json"
     ]
