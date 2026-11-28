@@ -57,6 +57,11 @@
 - 測試使用 synthetic entity/location，明確不是正典情節、不是玩家存檔，也沒有虛構霍格華茲移動路線。原版物件情境仍由既有 29 項回歸測試獨立驗證。
 - GitHub Actions 已加入 dry-run 執行步驟；本次新增測試尚待該次 CI 結果確認。
 
+## 本輪 CI 驗收結果（2026-11-28）
+- Agent Review Progress #122：PASS；source-line index 83/83 matched；isolated mechanics dry-run PASS；新版 33 tests PASS；原始物件互動 29 tests PASS；26 JSON 檔驗證通過。
+- 來源索引曾發現 Animagus 英文名稱無法命中中文原始條目，已補「阿尼馬格斯」別名後重新執行，83/83 全數命中 repo 內來源行。
+- 本次 smoke test 通過僅代表最小機制路徑可運作，不代表完整遊戲引擎或正典資料完整。
+
 ## 仍未解決的主要缺口
 1. npc_records 仍為空；1991-1992 參考 roster 不是活躍 NPC 狀態。選定 SIM 年代後，仍須建立核心角色狀態及來源支持的日程／知識。
 2. 地點索引已達 29 個名稱，但連接關係、樓層、門禁與耗時仍未知，資料結構補齊不等於地圖完成。
