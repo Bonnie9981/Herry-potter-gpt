@@ -30,7 +30,7 @@
 23. [場景感知解析器](engine/SCENE_PERCEPTION.md)：僅根據逐 NPC 明確視聽證據授予觀察；未知視線、遮蔽、注意力或聲音條件一律 fail-closed。
 24. [NPC 行動規劃器](engine/NPC_ACTION_PLANNER.md)：只從明確目標、已解析日程與有證據的前置條件選擇行動，不自行創造意圖或執行狀態變更。
 25. [地點導航與路線解析](engine/LOCATION_NAVIGATION.md)：以來源化有向邊查找最短時間路線；未知、未授權或未對齊的通道不會被當成可通行。
-26. [地點證據紀錄](database/location_evidence_records.json)：逐條保存位置關係線索、來源與時間範圍；二手地圖重建不會自動成為正典路線。
+26. [地點證據紀錄](database/location_evidence_records.json)：逐條保存位置關係線索、來源與時間範圍；二手地圖重建不會自動成為正典路線。\n27. [位置原著章節定位稽核](database/location_primary_locator_audit.json)：為 9 條位置線索追查候選原著章節，區分 1991–1992 直接定位、後續年份旁證、作者補充與無原著定位；章節 locator 不冒充已逐字核對原著。
 
 ## 核心架構
 
@@ -63,14 +63,14 @@
 - [x] 將原版物件互動情境回歸測試接入新版 CI；29 項測試已實際通過。
 - [ ] 逐條轉換完整紅隊 RT-01～RT-15 為可執行測試。
 - [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔、32 筆人物事實、13 條公開關係邊、13 門科目目錄、38 個地點索引、9 條逐項位置證據（尚未形成可用路線圖）、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；來源引用已納入 CI。
-- [ ] 補齊地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及逐條原著章節定位。
+- [ ] 補齊地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及逐條原著章節全文核對。\n- [x] 為現有 9 條位置線索建立原著章節 locator audit；其中仍有無原著定位與跨年份旁證，沒有因此建立任何路線邊。
 - [ ] 補齊原 GPT Builder 未匯出的 Knowledge 附件（若有）。
 - [ ] 恢復圖書館第一事件完整 GPT 對話原文（目前未找到）。
 
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #443 PASS、Validate simulation data #210 PASS；新版 125 tests PASS、原始物件互動 29 tests PASS；38 個 JSON 檔驗證通過；位置證據 9/9 通過；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83；isolated mechanics dry-run PASS。地點圖稽核確認 38 節點、0 條路線邊，沒有把未知路線誤判為可走。
+- 最近一次已確認驗證：Agent Review Progress #443 PASS、Validate simulation data #210 PASS；新版 125 tests PASS、原始物件互動 29 tests PASS；38 個 JSON 檔驗證通過；位置證據 9/9 通過；原著章節 locator audit 9/9 結構化待 CI；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83；isolated mechanics dry-run PASS。地點圖稽核確認 38 節點、0 條路線邊，沒有把未知路線誤判為可走。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
