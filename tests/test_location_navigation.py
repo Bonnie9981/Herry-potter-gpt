@@ -115,7 +115,8 @@ class LocationNavigationTests(unittest.TestCase):
         from pathlib import Path
         root = Path(__file__).resolve().parents[1]
         actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
-        edge = actual["locations"][0]["connections"][0]
+        entrance = next(x for x in actual["locations"] if x["location_id"] == "entrance_hall")
+        edge = entrance["connections"][0]
         edge.pop("duration_note")
         self.assertEqual(find_route(actual, "entrance_hall", "great_hall", simulation_date="1991-09-01")["status"], "no_verified_route")
 
