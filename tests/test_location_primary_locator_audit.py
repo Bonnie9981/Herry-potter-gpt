@@ -15,7 +15,7 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
 
     def test_all_nine_evidence_claims_have_one_audit_row(self):
         self.assertEqual(validate(self.audit, self.evidence, self.registry), [])
-        self.assertEqual(len(self.audit["records"]), 9)
+        self.assertEqual(len(self.audit["records"]), 10
 
     def test_locator_discovery_never_claims_primary_text_verification_or_route(self):
         row = self.audit["records"][0]
@@ -38,6 +38,12 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
         self.assertEqual(row["chapter_locators"][0]["chapter"], 12)
         self.assertEqual(row["target_year_applicability"], "later_year_only_1992_1993")
         self.assertFalse(row["route_authorized"])
+
+    def test_ps7_boat_arrival_is_directly_inspected(self):
+        row = next(item for item in self.audit["records"] if item["claim_id"] == "LOC-EV-010")
+        self.assertTrue(row["primary_text_checked"])
+        self.assertEqual(row["chapter_locators"][0]["chapter"], 7)
+        self.assertEqual(row["target_year_applicability"], "direct_1991_09_01_scene_only")
 
     def test_inspection_flag_requires_actual_inspection_record(self):
         row = self.audit["records"][0]
