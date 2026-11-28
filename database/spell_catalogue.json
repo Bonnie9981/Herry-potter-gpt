@@ -1,0 +1,1210 @@
+{
+  "version": "1.0.0",
+  "status": "partial_index_migration",
+  "total_entries": 62,
+  "source_policy": "Entries are migrated from original project partial indexes. No claim is made that this is a complete canon spell catalogue. Book chapter/page locators are not yet attached; effects remain partially verified.",
+  "spells": [
+    {
+      "spell_id": "accio",
+      "name": "Accio",
+      "effect": "召喚既存目標物至施法者附近",
+      "tags": [
+        "summoning",
+        "object-control"
+      ],
+      "category": "charms",
+      "limits": [
+        "目標辨識、距離與防護影響難度"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "aguamenti",
+      "name": "Aguamenti",
+      "effect": "召出清水",
+      "tags": [
+        "water",
+        "conjuration"
+      ],
+      "category": "charms",
+      "limits": [
+        "流量與用途依情境"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "alohomora",
+      "name": "Alohomora",
+      "effect": "開啟上鎖物件",
+      "tags": [
+        "unlocking"
+      ],
+      "category": "charms",
+      "limits": [
+        "不保證破解所有魔法防護"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "colloportus",
+      "name": "Colloportus",
+      "effect": "封鎖門或入口",
+      "tags": [
+        "sealing"
+      ],
+      "category": "charms",
+      "limits": [
+        "可與開鎖及反制魔法互動"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "diffindo",
+      "name": "Diffindo",
+      "effect": "切割目標",
+      "tags": [
+        "cutting"
+      ],
+      "category": "charms",
+      "limits": [
+        "精度不足可能造成傷害"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "engorgio",
+      "name": "Engorgio",
+      "effect": "放大目標",
+      "tags": [
+        "transfiguration"
+      ],
+      "category": "charms",
+      "limits": [
+        "效果需與縮小類魔法區分"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "episkey",
+      "name": "Episkey",
+      "effect": "治療部分輕傷",
+      "tags": [
+        "healing"
+      ],
+      "category": "charms",
+      "limits": [
+        "不等於處理重傷或複雜骨折"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "evanesco",
+      "name": "Evanesco",
+      "effect": "使物件消失",
+      "tags": [
+        "vanishing",
+        "transfiguration"
+      ],
+      "category": "charms",
+      "limits": [
+        "屬變形術相關範疇"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "finite-incantatem",
+      "name": "Finite Incantatem",
+      "effect": "終止部分魔法效果",
+      "tags": [
+        "counter"
+      ],
+      "category": "charms",
+      "limits": [
+        "非萬能反咒"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "incendio",
+      "name": "Incendio",
+      "effect": "產生火焰",
+      "tags": [
+        "fire",
+        "elemental"
+      ],
+      "category": "charms",
+      "limits": [
+        "火勢與環境風險需考慮"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "impervius",
+      "name": "Impervius",
+      "effect": "使物件防水、防霧",
+      "tags": [
+        "protection",
+        "utility"
+      ],
+      "category": "charms",
+      "limits": [
+        "常用於眼鏡與裝備"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "lumos",
+      "name": "Lumos",
+      "effect": "使魔杖發光",
+      "tags": [
+        "light",
+        "utility"
+      ],
+      "category": "charms",
+      "limits": [
+        "照明咒"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "muffliato",
+      "name": "Muffliato",
+      "effect": "以嗡鳴干擾周遭聽覺",
+      "tags": [
+        "concealment",
+        "hearing"
+      ],
+      "category": "charms",
+      "limits": [
+        "用於阻隔竊聽"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "nox",
+      "name": "Nox",
+      "effect": "熄滅 Lumos 的光",
+      "tags": [
+        "light",
+        "counter"
+      ],
+      "category": "charms",
+      "limits": [
+        "常與 Lumos 配對"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "reparo",
+      "name": "Reparo",
+      "effect": "修復物件",
+      "tags": [
+        "repair"
+      ],
+      "category": "charms",
+      "limits": [
+        "嚴重損壞或特殊物件可能有限制"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "scourgify",
+      "name": "Scourgify",
+      "effect": "清潔物件",
+      "tags": [
+        "cleaning",
+        "utility"
+      ],
+      "category": "charms",
+      "limits": [
+        "清潔咒"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "silencio",
+      "name": "Silencio",
+      "effect": "使目標無聲",
+      "tags": [
+        "silencing"
+      ],
+      "category": "charms",
+      "limits": [
+        "靜音效果"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "sonorus",
+      "name": "Sonorus",
+      "effect": "放大施法者聲音",
+      "tags": [
+        "sound"
+      ],
+      "category": "charms",
+      "limits": [
+        "常見於公開場合"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "quietus",
+      "name": "Quietus",
+      "effect": "解除 Sonorus 擴音效果",
+      "tags": [
+        "sound",
+        "counter"
+      ],
+      "category": "charms",
+      "limits": [
+        "與 Sonorus 配對"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "wingardium-leviosa",
+      "name": "Wingardium Leviosa",
+      "effect": "使物件漂浮並可操控",
+      "tags": [
+        "levitation",
+        "object-control"
+      ],
+      "category": "charms",
+      "limits": [
+        "發音及揮杖動作重要"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-CHARMS"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "furnunculus",
+      "name": "Furnunculus",
+      "effect": "使目標長出疔瘡",
+      "tags": [
+        "jinx"
+      ],
+      "category": "dark",
+      "limits": [
+        "效果與傷害程度依施法情境"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "densaugeo",
+      "name": "Densaugeo",
+      "effect": "使牙齒異常增長",
+      "tags": [
+        "hex"
+      ],
+      "category": "dark",
+      "limits": [
+        "可能造成傷害與社交後果"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "tarantallegra",
+      "name": "Tarantallegra",
+      "effect": "迫使雙腿跳舞",
+      "tags": [
+        "jinx",
+        "movement-control"
+      ],
+      "category": "dark",
+      "limits": [
+        "控制效果"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "locomotor-mortis",
+      "name": "Locomotor Mortis",
+      "effect": "束縛雙腿",
+      "tags": [
+        "leg-lock"
+      ],
+      "category": "dark",
+      "limits": [
+        "限制移動"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "levicorpus",
+      "name": "Levicorpus",
+      "effect": "將目標倒掛升起",
+      "tags": [
+        "levitation",
+        "hex"
+      ],
+      "category": "dark",
+      "limits": [
+        "需考慮目標反制"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "langlock",
+      "name": "Langlock",
+      "effect": "使舌頭黏在上顎",
+      "tags": [
+        "speech-control",
+        "jinx"
+      ],
+      "category": "dark",
+      "limits": [
+        "限制說話"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "stinging-jinx",
+      "name": "Stinging Jinx",
+      "effect": "造成刺痛與腫脹",
+      "tags": [
+        "pain",
+        "jinx"
+      ],
+      "category": "dark",
+      "limits": [
+        "效果程度未詳"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "bat-bogey-hex",
+      "name": "Bat-Bogey Hex",
+      "effect": "使鼻涕蟲狀蝙蝠攻擊目標",
+      "tags": [
+        "hex"
+      ],
+      "category": "dark",
+      "limits": [
+        "具羞辱及攻擊性"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "sectumsempra",
+      "name": "Sectumsempra",
+      "effect": "造成深刻切割傷",
+      "tags": [
+        "dark-magic",
+        "injury"
+      ],
+      "category": "dark",
+      "limits": [
+        "危險黑魔法，需特殊治療"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "imperio",
+      "name": "Imperio",
+      "effect": "控制受術者行動",
+      "tags": [
+        "unforgivable",
+        "mind-control"
+      ],
+      "category": "dark",
+      "limits": [
+        "不可饒恕咒；重大法律及倫理後果"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "crucio",
+      "name": "Crucio",
+      "effect": "造成極端痛苦",
+      "tags": [
+        "unforgivable",
+        "pain"
+      ],
+      "category": "dark",
+      "limits": [
+        "不可饒恕咒"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "avada-kedavra",
+      "name": "Avada Kedavra",
+      "effect": "致命殺戮咒",
+      "tags": [
+        "unforgivable",
+        "lethal"
+      ],
+      "category": "dark",
+      "limits": [
+        "不可饒恕咒；無一般反咒"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DARK"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "expelliarmus",
+      "name": "Expelliarmus",
+      "effect": "解除對手武裝",
+      "tags": [
+        "disarming",
+        "defence"
+      ],
+      "category": "defence",
+      "limits": [
+        "目標可能失去魔杖或手持物"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "protego",
+      "name": "Protego",
+      "effect": "形成盾牌防禦",
+      "tags": [
+        "shield"
+      ],
+      "category": "defence",
+      "limits": [
+        "可抵擋部分攻擊，非全能防護"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "protego-totalum",
+      "name": "Protego Totalum",
+      "effect": "防護一個區域",
+      "tags": [
+        "area-shield"
+      ],
+      "category": "defence",
+      "limits": [
+        "需布置與維持"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "protego-horribilis",
+      "name": "Protego Horribilis",
+      "effect": "強力防護黑魔法",
+      "tags": [
+        "anti-dark",
+        "area-shield"
+      ],
+      "category": "defence",
+      "limits": [
+        "高階防護"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "stupefy",
+      "name": "Stupefy",
+      "effect": "使目標昏迷",
+      "tags": [
+        "stunning"
+      ],
+      "category": "defence",
+      "limits": [
+        "多人連擊效果可能不同"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "impedimenta",
+      "name": "Impedimenta",
+      "effect": "阻礙或減緩目標",
+      "tags": [
+        "hindering"
+      ],
+      "category": "defence",
+      "limits": [
+        "效果依目標與情境"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "petrificus-totalus",
+      "name": "Petrificus Totalus",
+      "effect": "使目標全身僵直",
+      "tags": [
+        "full-body-bind"
+      ],
+      "category": "defence",
+      "limits": [
+        "束縛效果"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "riddikulus",
+      "name": "Riddikulus",
+      "effect": "以幽默意象削弱幻形怪",
+      "tags": [
+        "boggart-counter"
+      ],
+      "category": "defence",
+      "limits": [
+        "針對特定生物的方法"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "expecto-patronum",
+      "name": "Expecto Patronum",
+      "effect": "召喚護法抵禦催狂魔等",
+      "tags": [
+        "patronus",
+        "anti-dementor"
+      ],
+      "category": "defence",
+      "limits": [
+        "高難度；需正面記憶"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "salvio-hexia",
+      "name": "Salvio Hexia",
+      "effect": "防護咒",
+      "tags": [
+        "protection"
+      ],
+      "category": "defence",
+      "limits": [
+        "具體效果依施法情境"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "cave-inimicum",
+      "name": "Cave Inimicum",
+      "effect": "設置防止敵人靠近或發現的防護",
+      "tags": [
+        "concealment",
+        "area-protection"
+      ],
+      "category": "defence",
+      "limits": [
+        "區域防護"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "repello-muggletum",
+      "name": "Repello Muggletum",
+      "effect": "使麻瓜遠離或不注意",
+      "tags": [
+        "concealment",
+        "muggle-repelling"
+      ],
+      "category": "defence",
+      "limits": [
+        "隱匿保護"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-DEFENCE"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "ferula",
+      "name": "Ferula",
+      "effect": "召出繃帶與固定材料",
+      "tags": [
+        "first-aid"
+      ],
+      "category": "healing",
+      "limits": [
+        "偏向急救固定"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "rennervate",
+      "name": "Rennervate",
+      "effect": "使昏迷者恢復意識",
+      "tags": [
+        "revival"
+      ],
+      "category": "healing",
+      "limits": [
+        "不保證治癒昏迷原因；另見 Ennervate 拼法"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "vulnera-sanentur",
+      "name": "Vulnera Sanentur",
+      "effect": "治療特定嚴重切割傷",
+      "tags": [
+        "healing"
+      ],
+      "category": "healing",
+      "limits": [
+        "特殊治療咒，依原著情節理解"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "anapneo",
+      "name": "Anapneo",
+      "effect": "清理呼吸道阻塞",
+      "tags": [
+        "airway"
+      ],
+      "category": "healing",
+      "limits": [
+        "治療範圍有限"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "depulso",
+      "name": "Depulso",
+      "effect": "將目標推離施法者",
+      "tags": [
+        "repulsion"
+      ],
+      "category": "movement",
+      "limits": [
+        "驅逐咒"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "locomotor",
+      "name": "Locomotor",
+      "effect": "使物件移動",
+      "tags": [
+        "object-control"
+      ],
+      "category": "movement",
+      "limits": [
+        "常與目標名稱搭配"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "ascendio",
+      "name": "Ascendio",
+      "effect": "使施法者向上升起",
+      "tags": [
+        "movement"
+      ],
+      "category": "movement",
+      "limits": [
+        "需考慮落點與環境"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "arresto-momentum",
+      "name": "Arresto Momentum",
+      "effect": "減緩或停止移動中的目標",
+      "tags": [
+        "momentum-control"
+      ],
+      "category": "movement",
+      "limits": [
+        "動量控制"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "mobilicorpus",
+      "name": "Mobilicorpus",
+      "effect": "移動人體",
+      "tags": [
+        "body-movement"
+      ],
+      "category": "movement",
+      "limits": [
+        "需考慮目標狀態與控制"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "portus",
+      "name": "Portus",
+      "effect": "將物件變成港口鑰",
+      "tags": [
+        "portkey"
+      ],
+      "category": "movement",
+      "limits": [
+        "須遵守港口鑰相關規範"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+    },
+    {
+      "spell_id": "apparition",
+      "name": "Apparition",
+      "effect": "巫師自身瞬間移動",
+      "tags": [
+        "self-transport",
+        "advanced-technique"
+      ],
+      "category": "movement",
+      "limits": [
+        "屬特殊技術而非一般初階咒語；有年齡、考照與分裂風險"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "disapparition",
+      "name": "Disapparition",
+      "effect": "消影離開原地",
+      "tags": [
+        "self-transport",
+        "advanced-technique"
+      ],
+      "category": "movement",
+      "limits": [
+        "消影術的一部分；須遵守相關訓練及風險限制"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-MOVEMENT"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "non-verbal-magic",
+      "name": "Non-verbal magic",
+      "effect": "不念出咒語完成施法",
+      "tags": [
+        "technique",
+        "non-verbal"
+      ],
+      "category": "special-technique",
+      "limits": [
+        "需要高度控制；不代表自動掌握所有咒語"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-TECHNIQUES"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "wandless-magic",
+      "name": "Wandless magic",
+      "effect": "不使用魔杖施法",
+      "tags": [
+        "technique",
+        "wandless"
+      ],
+      "category": "special-technique",
+      "limits": [
+        "不同地區與訓練傳統有差異；不等於無限制施法"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-TECHNIQUES"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "occlumency",
+      "name": "Occlumency",
+      "effect": "保護心智免於破心術侵入",
+      "tags": [
+        "mind-defence"
+      ],
+      "category": "special-technique",
+      "limits": [
+        "需獨立學習與訓練"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-TECHNIQUES"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "legilimency",
+      "name": "Legilimency",
+      "effect": "探查他人思想、記憶與情緒",
+      "tags": [
+        "mind-magic"
+      ],
+      "category": "special-technique",
+      "limits": [
+        "不等同讀取所有真相；需考慮抵抗與解讀偏差"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-TECHNIQUES"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "animagus",
+      "name": "Animagus",
+      "effect": "巫師自主變成特定動物",
+      "tags": [
+        "transfiguration",
+        "special-ability"
+      ],
+      "category": "special-ability",
+      "limits": [
+        "需複雜長期準備並依法登記；非一般課程技能"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-TECHNIQUES",
+        "SRC-SPELL-TRANSFIGURATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    },
+    {
+      "spell_id": "metamorphmagus",
+      "name": "Metamorphmagus",
+      "effect": "天生可改變外貌",
+      "tags": [
+        "appearance",
+        "innate-ability"
+      ],
+      "category": "special-ability",
+      "limits": [
+        "天生能力，不是普通課程技能"
+      ],
+      "counterspell": null,
+      "source_ids": [
+        "SRC-SPELL-TECHNIQUES",
+        "SRC-SPELL-TRANSFIGURATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified"
+    }
+  ]
+}
