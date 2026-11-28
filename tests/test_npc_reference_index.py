@@ -17,6 +17,18 @@ class NPCReferenceIndexTests(unittest.TestCase):
         self.assertEqual(profiles["summary"]["active_states"], 0)
         self.assertTrue(all(not x["active_state_created"] for x in profiles["profiles"]))
 
+
+    def test_supplemental_profile_claims_have_registered_sources(self):
+        root = Path(__file__).resolve().parents[1]
+        registry = json.loads((root / "database/source_registry.json").read_text(encoding="utf-8"))
+        profiles = json.loads((root / "database/npc_reference_profiles.json").read_text(encoding="utf-8"))
+        source_ids = {x["source_id"] for x in registry["records"]}
+        for profile in profiles["profiles"]:
+            for evidence in profile.get("supplemental_evidence", []):
+                self.assertTrue(evidence["claim"])
+                self.assertTrue(set(evidence["source_ids"]).issubset(source_ids), profile["npc_id"])
+                self.assertTrue(evidence["time_scope"])
+
     def test_every_roster_entry_has_a_project_source_locator(self):
         result = build_index()
         self.assertEqual(result["summary"]["total_npcs"], 40)
