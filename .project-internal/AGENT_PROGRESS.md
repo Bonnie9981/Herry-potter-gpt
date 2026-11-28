@@ -287,3 +287,12 @@
 - 新增 engine/LOCATION_SPATIAL_RELATIONS.md 與 6 項測試，驗證學年隔離、端點方向、未定年份與 no-route side effect。
 - CI 新增 resolver script 變更觸發路徑，並把 1991–1992 空間證據解析整合進 isolated mechanics dry-run；dry-run 斷言 PS7／PS8 三條關係可用、後續學年 GF／CS 關係不得洩漏，resolver 不建立任何 navigation edge。
 - **CI 驗收完成：** Agent Review Progress #543 PASS、Validate simulation data #265 PASS；40 JSON、145 tests、29 原始物件互動回歸通過；定位 9/9（8/9 直接檢視原著文本）、空間關係 8/8；NPC 40/40、catalogue 83/83；isolated dry-run PASS，空間年份隔離 PASS。
+
+ 
+## 第二十一輪：PS7 新生入校場景的日期限定路線（2026-11-28）
+- 根據 PS7 原著明確描寫的動線，新增兩條有向路線邊：Entrance Hall → first_year_waiting_chamber → Great Hall。兩邊只適用 1991-09-01，不擅自延伸到整個 1991–1992 學年，也不推定反向通行。
+- 每段 1 分鐘明確標記為 simulation_rule 估時，並要求 duration_source_status 與 duration_note；不是原著旅行時間。路線邊同時綁定 PS7 場景 evidence relation 與模擬規則來源。
+- 導航引擎新增 simulation_date 閘門；未提供日期或日期不符時，日期限定邊不可用。稽核 CLI 支援 --date，CI 同時跑一般圖稽核與 1991-09-01 特定稽核。
+- dry-run 現在實際查詢入口大廳到大廳路線：1991-09-01 得到兩段路徑、總估時 2 分鐘；1991-09-02 必須回傳 no_verified_route。
+- **CI 驗收完成：** Agent Review Progress #576 PASS、Validate simulation data #282 PASS；40 JSON、150 tests、29 原始物件互動回歸通過；位置 evidence 9/9、locator audit 9/9（8/9 直接檢視原著文本）、spatial relations 8/8；NPC 40/40、catalogue 83/83；dry-run PASS。
+- 一般未指定日期時，42 nodes、2 edges、0 usable edges；指定 1991-09-01 時，2 usable edges、route_graph_ready=true。這是第一個有明確日期證據的局部路線，不代表完整城堡地圖。
