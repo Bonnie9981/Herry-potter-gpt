@@ -42,3 +42,9 @@ README、docs/MIGRATION_GAPS.md、docs/ORIGINAL_GPT_RECOVERED_SPEC.md、engine/M
 - 已新增 database/source_registry.json，將原始主持指令、NPC、物件、課程、地點、咒語及魔藥索引登錄為來源 ID。
 - 咒語／魔藥／地點／課程／roster 已連結 source_ids，CI 會驗證來源檔案與 ID。
 - **仍 FAIL：** source_locator 尚未逐項連至原著書名章節或官方頁面；原始專案索引不能代替原著章節證據。
+
+
+### 條目來源行定位補強（2026-11-28）
+- 新增可重現來源索引，將 62 條咒語與 21 條魔藥全部匹配至 repo 保存的原始專案文件行（83/83）。
+- 索引輸出明確標記 locator 為 `project_source_line`，不會把專案整理文件冒充小說章節或官方原始資料。
+- **仍 FAIL：** 時間線事件及各項正典主張尚未逐條回查原著卷冊／章節；來源行定位只是改善專案內可追溯性。
