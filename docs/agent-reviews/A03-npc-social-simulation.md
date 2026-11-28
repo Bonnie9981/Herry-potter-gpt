@@ -189,3 +189,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新增 route evidence validator，確保模擬器使用的每條路線都有同方向、同端點、同學年範圍的空間證據；不讓 undated supplement 或後續年份資料替 1991–1992 NPC 建立位置事實。
 - CI #592／#291 PASS：157 tests、29 原始物件回歸；兩條 PS7 日期限定路線通過 evidence validator。
 - A03 維持 PASS WITH NOTES：此功能只驗證路線資料，不會自行建立 NPC current location、日程、感知或記憶。
+
+ 
+## 第十六輪：葛來分多肖像密碼與 NPC 場景授權（2026-11-28）
+- 新增 PS7 場景從 Great Hall 到葛來分多肖像入口、再進入 Gryffindor Tower 的日期限定路線。
+- 密碼門只因 PS7 中 Percy 已向該批新生提供密碼而在該場景授權；不得把此授權複製給其他 NPC、其他日期或其他學院學生。
+- 場景路徑中的 10 分鐘與肖像通過 1 分鐘都是模擬估時，不是 canon time；NPC 仍須有自己的知識與 access state 才能套用。
+- CI #623／#307 PASS：162 tests、29 原始物件回歸；A03 維持 PASS WITH NOTES，沒有自動建立任何 NPC 的當前位置或密碼知識。
