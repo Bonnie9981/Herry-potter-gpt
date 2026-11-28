@@ -64,3 +64,9 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 新增 13 筆逐科 source_registry 記錄，世界索引與 1991-1992 curriculum 均已掛接 lesson catalogue。
 - 新增測試檢查來源 ID、教師 ID、年級門檻及「沒有偽造週課表」。
 - **仍 FAIL：** 每週課表、每堂課日期與時段、逐週教學進度未有可核實來源；此目錄是科目參考，不是可直接排程的完整 timetable。
+
+### 課程資料庫 CI 驗收（Agent Review Progress #219，2026-11-28）
+- 30 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
+- 新版 40 tests PASS；原始物件互動 29 tests PASS。
+- lesson catalogue 的 13 科來源 ID、任課教師 ID、年級門檻與週課表 unknown/null 邊界測試通過。
+- **仍 FAIL：** 沒有經來源核實的每週鐘點表、逐堂課日期及移動圖；不能進行精確缺課／到課時間模擬。
