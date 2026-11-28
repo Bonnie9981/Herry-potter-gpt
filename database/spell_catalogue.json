@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "status": "partial_index_migration",
   "total_entries": 62,
-  "source_policy": "Entries are migrated from original project partial indexes. No claim is made that this is a complete canon spell catalogue. Book chapter/page locators are not yet attached; effects remain partially verified.",
+  "source_policy": "Entries are migrated from original project partial indexes. Primary novel chapter locators are attached only where directly inspected. Effects and limits remain partial unless the primary text supports the exact claim; no universal capabilities or counters are inferred.",
   "spells": [
     {
       "spell_id": "accio",
@@ -49,21 +49,29 @@
     {
       "spell_id": "alohomora",
       "name": "Alohomora",
-      "effect": "開啟上鎖物件",
+      "effect": "開啟上鎖的門鎖",
       "tags": [
         "unlocking"
       ],
       "category": "charms",
       "limits": [
-        "不保證破解所有魔法防護"
+        "PS9直接證實能打開當時那道上鎖的門；不代表能破解所有魔法防護。"
       ],
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Philosopher's Stone",
+        "chapter": 9,
+        "chapter_title": "The Midnight Duel",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+        "inspection_note": "Hermione taps the lock with Harry's wand, says Alohomora, and the lock clicks before the door swings open."
+      },
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "PS9 directly demonstrates the spell unlocking one locked door. Broader claims about magical locks or protective enchantments are not established by this scene.",
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
     },
     {
       "spell_id": "colloportus",
@@ -398,7 +406,7 @@
     {
       "spell_id": "wingardium-leviosa",
       "name": "Wingardium Leviosa",
-      "effect": "使物件漂浮並可操控",
+      "effect": "使目標物件升起並懸浮",
       "tags": [
         "levitation",
         "object-control",
@@ -406,16 +414,25 @@
       ],
       "category": "charms",
       "limits": [
-        "發音及揮杖動作重要"
+        "正確發音與揮杖動作重要；PS10明示swish and flick及音節發音。",
+        "直接場景證實羽毛懸浮及巨怪木棒升起；不據此推定所有物件均可精細操控。"
       ],
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS",
         "SRC-SPELL-MOVEMENT"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Philosopher's Stone",
+        "chapter": 10,
+        "chapter_title": "Hallowe'en",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+        "inspection_note": "Flitwick teaches first-years to make objects fly; Hermione levitates a feather, and Ron later levitates the troll's club."
+      },
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "PS10 directly demonstrates first-year instruction and object levitation. The spell's full limits, weight ceiling and precision controls are not established by this scene.",
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
     },
     {
       "spell_id": "furnunculus",
