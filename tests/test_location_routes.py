@@ -15,7 +15,7 @@ class LocationRouteEvidenceTests(unittest.TestCase):
 
     def test_all_navigation_edges_match_primary_scene_relations(self):
         self.assertEqual(validate(self.locations, self.spatial, self.registry), [])
-        self.assertEqual(sum(len(x["connections"]) for x in self.locations["locations"]), 2)
+        self.assertEqual(sum(len(x["connections"]) for x in self.locations["locations"]), 4)
 
     def test_edge_must_reference_matching_relation_direction(self):
         entrance = next(x for x in self.locations["locations"] if x["location_id"] == "entrance_hall")
@@ -42,6 +42,16 @@ class LocationRouteEvidenceTests(unittest.TestCase):
         entrance = next(x for x in self.locations["locations"] if x["location_id"] == "entrance_hall")
         entrance["connections"][0]["source_ids"] = ["SRC-BOOK-PHILOSOPHERS-STONE"]
         self.assertTrue(any("must cite simulator route rules" in x for x in validate(self.locations, self.spatial, self.registry)))
+
+    def test_password_entry_requires_scene_scoped_access_grant(self):
+        portrait = next(x for x in self.locations["locations"] if x["location_id"] == "gryffindor_portrait_entrance")
+        portrait["connections"][0]["access_granted"] = False
+        self.assertTrue(any("explicit scene-scoped access grant" in x for x in validate(self.locations, self.spatial, self.registry)))
+
+    def test_access_grant_requires_password_relation(self):
+        portrait = next(x for x in self.locations["locations"] if x["location_id"] == "gryffindor_portrait_entrance")
+        portrait["connections"][0]["evidence_relation_id"] = "SP-REL-009"
+        self.assertTrue(any("access grant is not supported" in x for x in validate(self.locations, self.spatial, self.registry)))
 
     def test_duplicate_edge_ids_are_rejected(self):
         entrance = next(x for x in self.locations["locations"] if x["location_id"] == "entrance_hall")
