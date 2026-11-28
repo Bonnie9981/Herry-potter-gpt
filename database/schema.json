@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "description": "ChatGPT 純對話霍格華茲模擬器資料結構",
+  "entities": {
+    "world": {
+      "world_id": "string",
+      "setting_version": "string",
+      "canon_policy": "string",
+      "calendar": {
+        "date": "YYYY-MM-DD",
+        "weekday": "string",
+        "term": "string",
+        "school_year": "string"
+      },
+      "time": {
+        "hour": 0,
+        "minute": 0,
+        "time_segment": "string"
+      },
+      "locations": [
+        {
+          "location_id": "string",
+          "name": "string",
+          "description": "string",
+          "connected_locations": ["location_id"],
+          "access_rules": ["string"],
+          "available_interactions": ["string"],
+          "tags": ["string"]
+        }
+      ],
+      "classes": [
+        {
+          "class_id": "string",
+          "subject": "string",
+          "teacher_id": "string",
+          "schedule": "string",
+          "location_id": "string",
+          "requirements": ["string"]
+        }
+      ],
+      "items": [
+        {
+          "item_id": "string",
+          "name": "string",
+          "description": "string",
+          "properties": {},
+          "usable_at": ["location_id"],
+          "effects": ["string"]
+        }
+      ],
+      "events": [
+        {
+          "event_id": "string",
+          "title": "string",
+          "trigger": "string",
+          "conditions": ["string"],
+          "effects": ["string"],
+          "status": "planned|active|resolved|cancelled",
+          "source_ids": ["string"]
+        }
+      ],
+      "rules": ["string"]
+    },
+    "npc": {
+      "npc_id": "string",
+      "name": "string",
+      "identity": {
+        "house": "string|null",
+        "year": "string|null",
+        "role": "string",
+        "source_ids": ["string"]
+      },
+      "profile": {
+        "appearance": "string",
+        "personality": ["string"],
+        "background": "string",
+        "known_facts": ["string"],
+        "secrets": [
+          {
+            "secret_id": "string",
+            "content": "string",
+            "known_by": ["entity_id"],
+            "reveal_conditions": ["string"]
+          }
+        ]
+      },
+      "autonomy": {
+        "goals": [
+          {
+            "goal_id": "string",
+            "description": "string",
+            "priority": 0,
+            "conditions": ["string"],
+            "progress": "string"
+          }
+        ],
+        "schedule": [
+          {
+            "day_pattern": "string",
+            "start": "HH:MM",
+            "end": "HH:MM",
+            "location_id": "string",
+            "activity": "string",
+            "exceptions": ["string"]
+          }
+        ],
+        "needs": {},
+        "decision_rules": ["string"]
+      },
+      "memory": [
+        {
+          "memory_id": "string",
+          "timestamp": "world datetime",
+          "event_id": "string|null",
+          "summary": "string",
+          "emotional_weight": 0,
+          "reliability": "observed|reported|inferred",
+          "participants": ["entity_id"]
+        }
+      ],
+      "relationships": [
+        {
+          "target_id": "entity_id",
+          "relationship_type": "string",
+          "trust": 0,
+          "affinity": 0,
+          "tension": 0,
+          "known_information": ["string"],
+          "history": ["event_id"]
+        }
+      ],
+      "current_state": {
+        "location_id": "string|null",
+        "activity": "string",
+        "condition": "string",
+        "last_updated": "world datetime"
+      }
+    },
+    "save": {
+      "save_id": "string",
+      "save_version": "string",
+      "created_at": "ISO-8601",
+      "updated_at": "ISO-8601",
+      "player": {},
+      "world_clock": {},
+      "inventory": [],
+      "relationships": [],
+      "quest_flags": {},
+      "event_log": [],
+      "pending_changes": [],
+      "continuity_notes": []
+    }
+  },
+  "validation": {
+    "relationship_scale": "0-100",
+    "priority_scale": "0-100",
+    "emotional_weight_scale": "0-100",
+    "all_references_must_resolve": true,
+    "unknown_values_must_be_null_or_marked_unknown": true
+  }
+}
