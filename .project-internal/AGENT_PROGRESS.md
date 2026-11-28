@@ -267,3 +267,13 @@
 - 新增 database/location_primary_locator_audit.json、scripts/validate_location_primary_locator_audit.py 與 6 項測試；CI 新增 locator audit 驗證。所有 9 筆 primary_text_checked=false、route_authorized=false，章節定位只代表找到候選章節，不代表已完成逐字原著核對。
 - 後續年份（GOF／CS／OP）只作空間描述旁證，不會回填成 1991–1992 的已知位置；醫療翼樓層尤其保留年份界線。
 - **CI 驗收完成：** Agent Review Progress #468 PASS、Validate simulation data #226 PASS；39 個 JSON 檔驗證通過；新版 131 tests PASS、原始物件互動 29 tests PASS；locator audit 9/9 通過；NPC source index 40/40、catalogue source index 83/83；mechanics dry-run PASS。\n- 地點圖仍為 38 nodes、0 usable edges；本輪改善章節定位與防止錯誤升格，並未解除路線圖 P1。開局維持 BLOCKED。
+
+ 
+## 第十九輪：原著文本逐段檢視與空間關係資料層（2026-11-28）
+- 直接檢視《神秘的魔法石》PS7、PS8、《火盃的考驗》GF17、GF21，以及《消失的密室》CS12 原著文本。定位 audit 現在 7/9 條具 primary-text inspection 記錄；其餘醫療翼樓層差異仍是跨年份推論，地圖重建可靠度是方法論，不偽裝成已核實原著位置。
+- 修正 LOC-EV-003：PS8 只證明魔藥學課在地牢，不證明入口大廳有特定門直通魔藥學教室。修正 LOC-EV-004：GF17/GF21 支持四年級入口大廳門、下行樓梯與廚房走廊；Rowling 補充才支持赫夫帕夫入口與廚房共用走廊。
+- 修正 LOC-EV-005：CS12 直接描述史萊哲林交誼廳位於地下地牢通道、入口藏在石牆；不代表入口大廳直通，也不代表 1991–1992 已驗證路線。
+- 將 PS7 新生等候室、GF17 大廳後方小前室、GF21 廚房走廊、PS8 地牢區域拆成四個獨立空間節點；地點節點由 38 增至 42。
+- 新增 database/location_spatial_relations.json，8 條有向／場景關係，分別保留 1991–1992、1992–1993、1994–1995 或未定年份的作者補充範圍。這是空間證據層，不是導航 connections；所有 travel_time_minutes、coordinates 均為 null，route_authorized=false。
+- 新增 spatial relation validator 與 7 項測試；primary locator validator 現在要求實際文本檢視紀錄與限制說明；CI 加入空間關係驗證與 artifact。
+- 本輪 CI 待新提交完成後更新。navigation graph 仍須維持 0 edges，直到有可用的 1991–1992 路線及可靠耗時證據。
