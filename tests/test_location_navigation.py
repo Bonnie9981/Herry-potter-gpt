@@ -11,8 +11,8 @@ class LocationNavigationTests(unittest.TestCase):
                     {"target_id": "hall", "duration_minutes": 3, "status": "simulation_rule", "source_ids": ["SRC-TEST-ROUTE"], "edge_id": "e1"}
                 ]},
                 {"location_id": "hall", "connections": [
-                    {"target_id": "library", "duration_minutes": 4, "status": "simulation_rule", "source_ids": [], "edge_id": "e2"},
-                    {"target_id": "library", "duration_minutes": 9, "status": "simulation_rule", "source_ids": [], "edge_id": "e3"}
+                    {"target_id": "library", "duration_minutes": 4, "status": "simulation_rule", "source_ids": ["SRC-TEST-ROUTE"], "edge_id": "e2"},
+                    {"target_id": "library", "duration_minutes": 9, "status": "simulation_rule", "source_ids": ["SRC-TEST-ROUTE"], "edge_id": "e3"}
                 ]},
                 {"location_id": "library", "connections": []},
                 {"location_id": "tower", "connections": []},
