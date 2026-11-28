@@ -29,13 +29,15 @@
         "oliver_wood",
         "angelina_johnson",
         "alicia_spinnet",
-        "katie_bell"
+        "katie_bell",
+        "fred_weasley",
+        "george_weasley"
       ],
       "group_type": "sports_team_partial_roster",
       "source_ids": [
         "SRC-HOGWARTS-STUDENTS-1991"
       ],
-      "evidence": "原始學生索引確認 Oliver Wood 為隊長兼守門員，並列出 Angelina Johnson、Alicia Spinnet、Katie Bell 為隊員；此處不是完整球隊名冊。"
+      "evidence": "原始學生索引確認 Oliver Wood 為隊長兼守門員，並列出 Angelina Johnson、Alicia Spinnet、Katie Bell 為隊員；官方人物資料補充 Fred 與 George 均為葛來分多擊球手。此處不是完整球隊名冊。"
     }
   ],
   "edges": [
@@ -146,6 +148,54 @@
       ],
       "evidence": "1991-1992 教職員索引明示赫夫帕夫院長。",
       "status": "source_confirmed_public_role"
+    },
+    {
+      "edge_id": "REL-010",
+      "from_id": "fred_weasley",
+      "to_id": "percy_weasley",
+      "relation": "younger_brother_teases_older_brother",
+      "time_scope": "school_years_retrospective",
+      "source_ids": [
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "evidence": "Fred 的官方人物資料提到他常捉弄 Percy。",
+      "status": "official_supplement_public_relationship"
+    },
+    {
+      "edge_id": "REL-011",
+      "from_id": "george_weasley",
+      "to_id": "percy_weasley",
+      "relation": "younger_brother_teases_older_brother",
+      "time_scope": "school_years_retrospective",
+      "source_ids": [
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "evidence": "George 的官方人物資料提到他與 Fred 常捉弄哥哥 Percy。",
+      "status": "official_supplement_public_relationship"
+    },
+    {
+      "edge_id": "REL-012",
+      "from_id": "fred_weasley",
+      "to_id": "gryffindor_quidditch_1991",
+      "relation": "team_member_beater",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "evidence": "官方人物資料確認 Fred 是葛來分多魁地奇隊擊球手。",
+      "status": "official_supplement_public_role"
+    },
+    {
+      "edge_id": "REL-013",
+      "from_id": "george_weasley",
+      "to_id": "gryffindor_quidditch_1991",
+      "relation": "team_member_beater",
+      "time_scope": "1991-1992",
+      "source_ids": [
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "evidence": "官方人物資料確認 George 是葛來分多魁地奇隊擊球手。",
+      "status": "official_supplement_public_role"
     }
   ],
   "limitations": [
