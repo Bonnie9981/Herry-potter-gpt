@@ -15,7 +15,7 @@ class LocationRouteEvidenceTests(unittest.TestCase):
 
     def test_all_navigation_edges_match_primary_scene_relations(self):
         self.assertEqual(validate(self.locations, self.spatial, self.registry), [])
-        self.assertEqual(sum(len(x["connections"]) for x in self.locations["locations"]), 9
+        self.assertEqual(sum(len(x["connections"]) for x in self.locations["locations"]), 9)
 
     def test_edge_must_reference_matching_relation_direction(self):
         entrance = next(x for x in self.locations["locations"] if x["location_id"] == "entrance_hall")
