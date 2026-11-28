@@ -316,6 +316,37 @@
       "disposition": "Keep the warning that reconstructed floor plans are secondary research products; this is a source-quality rule, not a spatial fact to encode in the world graph.",
       "primary_text_inspections": [],
       "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-010",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 7,
+          "title": "The Sorting Hat",
+          "supports": "The first-year arrival sequence moves from the Black Lake shore by boat through an ivy-hidden cliff opening and tunnel to an underground harbour, then through a rock passage to grass, stone steps and the oak front door into the Entrance Hall.",
+          "time_scope": "1991-09-01",
+          "locator_basis": "Directly inspected primary text in the publisher-marked Scholastic scan; this is a scene-specific arrival sequence, not a measured floor plan."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "source_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+          "locator": "Philosopher's Stone Chapter 7, arrival by boat from the Black Lake to the underground harbour, passage to castle shadow grass and oak front door",
+          "inspection_basis": "Inspected the primary novel text directly describing the boats crossing the lake, entering the ivy-hidden cliff opening, reaching the underground harbour, climbing the rock passage, emerging on grass, and walking up stone steps to the oak front door.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; the novel does not give durations, coordinates or exact intermediate geometry."
+        }
+      ],
+      "supplement_text_inspections": [],
+      "target_year_applicability": "direct_1991_09_01_scene_only",
+      "route_authorized": false,
+      "disposition": "Add the five intermediate spatial entities and scene-ordered relations; any travel times remain simulation_rule estimates and routes are valid only for the 1991-09-01 arrival scene."
     }
   ]
 }
