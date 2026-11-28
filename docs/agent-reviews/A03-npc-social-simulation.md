@@ -43,3 +43,9 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 
 ## 建議下一步
 先完善 knowledge_item、memory_entry、schedule_entry schema，並建立 3–5 個核心 NPC 的可追溯試驗資料；不要直接生成整個學校名冊。
+
+## 修正追蹤（2026-11-28）
+- NPC 模板新增結構化 knowledge_item、memory_entry、schedule_entry 及來源／秘密規則。
+- 新增 1991-1992 年代限定參考名冊：17 位教職員、23 位學生；不當作完整全校名冊，也不直接建立 active state。
+- 新增秘密來源、推論依據、行程衝突測試；新版 CI 通過。
+- **狀態調整：PASS WITH NOTES。** 待選定實際 SIM 年代後，再建立活躍 NPC 狀態、逐人日程與私密資料。
