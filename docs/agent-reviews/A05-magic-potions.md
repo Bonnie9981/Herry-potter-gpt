@@ -44,3 +44,10 @@
 
 - Agent Review Progress #715、Validate simulation data #353 PASS；41 JSON、183 tests、29 原始物件互動回歸通過；spell/potion primary locator tests PASS。
 - 目前只有 Alohomora、Wingardium Leviosa、Cure for Boils、Draught of Living Death 四筆有原著章節定位；其餘 62/21 部分目錄仍待逐項核對，完整配方仍未恢復。A05 維持 FAIL。
+
+ 
+### 課程交叉索引（2026-11-28）
+- 將 Wingardium Leviosa 連結到 1991 年萬聖節前後 Flitwick 的一年級漂浮咒實作課（PS10）。
+- 將 Cure for Boils 連結到 Snape 的一年級實作課（PS8）；Draught of Living Death 僅列為 Snape 的理論講解案例，不誤標為學生實作。
+- lesson_catalogue 的課堂 evidence 保留日期精度：PS10 可定位到萬聖節，PS8 只定位到開學第一週、日期未知；兩者均不補精確上課時間。
+- 新增測試檢查課程—咒語／魔藥 ID、教師與原著來源交叉引用。
