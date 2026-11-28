@@ -266,4 +266,4 @@
 - 重要區分：PS8 只能支持城堡樓梯動態特徵與魔藥學地牢背景，不能單獨證明「入口大廳某門直達魔藥學教室」；史萊哲林交誼廳連通仍無原著章節定位；PS7 的一年級等候室與 GOF17 的大廳後方小前室尚未證明是同一空間。
 - 新增 database/location_primary_locator_audit.json、scripts/validate_location_primary_locator_audit.py 與 6 項測試；CI 新增 locator audit 驗證。所有 9 筆 primary_text_checked=false、route_authorized=false，章節定位只代表找到候選章節，不代表已完成逐字原著核對。
 - 後續年份（GOF／CS／OP）只作空間描述旁證，不會回填成 1991–1992 的已知位置；醫療翼樓層尤其保留年份界線。
-- 本輪尚待 CI 實際驗收；38 個地點仍無可用連接邊，開局維持 BLOCKED。
+- **CI 驗收完成：** Agent Review Progress #468 PASS、Validate simulation data #226 PASS；39 個 JSON 檔驗證通過；新版 131 tests PASS、原始物件互動 29 tests PASS；locator audit 9/9 通過；NPC source index 40/40、catalogue source index 83/83；mechanics dry-run PASS。\n- 地點圖仍為 38 nodes、0 usable edges；本輪改善章節定位與防止錯誤升格，並未解除路線圖 P1。開局維持 BLOCKED。
