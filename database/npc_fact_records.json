@@ -279,6 +279,126 @@
       "source_status": "official_supplement",
       "time_scope": "general_characterization",
       "narrative_use": "不得把喜愛奇獸推成不顧安全或對所有生物都無條件信任。"
+    },
+    {
+      "fact_id": "FACT-RON-004",
+      "npc_id": "ron_weasley",
+      "field": "personality",
+      "claim": "Ron 被官方人物資料描述為忠誠、勇敢且無私。",
+      "source_ids": [
+        "SRC-WW-RON-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "作為整體人物傾向，不可把他寫成不會嫉妒、害怕或犯錯。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-005",
+      "npc_id": "hermione_granger",
+      "field": "learning_style",
+      "claim": "Hermione 喜愛閱讀，常以書本與知識解決問題。",
+      "source_ids": [
+        "SRC-WW-HERMIONE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "可以影響她查資料與準備課業的方式；不代表她一開始就知道所有答案。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-006",
+      "npc_id": "hermione_granger",
+      "field": "personality",
+      "claim": "Hermione 兼具聰明、勇氣與問題解決能力。",
+      "source_ids": [
+        "SRC-WW-HERMIONE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "全系列總結；具體能力仍依當年學習與實際場景呈現。"
+    },
+    {
+      "fact_id": "FACT-FRED-001",
+      "npc_id": "fred_weasley",
+      "field": "identity",
+      "claim": "Fred 是衛斯理雙胞胎之一，George 是他的雙胞胎兄弟。",
+      "source_ids": [
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "1991-1992",
+      "narrative_use": "可作公開家庭關係。"
+    },
+    {
+      "fact_id": "FACT-FRED-002",
+      "npc_id": "fred_weasley",
+      "field": "behavior",
+      "claim": "Fred 常參與霍格華茲惡作劇，並擔任葛來分多魁地奇隊擊球手。",
+      "source_ids": [
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "惡作劇是行為傾向，不代表每次違規都由 Fred 發起；球隊職務按該學年資料核對。"
+    },
+    {
+      "fact_id": "FACT-GEORGE-001",
+      "npc_id": "george_weasley",
+      "field": "identity",
+      "claim": "George 是 Fred 的雙胞胎兄弟。",
+      "source_ids": [
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "1991-1992",
+      "narrative_use": "可作公開家庭關係。"
+    },
+    {
+      "fact_id": "FACT-GEORGE-002",
+      "npc_id": "george_weasley",
+      "field": "behavior",
+      "claim": "George 常與 Fred 惡作劇、逗弄哥哥 Percy，並擔任葛來分多魁地奇隊擊球手。",
+      "source_ids": [
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "行為傾向不是每個場景的固定腳本；球隊職務按該學年資料核對。"
+    },
+    {
+      "fact_id": "FACT-PERCY-001",
+      "npc_id": "percy_weasley",
+      "field": "personality",
+      "claim": "Percy 有抱負、較嚴肅，十分重視規則與職責。",
+      "source_ids": [
+        "SRC-WW-PERCY-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "可作人物傾向；不可把他簡化成只會守規矩。"
+    },
+    {
+      "fact_id": "FACT-PERCY-002",
+      "npc_id": "percy_weasley",
+      "field": "role",
+      "claim": "Percy 在 1991-1992 學年是葛來分多五年級級長。",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "original_project_index",
+      "time_scope": "1991-1992",
+      "narrative_use": "這是當年角色職務；Head Boy 是後續年份，不能提前使用。"
+    },
+    {
+      "fact_id": "FACT-OLIVER-001",
+      "npc_id": "oliver_wood",
+      "field": "personality",
+      "claim": "Oliver 對魁地奇極具競爭心，會以長篇賽前談話帶領球隊。",
+      "source_ids": [
+        "SRC-WW-OLIVER-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "1991-1992",
+      "narrative_use": "只在魁地奇相關情境使用，不要把他所有對話都寫成戰術演講。"
     }
   ]
 }
