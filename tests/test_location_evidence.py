@@ -16,7 +16,7 @@ class LocationEvidenceValidationTests(unittest.TestCase):
 
     def test_current_evidence_records_validate(self):
         self.assertEqual(validate(self.evidence, self.locations, self.registry), [])
-        self.assertEqual(len(self.evidence["records"]), 10
+        self.assertEqual(len(self.evidence["records"]), 10)
 
     def test_secondary_reconstruction_cannot_be_canon_or_route(self):
         record = next(x for x in self.evidence["records"] if x["claim_id"] == "LOC-EV-009")
