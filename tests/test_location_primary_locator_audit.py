@@ -15,7 +15,7 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
 
     def test_all_nine_evidence_claims_have_one_audit_row(self):
         self.assertEqual(validate(self.audit, self.evidence, self.registry), [])
-        self.assertEqual(len(self.audit["records"]), 10
+        self.assertEqual(len(self.audit["records"]), 10)
 
     def test_locator_discovery_never_claims_primary_text_verification_or_route(self):
         row = self.audit["records"][0]
