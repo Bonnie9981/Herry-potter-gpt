@@ -91,3 +91,8 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 首次測試發現一筆交誼廳地點 ID 未登錄，已修正；霍格華茲特快車新增為場景參考地點，仍不宣稱路線已知。
 - Agent Review Progress #297 PASS：34 JSON、54 tests、29 原始物件互動測試；NPC 40/40、catalogue 83/83 來源索引命中。
 - 地點 connections 與移動耗時仍未解決，RT-A09-02 保持開啟。
+
+### 原著事件參與者精修（2026-11-28）
+- 將劇情相關角色與實際現場參與者分開：巨怪事件不列 Quirrell；活板門地下最後對峙不列 Dumbledore。
+- 新增後續醫療翼場景，記錄 Harry 醒來後與 Dumbledore 的談話，並明確禁止將談話揭露提前同步至其他 NPC。
+- 時間線由 14 個事件節點擴充至 15 個；精確日期仍只限有來源的節點。
