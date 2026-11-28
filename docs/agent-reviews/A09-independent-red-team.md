@@ -268,5 +268,6 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增 resolver 依 school_year 過濾 8 條空間證據；later-year evidence 不會進入 earlier-year simulation。
 - Undated Rowling supplement 以 undated_source_not_year_confirmed 保留，不能升格成 1991–1992 已驗證現況。
 - Resolver 純讀取，不建立 navigation edges、movement events、travel duration、coordinates 或 access grants；導航仍由獨立 route engine 管理。
-- 新增 6 項測試，涵蓋 1991–1992／1992–1993／1994–1995 範圍、方向性與零副作用。
+- 新增 6 項測試，涵蓋 1991–1992／1992–1993／1994–1995 範圍、方向性與零副作用；isolated mechanics dry-run 也已整合年份隔離斷言。
+- CI #543／#265 PASS：40 JSON、145 tests、29 原始物件回歸；定位 9/9、空間關係 8/8；dry-run 與 1991–1992 空間 evidence scope PASS。
 - **RT-A09-02 仍 P1，開局 BLOCKED。** 空間 evidence 已可按年份查詢，但仍沒有 1991–1992 可計算路線、時間估算或 active NPC position。
