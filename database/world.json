@@ -1,27 +1,30 @@
 {
   "world_id": "hogwarts-chat-simulation",
-  "setting_version": "unconfirmed",
-  "canon_policy": "原著設定與使用者確認的 AU／自訂設定分開保存；未核對資料不得標記為 canon。",
-  "calendar": {
-    "date": null,
-    "weekday": null,
-    "term": null,
-    "school_year": null
-  },
-  "time": {
-    "hour": null,
-    "minute": null,
-    "time_segment": null
-  },
-  "locations": [],
+  "setting_version": "recovered-partial",
+  "canon_policy": "原著設定、合理推論、使用者確認的 AU／自訂設定分開保存；未核對資料不得標記為 canon。",
+  "calendar": {"date": null, "weekday": null, "term": null, "school_year": null},
+  "time": {"hour": null, "minute": null, "time_segment": null},
+  "locations_ref": "locations.json",
   "classes": [],
   "items": [],
   "events": [],
-  "rules": [],
-  "source_registry": [],
+  "systems_ref": "simulation_modules.json",
+  "magic_ref": "magic_system.json",
+  "rules": [
+    "直接由 ChatGPT 主持的高自由度純對話遊戲。",
+    "世界時間、NPC 日程、目標、記憶、關係與事件必須保持因果一致。",
+    "玩家可自由提出行動，不受固定選項限制。",
+    "物件支援檢查、使用、組合、消耗及交易。",
+    "日期、天氣、課表、經濟、任務、生物、植物與魔法均屬待填充的世界模組。"
+  ],
+  "source_registry": [
+    {"source_id":"conv-2026-11-25-1253","description":"使用者確認高自由模擬、天賦 0–100、能力分層及自創魔法","status":"summary-recovered"},
+    {"source_id":"conv-2026-11-25-1501","description":"原型地點與第一個圖書館事件、物品欄、存讀檔需求","status":"summary-recovered"}
+  ],
   "open_questions": [
-    "待匯入最初 GPT 版本已確認的世界觀、時間與遊戲規則。",
-    "待確認故事起始年代、玩家入學年級與原著／AU 邊界。",
-    "待補齊地點、課程、物品、事件的來源與核對狀態。"
+    "原始 GPT Instructions 與 Knowledge 附件尚未取得。",
+    "故事起始年代、玩家入學年級與原著／AU 邊界待從原版恢復。",
+    "課表、物品、事件、生物、植物、NPC 名冊及詳細公式待恢復。",
+    "第一個圖書館事件的完整劇情文本待恢復。"
   ]
 }
