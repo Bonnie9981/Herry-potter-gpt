@@ -28,7 +28,10 @@
     "curriculum": "curriculum/1991-1992.json",
     "hogwarts_reference": "hogwarts_reference.json",
     "lesson_catalogue": "lesson_catalogue_1991-1992.json",
-    "event_timeline": "world_event_timeline_1991-1992.json"
+    "event_timeline": "world_event_timeline_1991-1992.json",
+    "npc_state_bootstrap": "npc_state_bootstrap_1991-1992.json",
+    "npc_knowledge_matrix": "npc_knowledge_matrix_1991-1992.json",
+    "npc_daily_routines": "npc_daily_routine_framework.json"
   },
   "classes": [],
   "items": [],
