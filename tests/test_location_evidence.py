@@ -19,7 +19,7 @@ class LocationEvidenceValidationTests(unittest.TestCase):
         self.assertEqual(len(self.evidence["records"]), 9)
 
     def test_secondary_reconstruction_cannot_be_canon_or_route(self):
-        record = self.evidence["records"][0]
+        record = next(x for x in self.evidence["records"] if x["claim_id"] == "LOC-EV-009")
         record["verification_status"] = "canon_confirmed"
         record["route_usable"] = True
         errors = validate({"records": [record]}, self.locations, self.registry)
@@ -35,7 +35,7 @@ class LocationEvidenceValidationTests(unittest.TestCase):
         self.assertTrue(any("unresolved source_ids" in x for x in errors))
 
     def test_source_type_must_match_registry(self):
-        record = self.evidence["records"][0]
+        record = next(x for x in self.evidence["records"] if x["claim_id"] == "LOC-EV-009")
         record["source_type"] = "book_primary_source"
         errors = validate({"records": [record]}, self.locations, self.registry)
         self.assertTrue(any("source_type does not match" in x for x in errors))
