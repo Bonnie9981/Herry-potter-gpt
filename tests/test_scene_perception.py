@@ -1,6 +1,7 @@
 import unittest
 
 from scripts.scene_perception import resolve_scene_perception
+from scripts.npc_knowledge import apply_observation, knowledge_access
 
 
 class ScenePerceptionTests(unittest.TestCase):
@@ -79,6 +80,24 @@ class ScenePerceptionTests(unittest.TestCase):
     def test_duplicate_observer_records_are_rejected(self):
         with self.assertRaises(ValueError):
             resolve_scene_perception(self.event, [{"npc_id": "alice", "claims": []}, {"npc_id": "alice", "claims": []}])
+
+    def test_resolved_perception_can_be_applied_to_knowledge_engine(self):
+        result = resolve_scene_perception(self.event, [{"npc_id": "alice", "claims": [self.sight()]}])
+        npc = {"npc_id": "alice"}
+        apply_observation(npc, self.event, result["observations_by_npc"]["alice"])
+        self.assertTrue(knowledge_access(npc, "A glass vase shattered")["can_reference"])
+
+    def test_rejected_perception_never_reaches_knowledge_engine(self):
+        result = resolve_scene_perception(self.event, [{"npc_id": "alice", "claims": [self.sight(line_of_sight_clear=None)]}])
+        npc = {"npc_id": "alice"}
+        apply_observation(npc, self.event, result["observations_by_npc"]["alice"])
+        self.assertFalse(knowledge_access(npc, "A glass vase shattered")["can_reference"])
+
+    def test_invalid_confidence_and_secret_metadata_are_rejected(self):
+        invalid_confidence = resolve_scene_perception(self.event, [{"npc_id": "alice", "claims": [self.sight(confidence=2)]}])
+        self.assertEqual(invalid_confidence["observations_by_npc"]["alice"], [])
+        missing_secret_rules = resolve_scene_perception(self.event, [{"npc_id": "alice", "claims": [self.sight(is_secret=True)]}])
+        self.assertEqual(missing_secret_rules["observations_by_npc"]["alice"], [])
 
     def test_invalid_event_or_claim_is_rejected(self):
         with self.assertRaises(ValueError):
