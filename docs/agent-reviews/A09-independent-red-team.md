@@ -110,3 +110,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增 9 條公開關係／職務邊與 2 個群組。此圖不含信任、好感、敵意等動態關係分數，避免將隊職或院長職務誤作私人情感。
 - **仍保留 P1 RT-A09-01：** 參考檔不等於 active NPC state。尚無逐人完整的目標、日程、當前所在地、私人知識與記憶；不能據此宣稱 NPC 已可自主生活。
 - 最新 CI 對本輪來源索引及新測試的驗收尚待完成；不預先宣稱 PASS。
+
+### 第六輪 CI 驗收（Agent Review Progress #185，2026-11-28）
+- 29 JSON files validated；NPC roster source index 40/40 matched、0 unresolved。
+- 新版 37 tests PASS；原始物件互動 29 tests PASS；progress registry 與 dry-run PASS。
+- 新增的 22 筆人物事實與 9 條公開關係邊均通過來源 ID／NPC 端點驗證。
+- 紅隊結論：reference data layer 結構與追溯性通過；RT-A09-01 仍是 P1，因為這些仍不是可直接執行的 active NPC state，不能讓主持器假裝知道每個人的私人目標、秘密、日程和位置。
