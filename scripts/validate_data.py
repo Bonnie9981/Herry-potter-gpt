@@ -30,7 +30,7 @@ def main() -> int:
         "database/locations.json", "database/magic_system.json",
         "database/simulation_modules.json", "database/talent_catalogue.json",
         "database/casting_profiles.json", "database/potion_system.json",
-        "database/entity_templates.json", "database/source_registry.json",
+        "database/entity_templates.json", "database/source_registry.json",\n        "database/spell_catalogue.json", "database/potion_catalogue.json",
         "saves/SIM-TEMPLATE.json", "tests/quality_gates.json",
         "tests/agent_review_matrix.json"
     ]
@@ -81,6 +81,21 @@ def main() -> int:
         source_path = source.get("path")
         if source_path and not (ROOT / source_path).is_file():
             errors.append(f"source_registry records[{i}] path does not resolve: {source_path}")
+
+    for catalogue_name, id_field, collection in (
+        ("database/spell_catalogue.json", "spell_id", "spells"),
+        ("database/potion_catalogue.json", "potion_id", "potions"),
+    ):
+        catalogue = safe_read(catalogue_name)
+        seen_ids = set()
+        for i, entry in enumerate(catalogue.get(collection, [])):
+            entry_id = entry.get(id_field)
+            if not entry_id or entry_id in seen_ids:
+                errors.append(f"{catalogue_name}.{collection}[{i}] missing or duplicate {id_field}")
+            seen_ids.add(entry_id)
+            for source_id in entry.get("source_ids", []):
+                if source_id not in source_ids:
+                    errors.append(f"{catalogue_name}.{collection}[{i}] references unknown source_id {source_id}")
 
     npcs = safe_read("database/npcs.json")
     for roster_ref in npcs.get("reference_roster_refs", []):
