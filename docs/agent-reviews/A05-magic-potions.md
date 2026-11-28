@@ -32,3 +32,12 @@
 - 首次執行 82/83 命中；紅隊檢視發現唯一未命中是英文 `Animagus` 與原始索引中文別名「阿尼馬格斯」不一致，已補 `source_aliases` 並讓索引器支援別名。
 - GitHub Actions #122 已驗證 83/83 咒語／魔藥條目皆可定位到 repo 內原始來源行。
 - **仍 FAIL：** 這些是專案內部來源行，不是小說卷冊章節／頁碼；目錄仍為部分索引，魔藥完整配方仍未核實。
+
+ 
+### 原著逐項核對補強（2026-11-28）
+- **Alohomora：** PS9《The Midnight Duel》直接描寫 Hermione 對上鎖的門施咒，門鎖發出聲響後門打開。條目已修正為「開啟上鎖門鎖」，並明確不推論能破解所有魔法防護。
+- **Wingardium Leviosa：** PS10《Hallowe'en》直接描寫 Flitwick 教一年級學生使物件飛起；包含揮杖動作與發音要求，Hermione 使羽毛懸浮。條目已補原著章節與一年級課堂脈絡，能力上限仍未知。
+- **Cure for Boils：** PS8《The Potions Master》直接點名 dried nettles、snake fangs、horned slugs、porcupine quills；可觀察操作為稱量、研磨、燉煮；明確順序限制是先將坩堝移離火源再加入 porcupine quills。未補份量、完整順序、溫度、時間或攪拌方式。
+- **Draught of Living Death：** PS8 只明示 powdered root of asphodel 與 infusion of wormwood 的關係；條目只記兩項已命名成分，不補成完整配方。
+- 新增 primary source locator 與 inspection note；potion_system 新增 partial_recipe_contract，將已知材料、觀察操作、順序限制與完整步驟分開。
+- **仍 FAIL：** 其餘大部分咒語／魔藥仍缺原著章節定位；上述兩種魔藥仍不是完整配方，不能用於宣稱已完成百科。
