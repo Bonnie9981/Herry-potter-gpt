@@ -25,9 +25,38 @@ class MagicCatalogueTests(unittest.TestCase):
         self.assertGreaterEqual(len(data["potions"]),15)
         for item in data["potions"]:
             self.assertFalse(item["recipe_known"])
-            self.assertEqual(item["ingredients"],[])
             self.assertEqual(item["method_steps"],[])
+            if item["ingredients"]:
+                self.assertIsInstance(item.get("source_locator"), dict)
+                self.assertIn(item["recipe_status"], {"partial_materials_and_operations_only", "partial_components_only"})
             self.assertTrue(set(item["source_ids"]) <= source_ids)
         self.assertTrue(data["open_questions"])
+
+    def test_cure_for_boils_contains_only_explicitly_named_materials_and_operations(self):
+        data=json.loads((ROOT/"database/potion_catalogue.json").read_text(encoding="utf-8"))
+        item=next(x for x in data["potions"] if x["potion_id"]=="cure-for-boils")
+        self.assertEqual(set(item["ingredients"]), {"dried nettles", "snake fangs", "horned slugs", "porcupine quills"})
+        self.assertIn("weigh dried nettles", item["observed_operations"])
+        self.assertIn("Take the cauldron off the fire before adding porcupine quills.", item["sequence_constraints"])
+        self.assertFalse(item["recipe_known"])
+        self.assertEqual(item["method_steps"], [])
+
+    def test_draught_of_living_death_only_has_two_named_components(self):
+        data=json.loads((ROOT/"database/potion_catalogue.json").read_text(encoding="utf-8"))
+        item=next(x for x in data["potions"] if x["potion_id"]=="draught-of-living-death")
+        self.assertEqual(item["ingredients"], ["powdered root of asphodel", "infusion of wormwood"])
+        self.assertFalse(item["recipe_known"])
+        self.assertEqual(item["method_steps"], [])
+
+    def test_primary_spell_locators_are_registered_book_sources(self):
+        spells=json.loads((ROOT/"database/spell_catalogue.json").read_text(encoding="utf-8"))["spells"]
+        registry=json.loads((ROOT/"database/source_registry.json").read_text(encoding="utf-8"))
+        source_types={x["source_id"]:x["source_type"] for x in registry["records"]}
+        located=[x for x in spells if x.get("source_locator")]
+        self.assertGreaterEqual(len(located), 2)
+        for item in located:
+            self.assertEqual(source_types[item["primary_source_id"]], "book_primary_source")
+            self.assertGreater(item["source_locator"]["chapter"], 0)
+            self.assertEqual(item["source_locator"]["inspection_status"], "primary_text_inspected")
 
 if __name__=="__main__": unittest.main()
