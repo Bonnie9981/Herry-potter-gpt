@@ -32,7 +32,9 @@
     "npc_state_bootstrap": "npc_state_bootstrap_1991-1992.json",
     "npc_knowledge_matrix": "npc_knowledge_matrix_1991-1992.json",
     "npc_daily_routines": "npc_daily_routine_framework.json",
-    "location_evidence": "location_evidence_records.json"
+    "location_evidence": "location_evidence_records.json",
+    "location_primary_locator_audit": "location_primary_locator_audit.json",
+    "location_spatial_relations": "location_spatial_relations.json"
   },
   "classes": [],
   "items": [],
