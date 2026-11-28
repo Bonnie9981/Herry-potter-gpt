@@ -11,6 +11,9 @@ class WorldClockTests(unittest.TestCase):
     def test_rejects_bool_and_negative_duration(self):
         for value in (True,-1):
             with self.assertRaises(ValueError): advance_clock("1991-09-01T09:00:00",value)
+    def test_uk_summer_time_transition_uses_elapsed_minutes(self):
+        result=advance_clock("2024-03-31T00:30:00",60,timezone_name="Europe/London")
+        self.assertEqual(result["ended_at"],"2024-03-31T02:30:00+01:00")
     def test_action_record_links_event_and_clock(self):
         action=build_action_record(action_id="a1",actor_id="p1",action_type="walk",
             start_iso="1991-09-01T09:00:00",duration_minutes=12,
