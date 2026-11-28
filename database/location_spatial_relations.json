@@ -158,6 +158,48 @@
       "route_authorized": false,
       "travel_time_minutes": null,
       "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-009",
+      "from_id": "great_hall",
+      "relation_type": "scene_traversal_sequence",
+      "to_id": "gryffindor_portrait_entrance",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01 after the start-of-term banquet; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The first-year Gryffindors follow Percy out of the Great Hall, up the marble staircase, through multiple corridors and staircases, and past concealed doorways until reaching the Fat Lady's portrait. The exact intermediate corridor geometry is not described.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null,
+      "sequence_is_aggregate": true
+    },
+    {
+      "relation_id": "SP-REL-010",
+      "from_id": "gryffindor_portrait_entrance",
+      "relation_type": "doorway_entry_via_password",
+      "to_id": "gryffindor_tower",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01 after the start-of-term banquet; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "Percy gives the portrait password; the Fat Lady's portrait swings forward, revealing a round opening through which the first-years enter the Gryffindor common room.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null,
+      "access_controlled": true,
+      "access_method": "portrait_password",
+      "access_grant_context": "Percy provides the password to the first-years in this scene."
     }
   ]
 }
