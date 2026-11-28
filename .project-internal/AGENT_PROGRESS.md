@@ -52,6 +52,11 @@
 - GitHub Actions 現在會建立 build/catalogue-source-index.json，並與進度快照一併上傳。此索引只證明條目可回到專案保存的來源行，不冒充原著書籍章節／頁碼；找不到的條目明確標為 unresolved。
 - 此項先解決「資料庫條目無法快速回到原始專案文件」的問題；原著章節定位、配方核實仍未完成。
 
+## 本輪新增工作（主持流程 smoke test）
+- 新增 scripts/simulation_dry_run.py 與 tests/test_simulation_dry_run.py：從空白 SIM 模板建立隔離測試存檔，執行 10 分鐘行動，寫入事件與 NPC 觀察知識，檢查物品持有人、時間線、事件 ID、知識來源，再經 JSON 序列化／反序列化確認狀態可恢復。
+- 測試使用 synthetic entity/location，明確不是正典情節、不是玩家存檔，也沒有虛構霍格華茲移動路線。原版物件情境仍由既有 29 項回歸測試獨立驗證。
+- GitHub Actions 已加入 dry-run 執行步驟；本次新增測試尚待該次 CI 結果確認。
+
 ## 仍未解決的主要缺口
 1. npc_records 仍為空；1991-1992 參考 roster 不是活躍 NPC 狀態。選定 SIM 年代後，仍須建立核心角色狀態及來源支持的日程／知識。
 2. 地點索引已達 29 個名稱，但連接關係、樓層、門禁與耗時仍未知，資料結構補齊不等於地圖完成。
