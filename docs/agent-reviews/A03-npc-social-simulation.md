@@ -49,3 +49,13 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新增 1991-1992 年代限定參考名冊：17 位教職員、23 位學生；不當作完整全校名冊，也不直接建立 active state。
 - 新增秘密來源、推論依據、行程衝突測試；新版 CI 通過。
 - **狀態調整：PASS WITH NOTES。** 待選定實際 SIM 年代後，再建立活躍 NPC 狀態、逐人日程與私密資料。
+
+
+## 第二輪：人物資料庫擴充（2026-11-28）
+- 新增 `database/npc_reference_profiles.json`：依 1991-1992 參考名冊建立 40 筆人物參考檔（17 位教職員、23 位學生），分開身份、公開事實、來源摘要、資料缺口；不建立 active state。
+- 新增 `scripts/build_npc_reference_index.py`：依 roster source_aliases，將 40 位人物逐名定位到 repo 原始人物索引的檔案行號，輸出 `build/npc-reference-index.json`。此 locator 只證明名稱在專案索引中的位置，不代表人物整份傳記已核實。
+- 新增 `database/npc_fact_records.json`：22 筆逐條人物事實，使用官方 Wizarding World 補充資料與 1991-1992 專案索引交叉引用；每筆含 time_scope 與 narrative_use，避免將全系列回顧資料提前套入 1991-1992。
+- 新增 `database/npc_relationship_reference.json`：9 條有來源證據的公開關係／職務邊與 2 個群組；不把同院、同姓自動當親密關係，也不把公開關係當成信任／好感數值。
+- 官方補充資料來源已登錄為 official_supplement，與 book_primary_source 分層；尚未取代原著逐章定位。
+- **A03 結論維持 PASS WITH NOTES：** 參考人物資料層已建立；活躍 NPC 狀態、逐人私人知識／秘密、可信日程、關係事件演變仍待選定 SIM 年代後建立。
+- 新增 source index、fact provenance、relationship endpoint 與 profile-roster consistency tests；待最新 Agent Review Progress CI 驗收。
