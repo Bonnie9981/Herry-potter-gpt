@@ -151,3 +151,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 知識政策要求每筆 NPC knowledge 有取得管道、事件／人物／文件來源、取得時間、信心及揭露範圍；本輪未指定任何秘密持有人，避免錯誤洩漏劇情。
 - 新增測試覆蓋來源登錄、圖端點、roster 狀態、行為證據 provenance 與 knowledge template；待 CI 實際驗收。
 - 紅隊仍保留 P1：沒有 active NPC state、真實行程與自主決策引擎；此輪不能視為已解決 NPC autonomy。
+
+## 第九輪：NPC 知識驗證器紅隊複查（Agent Review Progress #275，2026-11-28）
+- 驗證器已檢查知識來源、取得管道、knowledge_type、推論依據、秘密揭露條件與 confidence 範圍；dry-run fixture 已與新契約一致。
+- 測試曾先後抓到 fixture 缺少 acquisition_channel，以及秘密測試意外提供 source_event_id 而不再是 source-free case；均已依測試目的修正。
+- Agent Review Progress #275 PASS：33 JSON files；新版 50 tests；原始物件互動 29 tests；NPC 40/40、catalogue 83/83 source locators；mechanics dry-run PASS。
+- **紅隊判定：知識欄位驗證風險降低，但 RT-A09-01 尚未解除。** active NPC states、秘密持有人名單、角色實際日程、離屏決策及長時間世界推進仍未實作。
