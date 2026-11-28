@@ -64,13 +64,13 @@
       "active_in_1991_1992": true
     },
     {
-      "entity_id": "gideon_prewwett",
+      "entity_id": "gideon_prewett",
       "name": "Gideon Prewett",
       "node_type": "offstage_reference",
       "active_in_1991_1992": false
     },
     {
-      "entity_id": "fabian_prewwett",
+      "entity_id": "fabian_prewett",
       "name": "Fabian Prewett",
       "node_type": "offstage_reference",
       "active_in_1991_1992": false
@@ -352,7 +352,7 @@
     {
       "edge_id": "FAM-017",
       "from_id": "molly_weasley",
-      "to_id": "gideon_prewwett",
+      "to_id": "gideon_prewett",
       "relation": "sibling_of",
       "time_scope": "historical",
       "source_ids": [
@@ -363,7 +363,7 @@
     {
       "edge_id": "FAM-018",
       "from_id": "molly_weasley",
-      "to_id": "fabian_prewwett",
+      "to_id": "fabian_prewett",
       "relation": "sibling_of",
       "time_scope": "historical",
       "source_ids": [
