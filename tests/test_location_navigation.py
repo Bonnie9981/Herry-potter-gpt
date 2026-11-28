@@ -86,5 +86,5 @@ class LocationNavigationTests(unittest.TestCase):
         self.assertTrue(audit["route_graph_ready"])
 
 
-if __name == "__main__":
+if __name__ == "__main__":
     unittest.main()
