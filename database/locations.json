@@ -247,7 +247,24 @@
       "parent_id": null,
       "level": null,
       "zone_type": "public_space",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-001",
+          "target_id": "first_year_waiting_chamber",
+          "duration_minutes": 1,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "evidence_relation_id": "SP-REL-001",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "一分鐘為短距離場景移動的模擬估時，不是原著提供的旅行時間；僅適用 1991-09-01 新生入校場景。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
@@ -1028,7 +1045,24 @@
       "parent_id": null,
       "level": null,
       "zone_type": "chamber",
-      "connections": [],
+      "connections": [
+        {
+          "edge_id": "EDGE-PS7-1991-09-01-002",
+          "target_id": "great_hall",
+          "duration_minutes": 1,
+          "status": "simulation_rule",
+          "source_ids": [
+            "SRC-BOOK-PHILOSOPHERS-STONE",
+            "SRC-SIM-LOCATION-ROUTE-RULES"
+          ],
+          "valid_dates": [
+            "1991-09-01"
+          ],
+          "evidence_relation_id": "SP-REL-002",
+          "duration_source_status": "simulation_rule",
+          "duration_note": "一分鐘為短距離場景移動的模擬估時，不是原著提供的旅行時間；僅適用 1991-09-01 新生入校場景。"
+        }
+      ],
       "travel_time_estimate_minutes": null,
       "access_rules": [],
       "opening_hours": null,
