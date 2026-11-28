@@ -14,6 +14,7 @@ on:
       - "scripts/build_source_index.py"
       - "scripts/build_npc_reference_index.py"
       - "scripts/simulation_dry_run.py"
+      - "scripts/scene_perception.py"
       - "tests/**"
       - ".github/workflows/agent-progress.yml"
       - "database/**"
