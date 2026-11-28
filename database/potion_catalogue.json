@@ -45,7 +45,14 @@
       "sequence_constraints": [
         "Take the cauldron off the fire before adding porcupine quills."
       ],
-      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_context": {
+        "context_type": "first_year_potions_lesson",
+        "teacher_npc_id": "severus_snape",
+        "school_year": "1991-1992",
+        "source_scene": "Philosopher's Stone Chapter 8",
+        "instructional_status": "first-year students are set to mix a simple potion to cure boils"
+      }
     },
     {
       "potion_id": "strengthening-solution",
@@ -377,7 +384,14 @@
       },
       "verification_status": "partially_verified",
       "recipe_status": "partial_components_only",
-      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_context": {
+        "context_type": "teacher_explanation",
+        "teacher_npc_id": "severus_snape",
+        "school_year": "1991-1992",
+        "source_scene": "Philosopher's Stone Chapter 8",
+        "instructional_status": "named in a classroom question and explanation; not a student brewing exercise in this scene"
+      }
     },
     {
       "potion_id": "wideye-awakening-potion",
