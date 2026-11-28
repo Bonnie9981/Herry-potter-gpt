@@ -1,0 +1,9 @@
+{
+  "test_case_id":"roxia_isolated",
+  "name":"洛夏",
+  "status":"name_and_isolation_rule_recovered",
+  "role":"test_case_only",
+  "must_not_enter":["database/world.json","database/npcs.json","production_player_templates"],
+  "character_details":"not_recovered",
+  "test_purpose":"用作模擬器測試案例；不可污染通用資料庫。"
+}
