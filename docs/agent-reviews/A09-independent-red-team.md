@@ -171,3 +171,8 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 14 個事件的 participant、location、source references 與日期精度均通過；不自動建立 NPC knowledge。
 - CI #297 PASS：34 JSON；54 新版 tests；29 原始物件回歸；NPC 40/40、catalogue 83/83 source-line indexes。
 - 紅隊維持 RT-A09-02 P1：地點名稱索引仍不是可計算地圖；時間線也不是完整逐日校曆。
+
+### 事件參與者紅隊校正（2026-11-28）
+- 自查原著章節後發現兩筆過度列入參與者：Quirrell 不應列為萬聖節女生盥洗室巨怪事件的現場參與者；Dumbledore 不在活板門地下最後對峙現場。
+- 已移除上述錯誤參與者，將最終事件描述拆清楚為地下關卡／最後對峙，另新增 Harry 在醫療翼醒來後與 Dumbledore 談話的後續事件。
+- 這項修正避免把「劇情相關人物」等同「現場參與者」，也將後續揭露限制在實際談話場景。
