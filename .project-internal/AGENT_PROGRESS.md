@@ -322,3 +322,13 @@
 - 地點索引 48 nodes、9 edges；新增 relation 後 15 條 spatial relations；route validator 對齊所有 9 條 edges 的來源、方向、年份與估時規則。
 - **CI 驗收完成：** Agent Review Progress #664 PASS、Validate simulation data #326 PASS；40 JSON、164 tests、29 原始物件互動回歸通過；location evidence 10/10、locator audit 10/10（9/10 直接文本檢視）、spatial relations 15/15、route evidence 9/9；dry-run full PS7 arrival route PASS。
 - 一般未指定日期時 0 usable edges；1991-09-01 時 9 usable edges、route_graph_ready=true。這是一段完整入校日場景路線，不是可供全年自由導航的城堡地圖。
+
+ 
+## 第二十五輪：PS7 開場場景時間線與 NPC 知識橋接（2026-11-28）
+- 新增 database/scene_timeline_1991-09-01.json，將 PS7 新生入校、乘船、地下港口、正門、入口大廳、等候室、分院／晚宴、葛來分多肖像密碼入口整理成 8 個有序事件。
+- 只記錄原著明確出現的 NPC IDs；群體名單明確標記 incomplete。時間順序可知，但 exact_clock_time、timestamp、duration 全部 null；scene presence 不等於 persistent current location。
+- 新增兩項知識事件：Harry 直接觀察到高桌上一名鉤鼻教師注視自己（不自動識別姓名）；Percy 以一對一方式告訴 Harry 該教師是 Snape、教授魔藥學並任史萊哲林院長。
+- 新增 scripts/scene_knowledge_bridge.py：建立 ephemeral knowledge snapshot；Percy 必須有來源化 prior knowledge 才能報告；Harry 的接收紀錄標記 hearsay 並要求歸因；不向 Ron 或其他新生群發、不做傳遞擴散、不建立 persistent state。
+- 新增 scene timeline validator、知識橋接測試與 engine/OPENING_SCENE_TIMELINE.md；dry-run 已執行橋接並確認一對一 hearsay。
+- **CI 驗收完成：** Agent Review Progress #694 PASS、Validate simulation data #343 PASS；40 JSON、178 tests、29 原始物件互動回歸通過；timeline 8 events、locator 10/10（9/10 直接文本檢視）、spatial 15/15、route 9/9；full PS7 route 與 scene knowledge bridge dry-run PASS。
+- 目前仍是 scene reference + ephemeral knowledge snapshot，沒有把任何 NPC 變成持續運作的 live active state；開局仍受 A09 gate 管制。
