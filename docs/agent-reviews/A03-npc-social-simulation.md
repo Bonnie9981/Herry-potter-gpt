@@ -66,3 +66,9 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新版 37 tests PASS；原始物件互動 29 tests PASS。
 - 人物 fact records 與 relationship graph 的來源／端點測試通過。
 - A03 維持 PASS WITH NOTES：活躍狀態、私人知識與日程仍未實作，這輪完成的是 reference data layer。
+
+### 第二輪資料擴充 CI（Agent Review Progress #201，2026-11-28）
+- 29 JSON 檔驗證通過；NPC 名冊來源行定位 40/40，0 unresolved。
+- 新版 38 tests PASS；原始物件互動 29 tests PASS。
+- 核心人物 fact records 擴充至 32 筆，公開關係／職務圖擴充至 13 條邊；12 位核心人物的補充行為證據均綁定來源與時間範圍。
+- A03 維持 PASS WITH NOTES：尚未建立 active NPC state、角色私人日程與可持續演變的動態關係。
