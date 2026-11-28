@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "knowledge_access_policy_and_seed_registry",
+  "policy": [
+    "NPC 知識是個體狀態，不是世界資料的全域副本；資料庫存在某事實不代表任何 NPC 知道。",
+    "每筆知識必須記錄 acquisition_channel、source_event_id 或 source_person_id、acquired_at、confidence 與 disclosure_scope。",
+    "秘密預設不可公開；若沒有明確目擊、告知、文件閱讀或合理推論路徑，NPC 不得引用。",
+    "推論必須保留 inference_basis 與 confidence，不得升格為 confirmed。",
+    "同一事件的目擊者只取得自己感官可及的細節；不同位置、遮蔽物、距離與注意力會限制內容。",
+    "聽聞內容必須保留傳話鏈；不得把傳聞當成目擊，也不得自動同步給整個群體。",
+    "knowledge_type 分為 public_fact、witnessed_event、heard_rumour、document_read、inference、secret；每種類型都有不同可靠度與可揭露條件。",
+    "後續原著劇透、成年後資訊、秘密揭露及未來職涯必須套用時間鎖。"
+  ],
+  "knowledge_item_template": {
+    "knowledge_id": null,
+    "owner_npc_id": null,
+    "claim": null,
+    "knowledge_type": "unknown",
+    "acquisition_channel": null,
+    "source_event_id": null,
+    "source_person_id": null,
+    "source_document_id": null,
+    "acquired_at": null,
+    "confidence": null,
+    "verification_status": "unverified",
+    "is_secret": false,
+    "disclosure_scope": "unknown",
+    "inference_basis": null,
+    "expires_at": null,
+    "correction_of": null
+  },
+  "seed_rules": [
+    {
+      "rule_id": "KNOW-001",
+      "claim_class": "own_identity_and_public_role",
+      "default_access": "self_only_or_publicly_observable",
+      "guard": "職務、學院、年級等可公開觀察資訊仍須符合角色已接觸該對象的條件"
+    },
+    {
+      "rule_id": "KNOW-002",
+      "claim_class": "family_relationship",
+      "default_access": "not_automatically_known",
+      "guard": "親屬關係只有在角色知道該家庭或有合理接觸／告知來源時才能使用"
+    },
+    {
+      "rule_id": "KNOW-003",
+      "claim_class": "private_family_history",
+      "default_access": "restricted",
+      "guard": "不能因為親屬圖有資料就假設 NPC 知道完整家族史"
+    },
+    {
+      "rule_id": "KNOW-004",
+      "claim_class": "plot_secret",
+      "default_access": "explicit_holder_list_only",
+      "guard": "如奎若身份、魂器、預言等秘密必須另建密封知情名單與時間條件；本檔不建立任何秘密持有人"
+    },
+    {
+      "rule_id": "KNOW-005",
+      "claim_class": "player_actions",
+      "default_access": "event_visibility_only",
+      "guard": "只有在場、被告知或透過可追溯線索取得資訊的 NPC 才能知道玩家行動"
+    }
+  ],
+  "tests_required": [
+    "秘密隔離：A 知道而 B 未被告知時，B 不得引用秘密",
+    "傳聞鏈：A 告訴 B 不會令 C 自動知道",
+    "錯誤推論：inference 不可升級 confirmed",
+    "時間鎖：未來事件與後續系列資料不可提前進入 1991-1992",
+    "玩家行動：未在場且未獲告知的 NPC 不得知道玩家行動"
+  ]
+}
