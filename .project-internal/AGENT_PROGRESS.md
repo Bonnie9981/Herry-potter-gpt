@@ -139,3 +139,11 @@
 - 30 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
 - 新版 41 tests PASS；原始物件互動 29 tests PASS。
 - 教師教學特徵來源與範圍限制通過測試；沒有生成虛構課表時間。
+
+## NPC 第三輪擴充（2026-11-28）
+- 新增 `database/npc_family_network.json`：34 條家族關係邊，涵蓋 Weasley、Potter／Dursley、Malfoy、Longbottom；親屬節點區分 roster_npc 與 offstage_reference，避免將背景人物錯誤生成活躍角色。
+- 新增 5 筆官方補充來源登錄：Weasley family、Sacred Twenty-Eight、Malfoy family、Potter family、Dursley family。
+- 新增 `database/npc_behavior_reference.json`：9 位核心 NPC 的來源限制型行為參考；未有來源的目標、恐懼、習慣與衝突反應維持 unknown。
+- 新增 `database/npc_knowledge_policy.json`：NPC 知識必須個體化，逐筆記錄來源、取得管道、時間、信心與揭露範圍；新增秘密、傳聞、推論與玩家行動的隔離規則。
+- 新增 `tests/test_npc_reference_expansion.py`：7 項測試覆蓋家族圖端點／來源、roster 狀態、行為證據 provenance 與知識隔離欄位。
+- 本輪 CI 尚待 GitHub Actions 執行；未通過前不宣稱驗收完成。
