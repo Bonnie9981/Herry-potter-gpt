@@ -1,30 +1,49 @@
 {
-  "source": "User preference in conversation dated 2026-11-25 12:53 UTC",
-  "source_status": "recovered preference; exact original formula unavailable",
+  "source": "original/global/systems/talent/; original/global/systems/casting/; original/global/systems/potions/; recovered project decisions",
+  "source_status": "detailed-system-source-preserved-and-indexed",
+  "talent_catalogue_ref": "talent_catalogue.json",
+  "casting_profiles_ref": "casting_profiles.json",
+  "potion_system_ref": "potion_system.json",
   "talents": {
-    "scale": {"min":0,"max":100},
-    "design_rule":"各項天賦分開記錄，且對不同活動產生不同效果；不以單一總能力值取代。",
-    "specific_talent_names":"not_recovered"
+    "scale": {
+      "min": 0,
+      "max": 100
+    },
+    "design_rule": "每項天賦獨立；影響學習、感知、控制潛質或領域直覺，不代表已學會。",
+    "specific_talent_names": "see talent_catalogue.json"
   },
   "capability_layers": {
-    "knowledge":{"definition":"角色理解的原理、咒語、魔藥知識"},
-    "proficiency":{"definition":"透過練習累積的長期熟練程度"},
-    "current_performance":{"definition":"單次施法／製作時的即時表現，受當下狀態與條件影響"}
+    "talent": "先天潛質，不等於知識或技能",
+    "basic_abilities": "必要時採1–10抽象尺度，僅追蹤影響玩法的項目",
+    "knowledge": "角色理解的原理、咒語、魔藥知識",
+    "proficiency": "透過練習累積的長期熟練程度",
+    "current_condition": "疲勞、壓力、專注、傷勢等短期狀態",
+    "current_performance": "單次施法或製作時的即時表現"
   },
   "spell_resolution": {
-    "power_depends_on":["施作者能力","知識","熟練度","當下表現","當下條件"],
-    "exact_formula":"not_recovered",
-    "failure_and_cost_tables":"not_recovered"
+    "dimensions_ref": "casting_profiles.json",
+    "exact_universal_formula": "不設單一通用公式；依咒語、施法者、魔杖、目標與情境判定",
+    "failure_and_cost_tables": "採敘事分級並記錄因果"
   },
   "potion_resolution": {
-    "strength_depends_on":["製作者能力","知識","熟練度","當下表現","材料與製作條件"],
-    "exact_formula":"not_recovered",
-    "recipe_and_failure_tables":"not_recovered"
+    "dimensions_ref": "potion_system.json",
+    "exact_universal_formula": "不設單一通用公式；依配方、材料、製作者與製作條件判定",
+    "recipe_and_failure_tables": "逐項配方與測試，不虛構原著配方"
   },
   "creation": {
-    "unlimited_custom_spells_and_magic_allowed":true,
-    "unlimited_custom_potions_allowed":true,
-    "validation_required":["效果","限制","代價","風險","測試結果"],
-    "must_not_assume_automatic_success":true
-  }
+    "unlimited_custom_spells_and_magic_allowed": true,
+    "unlimited_custom_potions_allowed": true,
+    "validation_required": [
+      "原理假設",
+      "效果",
+      "限制",
+      "代價",
+      "風險",
+      "測試條件",
+      "測試結果",
+      "驗證狀態"
+    ],
+    "must_not_assume_automatic_success": true
+  },
+  "mp_policy": "不預設通用 MP；如特定模擬採用，須標記為該模擬自訂規則。"
 }
