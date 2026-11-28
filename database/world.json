@@ -22,7 +22,8 @@
     "casting": "casting_profiles.json",
     "potions": "potion_system.json",
     "modules": "simulation_modules.json",
-    "schema": "schema.json"
+    "schema": "schema.json",
+    "source_registry": "source_registry.json"
   },
   "classes": [],
   "items": [],
