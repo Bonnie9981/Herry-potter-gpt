@@ -1,6 +1,7 @@
 """Reusable invariants for NPC knowledge, schedules, inventory and event history."""
 from __future__ import annotations
 from datetime import datetime
+import math
 import re
 
 TIME_RE = re.compile(r"^(?:[01]\d|2[0-3]):[0-5]\d$")
@@ -61,7 +62,7 @@ def validate_inventory(items: list[dict]) -> list[str]:
             errors.append(f"duplicate item_id {item_id}")
         if item_id: seen.add(item_id)
         quantity=item.get("quantity",1)
-        if not isinstance(quantity,(int,float)) or quantity<0:
+        if isinstance(quantity,bool) or not isinstance(quantity,(int,float)) or not math.isfinite(quantity) or quantity<0:
             errors.append(f"inventory[{index}] has invalid quantity")
         if item.get("holder_id") and item.get("location_id"):
             errors.append(f"inventory[{index}] has both holder_id and location_id")
@@ -83,7 +84,7 @@ def validate_event_log(events: list[dict]) -> list[str]:
 def validate_action(action: dict) -> list[str]:
     errors=[]
     duration=action.get("duration_minutes")
-    if duration is not None and (not isinstance(duration,int) or duration<0):
+    if duration is not None and (type(duration) is not int or duration<0):
         errors.append("duration_minutes must be a non-negative integer or null")
     start,end=action.get("started_at"),action.get("ended_at")
     if start and end and duration is not None:
