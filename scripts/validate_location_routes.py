@@ -53,6 +53,11 @@ def validate(locations: dict, spatial: dict, registry: dict) -> list[str]:
             if not isinstance(valid_years, list) or not valid_years:
                 errors.append(f"{label}: valid_school_years must be explicit")
             if relation is not None:
+                if edge.get("requires_access") is True:
+                    if edge.get("access_granted") is not True or not edge.get("access_note"):
+                        errors.append(f"{label}: access-controlled edge requires an explicit scene-scoped access grant and note")
+                    if relation.get("access_controlled") is not True:
+                        errors.append(f"{label}: access grant is not supported by the spatial relation")
                 relation_years = relation.get("applicable_school_years", [])
                 if not relation_years:
                     errors.append(f"{label}: undated spatial evidence cannot authorize a dated route")
