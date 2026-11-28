@@ -27,10 +27,16 @@ class WorldInvariantTests(unittest.TestCase):
         errors=validate_inventory(items)
         self.assertTrue(any("duplicate" in e for e in errors))
         self.assertTrue(any("quantity" in e for e in errors))
+    def test_boolean_and_nan_quantities_are_rejected(self):
+        import math
+        self.assertTrue(validate_inventory([{"item_id":"bool","quantity":True}]))
+        self.assertTrue(validate_inventory([{"item_id":"nan","quantity":math.nan}]))
     def test_single_item_cannot_have_owner_and_location(self):
         self.assertTrue(validate_inventory([{"item_id":"book","holder_id":"npc","location_id":"library"}]))
     def test_duplicate_event_ids_rejected(self):
         self.assertTrue(validate_event_log([{"event_id":"e1"},{"event_id":"e1"}]))
+    def test_boolean_duration_is_rejected(self):
+        self.assertTrue(validate_action({"duration_minutes":True}))
     def test_action_duration_must_match_clock(self):
         action={"started_at":"1991-09-01T09:00:00","ended_at":"1991-09-01T09:30:00","duration_minutes":20,"outcome":"success","event_id":"e1"}
         self.assertTrue(any("does not match" in e for e in validate_action(action)))
