@@ -192,3 +192,10 @@
 - 新增 `database/npc_daily_routine_framework.json`：學生／教職員通用活動階段；所有未知鐘點保持 null，不把粉絲推定課表當作正典。
 - world.json 與 npcs.json 已掛接三份資料；新增 `tests/test_npc_bootstrap.py`，驗證 roster 覆蓋、知識來源、無虛構位置／課表、無跨 NPC 知識，以及每筆種子可通過 runtime NPC validator。
 - CI 待本輪提交觸發後驗收。
+
+### NPC 狀態種子 CI 驗收（Agent Review Progress #331，2026-11-28）
+- 37 JSON files validated；新版 60 tests PASS；原始物件互動 29 tests PASS。
+- NPC source index 40/40 matched、0 unresolved；catalogue source index 83/83 matched、0 unresolved；mechanics dry-run PASS。
+- 第一次測試因測試門檻錯誤要求 staff routine 也至少 5 個階段而失敗；修正為 student 7 phases、staff 3 phases 後，完整測試通過。
+- 本輪新增 3 份資料檔及 6 項測試：40 位 NPC 狀態種子、40 人 self-only 知識矩陣、學生／教職員日常節奏框架。
+- 這仍是 reference bootstrap，不是 live SIM；位置、私人目標、秘密持有人、個人課表與記憶均未被預填。
