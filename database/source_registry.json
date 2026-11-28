@@ -292,6 +292,62 @@
       "locator": "whole_document",
       "verification_status": "partially_verified",
       "scope": "魁地奇球隊、球具、計分及校園活動"
+    },
+    {
+      "source_id": "SRC-WW-TRIO-OVERVIEW",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/features/web-harry-potter-whos-who-harry-ron-hermione-hp-at-home",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Harry、Ron、Hermione 官方人物介紹摘要；全系列回顧，時間點須另行限制"
+    },
+    {
+      "source_id": "SRC-WW-HARRY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/fact-file/characters-and-pets/harry-potter",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Harry 官方人物資料；身份、背景、學院與能力，部分為全系列回顧"
+    },
+    {
+      "source_id": "SRC-WW-DRACO-FACTFILE",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/fact-file/characters-and-pets/draco-malfoy",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Draco 官方人物資料；學院、同伴、對立與行為摘要，部分為全系列回顧"
+    },
+    {
+      "source_id": "SRC-WW-NEVILLE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/fact-file/characters-and-pets/neville-longbottom",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Neville 官方人物資料；外在評價、羞怯、草藥學興趣與全系列發展"
+    },
+    {
+      "source_id": "SRC-WW-DUMBLEDORE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/fact-file/characters-and-pets/albus-dumbledore",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Dumbledore 官方人物資料；校長身份、性格外觀與能力"
+    },
+    {
+      "source_id": "SRC-WW-SNAPE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/fact-file/characters-and-pets/severus-snape",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Snape 官方人物資料；魔藥教授、史萊哲林院長及公開行為摘要"
+    },
+    {
+      "source_id": "SRC-WW-HAGRID-FACTFILE",
+      "source_type": "official_supplement",
+      "path": "https://www.harrypotter.com/fact-file/characters-and-pets/rubeus-hagrid",
+      "locator": "official character fact file / feature article",
+      "verification_status": "partially_verified",
+      "scope": "Hagrid 官方人物資料；鑰匙管理員、獵場看守、身世與對奇獸的態度"
     }
   ],
   "claim_record_template": {
