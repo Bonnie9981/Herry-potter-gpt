@@ -19,7 +19,11 @@
     "玩家不在場時 NPC 仍可行動，重要事件留下時間線。",
     "關係變化必須有具體事件依據，且可多維度並存。",
     "NPC 可誤解、偏見、持有錯誤情報及不完整記憶。",
-    "NPC 出場前檢查位置、出現原因、知識來源、當下目標與不受玩家干預時的下一步。"
+    "NPC 出場前檢查位置、出現原因、知識來源、當下目標與不受玩家干預時的下一步。",
+    "reference_roster 與 npc_records 分離；只有選定相符年代後，才可在該 SIM 建立活躍 NPC 狀態。"
   ],
-  "source_policy": "原著 NPC 資料應優先引用舊版人物檔與可靠原著來源；原創 NPC 明確標記 player_custom 或 simulation_original。空陣列不代表世界中沒有 NPC。"
+  "source_policy": "原著 NPC 資料應優先引用舊版人物檔與可靠原著來源；原創 NPC 明確標記 player_custom 或 simulation_original。空陣列不代表世界中沒有 NPC。",
+  "reference_roster_refs": [
+    "rosters/1991-1992.json"
+  ]
 }
