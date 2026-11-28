@@ -53,6 +53,7 @@ def migrate_v1_to_v2(source: dict, simulation_id: str) -> dict:
       "legacy_fields":{
         "top_level":{k:copy.deepcopy(v) for k,v in source.items() if k not in known_top},
         "player":{k:copy.deepcopy(v) for k,v in player.items() if k not in known_player},
+        "world_clock":{k:copy.deepcopy(v) for k,v in world.items() if k not in {"date","time","weekday","term"}},
         "player_attributes":copy.deepcopy(player.get("attributes",{})),
         "quest_flags_original_type":type(source.get("quest_flags",{})).__name__
       },
