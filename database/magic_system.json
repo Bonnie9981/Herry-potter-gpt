@@ -45,5 +45,7 @@
     ],
     "must_not_assume_automatic_success": true
   },
-  "mp_policy": "不預設通用 MP；如特定模擬採用，須標記為該模擬自訂規則。"
+  "mp_policy": "不預設通用 MP；如特定模擬採用，須標記為該模擬自訂規則。",
+  "spell_catalogue_ref": "spell_catalogue.json",
+  "potion_catalogue_ref": "potion_catalogue.json"
 }
