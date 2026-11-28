@@ -74,11 +74,11 @@ class LocationNavigationTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
         audit = audit_location_graph(actual)
-        self.assertEqual(audit["location_count"], 48
-        self.assertEqual(audit["edge_count"], 9
+        self.assertEqual(audit["location_count"], 48)
+        self.assertEqual(audit["edge_count"], 9)
         self.assertEqual(audit["usable_edge_count"], 0)
         self.assertFalse(audit["route_graph_ready"])
-        self.assertEqual(len(audit["warnings"]), 9
+        self.assertEqual(len(audit["warnings"]), 9)
 
     def test_date_scoped_ps7_route_is_available_only_on_1991_09_01(self):
         import json
@@ -127,7 +127,7 @@ class LocationNavigationTests(unittest.TestCase):
         generic = audit_location_graph(actual)
         dated = audit_location_graph(actual, simulation_date="1991-09-01")
         self.assertEqual(generic["usable_edge_count"], 0)
-        self.assertEqual(dated["usable_edge_count"], 9
+        self.assertEqual(dated["usable_edge_count"], 9)
         self.assertTrue(dated["route_graph_ready"])
 
     def test_date_scoped_simulation_duration_requires_explicit_note(self):
