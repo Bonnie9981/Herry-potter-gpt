@@ -282,12 +282,27 @@
           "locator_basis": "HP Lexicon Hospital Wing commentary maps the later scene to OP32; whether this is relocation or narrative inconsistency is unresolved."
         }
       ],
-      "locator_status": "later_year_locators_found",
-      "primary_text_checked": false,
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
       "target_year_applicability": "not_applicable_to_1991_1992_without_first_year_evidence",
       "route_authorized": false,
-      "disposition": "Do not apply either later-year floor inference to the 1991–1992 simulation; preserve the conflict/ambiguity.",
-      "primary_text_inspections": [],
+      "disposition": "Primary scenes in CS13 and OP32 were inspected. The 1992–1993 first-floor placement remains a secondary inference rather than an explicit novel floor statement; the 1995–1996 ascent includes additional flights. Preserve the discrepancy and do not apply either inference to 1991–1992.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-CHAMBER-SECRETS",
+          "source_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+          "locator": "Chamber of Secrets Chapter 13, scene in which Harry and Ron leave the infirmary and start up the stairs toward Gryffindor Tower",
+          "inspection_basis": "Inspected the primary text passage describing the characters leaving the hospital wing and ascending the stairs; this is the scene used by the secondary source in its floor-placement inference.",
+          "limitations": "The novel does not explicitly state the Hospital Wing floor in this passage. The first-floor conclusion remains an inference from scene sequence and other floor references, not an explicit floor label."
+        },
+        {
+          "source_id": "SRC-BOOK-ORDER-OF-PHOENIX",
+          "source_url": "https://afgjilibrary.wordpress.com/wp-content/uploads/2020/05/hp5-harry-potter-and-the-order-of-the-phoenix.pdf",
+          "locator": "Order of the Phoenix Chapter 32, Out of the Fire",
+          "inspection_basis": "Inspected the primary text passage where Harry leaves the Great Hall into the Entrance Hall, ascends the marble staircase, continues up additional flights and enters the Hospital Wing.",
+          "limitations": "This is a 1995–1996 scene. It does not prove that the Hospital Wing moved; the different ascent may reflect magical relocation, indirect corridors, or narrative inconsistency."
+        }
+      ],
       "supplement_text_inspections": []
     },
     {
