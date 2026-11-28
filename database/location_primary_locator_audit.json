@@ -1,0 +1,207 @@
+{
+  "version": "1.0.0",
+  "purpose": "Trace the nine existing Hogwarts location evidence claims to candidate primary-novel chapter locators. A chapter locator is not equivalent to an independently checked full-text quotation or an authorized route edge.",
+  "policy": [
+    "Do not infer page numbers; editions differ.",
+    "A locator discovered through a secondary index is recorded as a locator lead until the primary text is independently checked.",
+    "Later-book scenes may corroborate a spatial description but cannot silently establish that the same access state existed in 1991–1992.",
+    "Do not convert relative position, same-corridor descriptions, or dungeon classification into route edges or travel times.",
+    "No record in this audit authorizes a route edge."
+  ],
+  "records": [
+    {
+      "claim_id": "LOC-EV-001",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 7,
+          "title": "The Sorting Hat",
+          "supports": "Entrance Hall / first-year waiting chamber / entry into the Great Hall; supports the basic relationship of these spaces.",
+          "time_scope": "1991-09-01",
+          "locator_basis": "HP Lexicon Entrance Hall locator points to PS7; exact wording and left/right orientation still require edition-level primary-text check."
+        }
+      ],
+      "locator_status": "candidate_locator_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "direct_1991_1992",
+      "route_authorized": false,
+      "disposition": "Keep relative-position claim qualified; no coordinates or adjacency edge."
+    },
+    {
+      "claim_id": "LOC-EV-002",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE",
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 7,
+          "title": "The Sorting Hat",
+          "supports": "Entrance Hall and the chamber-to-Great-Hall movement.",
+          "time_scope": "1991-09-01",
+          "locator_basis": "Secondary locator to PS7; precise staircase feature is not established by this locator alone."
+        },
+        {
+          "book": "Goblet of Fire",
+          "chapter": 17,
+          "title": "The Four Champions",
+          "supports": "Marble staircase and a separate descending stone stairway reached from a door in the Entrance Hall.",
+          "time_scope": "1994–1995",
+          "locator_basis": "HP Lexicon Entrance Hall page maps the quoted scene to GF17; later-year corroboration only."
+        }
+      ],
+      "locator_status": "candidate_locators_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "later_corroboration_only_for_staircase_detail",
+      "route_authorized": false,
+      "disposition": "Retain the entrance-hall feature claim as partially verified; do not assert floor endpoints or route duration."
+    },
+    {
+      "claim_id": "LOC-EV-003",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 8,
+          "title": "The Potions Master",
+          "supports": "Hogwarts staircases are variable; Potions instruction takes place in a dungeon classroom context.",
+          "time_scope": "1991–1992",
+          "locator_basis": "Chapter identified by Lexicon's 142-staircases source note and book-1 chapter index; exact Entrance Hall door-to-classroom route is not established."
+        }
+      ],
+      "locator_status": "partial_location_locator_only",
+      "primary_text_checked": false,
+      "target_year_applicability": "direct_1991_1992_for_dungeon_context_only",
+      "route_authorized": false,
+      "disposition": "Separate 'Potions classroom is in the dungeon' from 'a specific Entrance Hall door leads there'; the latter remains secondary-only and cannot become a route edge."
+    },
+    {
+      "claim_id": "LOC-EV-004",
+      "candidate_primary_sources": [
+        "SRC-BOOK-GOBLET-OF-FIRE",
+        "SRC-WW-HUFFLEPUFF-COMMON-ROOM"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Goblet of Fire",
+          "chapter": 21,
+          "title": "The House-Elf Liberation Front",
+          "supports": "Entrance Hall descent / stone steps toward the kitchen corridor in the described scene.",
+          "time_scope": "1994–1995",
+          "locator_basis": "HP Lexicon Entrance Hall page maps the descending-stairs scene to GF21; later-year corroboration."
+        },
+        {
+          "book": "J.K. Rowling official supplementary writing",
+          "chapter": null,
+          "title": "Hufflepuff Common Room",
+          "supports": "The Hufflepuff common-room entrance is in the same corridor as the kitchens; describes the barrel entrance.",
+          "time_scope": "Authorial supplementary description; no explicit 1991–1992 date",
+          "locator_basis": "Official Wizarding World / Rowling writing page."
+        }
+      ],
+      "locator_status": "candidate_locators_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "later_book_plus_authorial_supplement",
+      "route_authorized": false,
+      "disposition": "The shared corridor is supported by authorial supplementary writing; preserve the Entrance Hall descent as later-book evidence, not a verified 1991–1992 route."
+    },
+    {
+      "claim_id": "LOC-EV-005",
+      "candidate_primary_sources": [],
+      "chapter_locators": [],
+      "locator_status": "no_primary_locator_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "unknown",
+      "route_authorized": false,
+      "disposition": "The Slytherin-common-room connection remains a qualified secondary inference. Do not encode as a confirmed connection or route."
+    },
+    {
+      "claim_id": "LOC-EV-006",
+      "candidate_primary_sources": [
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Goblet of Fire",
+          "chapter": 17,
+          "title": "The Four Champions",
+          "supports": "A smaller room / antechamber is reached through a door from the Great Hall behind the staff table.",
+          "time_scope": "1994–1995",
+          "locator_basis": "HP Lexicon Great Hall page maps the described scene to GF17; exact identity and continuity with the first-year waiting chamber in PS7 are not established."
+        }
+      ],
+      "locator_status": "candidate_locator_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "later_corroboration_only",
+      "route_authorized": false,
+      "disposition": "Do not merge this antechamber with the PS7 first-year waiting chamber without primary-text identity evidence; create no node or edge yet."
+    },
+    {
+      "claim_id": "LOC-EV-007",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 8,
+          "title": "The Potions Master",
+          "supports": "The novel states Hogwarts has 142 staircases and describes variable destinations and vanishing steps.",
+          "time_scope": "1991–1992",
+          "locator_basis": "HP Lexicon trivia page explicitly cites PS8; the chapter is also indexed in the repository's existing Philosopher's Stone source record."
+        }
+      ],
+      "locator_status": "candidate_locator_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "direct_1991_1992",
+      "route_authorized": false,
+      "disposition": "Use as a dynamic-navigation constraint only; it does not identify which individual staircases move or their endpoints."
+    },
+    {
+      "claim_id": "LOC-EV-008",
+      "candidate_primary_sources": [
+        "SRC-BOOK-CHAMBER-SECRETS",
+        "SRC-BOOK-ORDER-OF-PHOENIX"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Chamber of Secrets",
+          "chapter": 13,
+          "title": "The Very Secret Diary",
+          "supports": "The 1992–1993 Hospital Wing route/floor inference discussed by the secondary locator.",
+          "time_scope": "1992–1993",
+          "locator_basis": "HP Lexicon Hospital Wing commentary maps the first-floor inference to CS13."
+        },
+        {
+          "book": "Order of the Phoenix",
+          "chapter": 32,
+          "title": "Out of the Fire",
+          "supports": "The 1995–1996 scene describes climbing additional flights before entering the Hospital Wing.",
+          "time_scope": "1995–1996",
+          "locator_basis": "HP Lexicon Hospital Wing commentary maps the later scene to OP32; whether this is relocation or narrative inconsistency is unresolved."
+        }
+      ],
+      "locator_status": "later_year_locators_found",
+      "primary_text_checked": false,
+      "target_year_applicability": "not_applicable_to_1991_1992_without_first_year_evidence",
+      "route_authorized": false,
+      "disposition": "Do not apply either later-year floor inference to the 1991–1992 simulation; preserve the conflict/ambiguity."
+    },
+    {
+      "claim_id": "LOC-EV-009",
+      "candidate_primary_sources": [],
+      "chapter_locators": [],
+      "locator_status": "methodological_not_a_novel_claim",
+      "primary_text_checked": false,
+      "target_year_applicability": "not_applicable",
+      "route_authorized": false,
+      "disposition": "Keep the warning that reconstructed floor plans are secondary research products; this is a source-quality rule, not a spatial fact to encode in the world graph."
+    }
+  ]
+}
