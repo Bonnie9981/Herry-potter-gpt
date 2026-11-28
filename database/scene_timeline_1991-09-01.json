@@ -314,7 +314,16 @@
           "source_ids": [
             "SRC-BOOK-PHILOSOPHERS-STONE"
           ],
-          "source_event_id": "SCENE-PS7-007"
+          "source_event_id": "SCENE-PS7-007",
+          "sender_precondition": {
+            "claim": "The teacher is Professor Snape, who teaches Potions and is Head of Slytherin House.",
+            "known_before_delivery": true,
+            "knowledge_id": "PS7-PERCY-KNOWS-SNAPE-ROLE",
+            "source_ids": [
+              "SRC-BOOK-PHILOSOPHERS-STONE"
+            ],
+            "source_locator": "Philosopher's Stone Chapter 7; Percy identifies Snape's role to Harry"
+          }
         }
       ],
       "evidence_summary": "The first-years enter the Great Hall for Sorting and the start-of-term banquet. The scene explicitly records the listed students' house assignments. Harry later asks Percy about the hook-nosed teacher, and Percy identifies Snape and his school role.",
