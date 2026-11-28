@@ -1,0 +1,32 @@
+{
+  "source": "original/global/systems/potions/README.md",
+  "source_status": "verbatim-source-preserved; structured-index",
+  "production_capabilities": [
+    "配方理解",
+    "材料辨識",
+    "前處理精度",
+    "時序控制",
+    "溫度控制",
+    "攪拌控制",
+    "誤差修正",
+    "安全操作",
+    "批次穩定性"
+  ],
+  "batch_quality_dimensions": [
+    "配方符合度",
+    "效力",
+    "純度",
+    "穩定性",
+    "保存期限",
+    "藥效持續時間",
+    "雜質／副作用",
+    "批次一致性"
+  ],
+  "rules": [
+    "不知道配方不能只靠天賦憑空熬出正確藥劑。",
+    "高天賦可更快看出材料狀態、操作誤差及調整方向。",
+    "不同魔藥容錯率不同。",
+    "材料品質、器具、環境與配方版本都會影響成品。",
+    "原著未公開完整配方時，不得自行補成正典。"
+  ]
+}
