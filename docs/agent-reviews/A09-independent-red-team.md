@@ -226,4 +226,6 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 每個 satisfied 前置條件都必須有 evidence reference；行動來源狀態需可信；required_knowledge 必須通過 NPC 個體知識閘門。
 - 同優先級平手回傳 conflict；純規劃，不執行或改寫狀態。
 - 紅隊限制：candidate action 仍是上游輸入；此模組不會自主產生候選，也不會計算 NPC 是否能在時間內移動。空白日程、目標與位置仍會使 NPC 無法行動。
-- **待 CI 驗收；開局維持 BLOCKED。** RT-A09-01、RT-A09-02、RT-A09-04 仍未解除。
+- Agent Review Progress #385 PASS：37 JSON、107 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #183 PASS。
+- 16 項 planner tests 通過；未授權的目標／來源／前置條件不能驅動行動，planner 為 read-only，並以衝突狀態處理平手。
+- **開局維持 BLOCKED。** RT-A09-01、RT-A09-02、RT-A09-04 仍未解除；目前仍無可供真實 NPC 使用的完整目標、個人日程與位置狀態。
