@@ -63,8 +63,8 @@ def validate_inventory(items: list[dict]) -> list[str]:
         quantity=item.get("quantity",1)
         if not isinstance(quantity,(int,float)) or quantity<0:
             errors.append(f"inventory[{index}] has invalid quantity")
-        if item.get("owner_id") and item.get("location_id"):
-            errors.append(f"inventory[{index}] has both owner_id and location_id")
+        if item.get("holder_id") and item.get("location_id"):
+            errors.append(f"inventory[{index}] has both holder_id and location_id")
     return errors
 
 def validate_event_log(events: list[dict]) -> list[str]:
