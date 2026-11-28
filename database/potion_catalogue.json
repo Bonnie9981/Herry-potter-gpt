@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "status": "partial_index_migration",
   "total_entries": 21,
-  "source_policy": "Entries are migrated from original project partial indexes. No full recipe is invented. Ingredients and method_steps remain empty until a verifiable source supplies them.",
+  "source_policy": "Entries are migrated from original project partial indexes. No full recipe is invented. Ingredients and observed operations are populated only when primary text explicitly names them; partial components, sequence constraints and unknown quantities remain separately marked.",
   "potions": [
     {
       "potion_id": "cure-for-boils",
@@ -12,18 +12,40 @@
       "tags": [
         "healing"
       ],
-      "ingredients": [],
+      "ingredients": [
+        "dried nettles",
+        "snake fangs",
+        "horned slugs",
+        "porcupine quills"
+      ],
       "method_steps": [],
       "known_limits": [
-        "一年級常見基礎魔藥；完整配方需核對"
+        "PS8只列出部分材料與觀察到的操作，沒有完整配方。",
+        "沒有材料份量、完整投料順序、加熱時間、攪拌方式或成品規格；不得自行補齊。"
       ],
       "recipe_known": false,
       "source_ids": [
         "SRC-POTION-HEALING"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Philosopher's Stone",
+        "chapter": 8,
+        "chapter_title": "The Potions Master",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+        "inspection_note": "PS8 describes weighing dried nettles, crushing snake fangs, stewing horned slugs, and Snape's warning that porcupine quills must be added only after removing the cauldron from the fire."
+      },
       "verification_status": "partially_verified",
-      "recipe_status": "not_recovered_do_not_infer"
+      "recipe_status": "partial_materials_and_operations_only",
+      "observed_operations": [
+        "weigh dried nettles",
+        "crush snake fangs",
+        "stew horned slugs"
+      ],
+      "sequence_constraints": [
+        "Take the cauldron off the fire before adding porcupine quills."
+      ],
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
     },
     {
       "potion_id": "strengthening-solution",
@@ -332,18 +354,30 @@
       "tags": [
         "sleep-awakening"
       ],
-      "ingredients": [],
+      "ingredients": [
+        "powdered root of asphodel",
+        "infusion of wormwood"
+      ],
       "method_steps": [],
       "known_limits": [
-        "高階魔藥；材料與製作要求嚴格"
+        "PS8只指出asphodel與wormwood可製成此強力睡眠藥劑，沒有提供完整配方或製作流程。",
+        "份量、溫度、處理方式、時間及其他材料均未知。"
       ],
       "recipe_known": false,
       "source_ids": [
         "SRC-POTION-SLEEP"
       ],
-      "source_locator": null,
+      "source_locator": {
+        "book": "Philosopher's Stone",
+        "chapter": 8,
+        "chapter_title": "The Potions Master",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+        "inspection_note": "Snape explains that asphodel and wormwood make a sleeping potion known as the Draught of Living Death; no complete recipe is given."
+      },
       "verification_status": "partially_verified",
-      "recipe_status": "not_recovered_do_not_infer"
+      "recipe_status": "partial_components_only",
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
     },
     {
       "potion_id": "wideye-awakening-potion",
