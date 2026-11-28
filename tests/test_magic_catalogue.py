@@ -48,6 +48,23 @@ class MagicCatalogueTests(unittest.TestCase):
         self.assertFalse(item["recipe_known"])
         self.assertEqual(item["method_steps"], [])
 
+    def test_potion_primary_locators_are_registered_book_sources(self):
+        data=json.loads((ROOT/"database/potion_catalogue.json").read_text(encoding="utf-8"))
+        registry=json.loads((ROOT/"database/source_registry.json").read_text(encoding="utf-8"))
+        source_types={x["source_id"]:x["source_type"] for x in registry["records"]}
+        located=[x for x in data["potions"] if x.get("source_locator")]
+        self.assertGreaterEqual(len(located), 2)
+        for item in located:
+            self.assertEqual(source_types[item["primary_source_id"]], "book_primary_source")
+            self.assertGreater(item["source_locator"]["chapter"], 0)
+            self.assertEqual(item["source_locator"]["inspection_status"], "primary_text_inspected")
+
+    def test_potion_system_preserves_partial_recipe_contract(self):
+        system=json.loads((ROOT/"database/potion_system.json").read_text(encoding="utf-8"))
+        contract=system["partial_recipe_contract"]
+        self.assertIn("complete ingredient list", contract["known_components_only"])
+        self.assertIn("Keep method_steps empty", contract["method_steps"])
+
     def test_primary_spell_locators_are_registered_book_sources(self):
         spells=json.loads((ROOT/"database/spell_catalogue.json").read_text(encoding="utf-8"))["spells"]
         registry=json.loads((ROOT/"database/source_registry.json").read_text(encoding="utf-8"))
