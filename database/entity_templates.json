@@ -84,7 +84,10 @@
     "learned": false,
     "proficiency_0_100": 0,
     "performance_history": [],
-    "source_status": "unverified"
+    "source_status": "unverified",
+    "tags": [],
+    "source_locator": null,
+    "verification_status": "unverified"
   },
   "potion_entry": {
     "potion_id": null,
@@ -95,7 +98,10 @@
     "method_steps": [],
     "known_limits": [],
     "batches": [],
-    "source_status": "unverified"
+    "source_status": "unverified",
+    "tags": [],
+    "source_locator": null,
+    "verification_status": "unverified"
   },
   "item_entry": {
     "item_id": null,
@@ -236,7 +242,10 @@
     "delayed_consequences": [],
     "player_knows": false,
     "npc_knowledge_sources": {},
-    "source_status": "simulation_rule"
+    "source_status": "simulation_rule",
+    "source_ids": [],
+    "date_precision": "unknown",
+    "duration_minutes": null
   },
   "pending_change": {
     "entity_id": null,
@@ -247,5 +256,27 @@
     "event_id": null,
     "confidence": null,
     "requires_player_approval": true
-  }
+  },
+  "action_entry": {
+    "action_id": null,
+    "actor_id": null,
+    "action_type": null,
+    "started_at": null,
+    "ended_at": null,
+    "duration_minutes": null,
+    "location_before": null,
+    "location_after": null,
+    "costs": [],
+    "preconditions": [],
+    "outcome": null,
+    "event_id": null,
+    "cost_reason": null,
+    "duration_source_status": "unverified"
+  },
+  "knowledge_provenance_policy": [
+    "confirmed knowledge must reference source_id, source_event_id or source_person_id.",
+    "inference requires inference_basis and confidence; it must not be stored as observed fact.",
+    "secrets require is_secret=true and explicit disclosure_conditions.",
+    "source-free entries must remain unverified and cannot drive NPC dialogue as known facts."
+  ]
 }
