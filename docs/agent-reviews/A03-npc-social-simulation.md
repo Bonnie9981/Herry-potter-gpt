@@ -129,3 +129,11 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - Agent Review Progress #367 PASS：37 JSON、91 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #175 PASS。
 - 新增整合測試確認通過的感知可寫入 NPC knowledge，遭拒的感知不會流入知識庫；confidence 與秘密揭露條件也先行驗證。
 - **A03 維持 PASS WITH NOTES。** 解析器目前只是保守 evidence gate，不是幾何／聲學模擬；沒有 location graph、座標與遮蔽物資料，不能聲稱 NPC 已能自行感知場景。
+
+
+## 第八輪：NPC 行動規劃器紅隊檢查（2026-11-28）
+- 新增 `scripts/npc_action_planner.py`，候選行動必須綁定已解析 schedule_id、NPC 已記錄目標、明確位置與 required knowledge。
+- unknown／conflict schedule、未知前置條件、無 evidence reference、未授權知識、未記錄目標與不可信行動來源均被阻擋。
+- verified／canon_confirmed 行動需 source_ids；候選平手回傳 conflict；planner 不會修改 NPC、時間或世界狀態。
+- 新增 15 項測試，包含純函式無副作用檢查。
+- **待 CI 驗收。** 這不是完整自主 agent：候選 action 仍需由已知目標／規則生成，且現有 NPC 缺少 live state、真實行程與位置圖。A03 維持 PASS WITH NOTES。
