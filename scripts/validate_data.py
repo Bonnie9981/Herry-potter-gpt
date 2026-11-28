@@ -63,7 +63,14 @@ def main() -> int:
 
     locations = safe_read("database/locations.json").get("locations", [])
     location_ids = {item.get("location_id") for item in locations}
+    spatial_groups = safe_read("database/locations.json").get("spatial_groups", {})
     for i, item in enumerate(locations):
+        group_id = item.get("spatial_group_id")
+        if spatial_groups and group_id not in spatial_groups:
+            errors.append(f"locations[{i}] has unknown spatial_group_id {group_id}")
+        evidence = item.get("spatial_group_evidence", {})
+        if spatial_groups and evidence.get("source_id") not in source_ids:
+            errors.append(f"locations[{i}] spatial group evidence has unknown source_id")
         for field in ("parent_id", "level", "zone_type", "connections",
                       "travel_time_estimate_minutes", "access_rules", "source_ids"):
             if field not in item:
