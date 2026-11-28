@@ -19,13 +19,17 @@
 13. [NPC 家族網](database/npc_family_network.json)：Weasley、Potter／Dursley、Malfoy、Longbottom 的來源可追溯親屬關係；非 roster 親屬標記為場外參考。
 14. [NPC 行為參考](database/npc_behavior_reference.json)：只納入有來源支持的部分行為證據，未知人格欄位保留空白。
 15. [NPC 知識隔離政策](database/npc_knowledge_policy.json)：知識取得來源、時間、信心、秘密揭露與傳聞傳播規則。
-16. [1991-1992 世界事件時間線](database/world_event_timeline_1991-1992.json)：第一集 14 個章節級事件節點，保留日期精度與 NPC 知識隔離。
+16. [1991-1992 世界事件時間線](database/world_event_timeline_1991-1992.json)：第一集 15 個章節級事件節點，保留日期精度與 NPC 知識隔離。
 17. [1991-1992 科目資料庫](database/lesson_catalogue_1991-1992.json)：13 門科目的課程範圍、教師、技能、代表性單元與安全限制。
+
+18. [NPC 狀態種子](database/npc_state_bootstrap_1991-1992.json)：40 位人物的自我身分基線；不是已啟動的 NPC 狀態。
+19. [NPC 個體知識矩陣](database/npc_knowledge_matrix_1991-1992.json)：只預置 self-only 知識，沒有跨 NPC 或劇情秘密授權。
+20. [NPC 日常節奏框架](database/npc_daily_routine_framework.json)：通用活動階段，不虛構鐘點或個人行程。
 
 ## 核心架構
 
 - `original/`：111 個舊版非網站原始檔案快照，保存舊版內容與路徑。
-- `database/`：新版世界資料、人物／能力模板、NPC 參考人物檔／事實庫／關係網、天賦目錄、部分咒語與魔藥目錄、1991-1992 科目目錄及霍格華茲制度索引、來源登錄。
+- `database/`：新版世界資料、人物／能力模板、NPC 參考人物檔／事實庫／關係網／狀態種子／知識矩陣／日常節奏框架、天賦目錄、部分咒語與魔藥目錄、1991-1992 科目目錄及霍格華茲制度索引、來源登錄。
 - `engine/`：新版正式執行契約、回合規則與自我反思。
 - `saves/`：每次模擬獨立存檔；`SIM-TEMPLATE.json` 是空白模板。
 - `tests/`：品質門檻與原版測試來源。
@@ -53,7 +57,7 @@
 - [x] 將原版物件互動情境回歸測試接入新版 CI；29 項測試已實際通過。
 - [ ] 逐條轉換完整紅隊 RT-01～RT-15 為可執行測試。
 - [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔、32 筆人物事實、13 條公開關係邊、13 門科目目錄、29 個地點索引、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；來源引用已納入 CI。
-- [ ] 補齊地點路線、NPC 活躍狀態、完整百科及逐條原著章節定位。
+- [ ] 補齊地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及逐條原著章節定位。
 - [ ] 補齊原 GPT Builder 未匯出的 Knowledge 附件（若有）。
 - [ ] 恢復圖書館第一事件完整 GPT 對話原文（目前未找到）。
 
