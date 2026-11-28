@@ -226,3 +226,12 @@
 - **CI 驗收完成：** Agent Review Progress #367 PASS；Validate simulation data #175 PASS。37 個 JSON 檔驗證通過；新版 unittest 91 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
 - 新增 14 項場景感知測試（含與知識事件引擎整合），確認 unknown／遮蔽／注意力不足時不會寫入知識。這是明確 evidence gate 的驗收，不是幾何或聲學模擬。
 - **A03 維持 PASS WITH NOTES；A09 開局裁決維持 BLOCKED。** 缺少可計算位置圖與上游真實感知證據，故仍未替任何正典 NPC 生成自動目擊紀錄。
+
+
+## 第十五輪：NPC 受約束行動規劃器（2026-11-28）
+- 新增 `scripts/npc_action_planner.py`：從明確提供的候選行動中，選出同時符合 NPC 已記錄目標、目前 schedule_id、時段、位置、知識與前置條件者。
+- unknown／conflict 日程一律阻擋；不把未排程當成自由時間。候選目標必須已存在 NPC long_term_goals／short_term_goals；不允許行動規劃器自行創造私人目標。
+- 每個前置條件必須明確為 satisfied 且附 evidence_id／source_id／source_event_id；行動本身須使用可信 source_status，verified／canon_confirmed 還須附 source_ids。
+- 最高 priority 平手回傳 conflict；規劃器只輸出 plan，不推進時間、不建立事件、不改動 NPC 或物品。
+- 新增 `engine/NPC_ACTION_PLANNER.md` 與 15 項測試；測試涵蓋未知日程、時間窗、目標、證據、位置、知識、來源狀態、優先權衝突及無副作用。
+- **待 CI 驗收。** 目前 roster 沒有完整 active goals、日程與位置，故沒有任何正典 NPC 被賦予自主行動；本輪建立的是決策閘門，不是完整離屏自主生活。
