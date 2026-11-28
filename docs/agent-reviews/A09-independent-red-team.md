@@ -182,3 +182,10 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增 Harry 醒來後於醫療翼與 Dumbledore 談話的後續節點，避免把後續揭露提前同步。
 - Agent Review Progress #309 PASS：34 JSON、54 tests、29 原始物件回歸；NPC 40/40、catalogue 83/83；dry-run PASS。
 - **紅隊仍維持 BLOCKED。** 地點路線圖、active NPC 狀態、真實日程、NPC 秘密持有人及完整自主決策仍未完成。
+
+## 第十一輪：NPC 狀態種子與知識矩陣紅隊檢查（2026-11-28）
+- 40 位 roster 人物均有狀態種子；所有狀態明確為 reference_seed_not_live，沒有把未指定的 SIM 開局時間、角色位置、活動或身心狀態偽造成已知。
+- 知識矩陣只授權 self-only 身分／職務／學院／年級；跨 NPC grants=0、plot-secret grants=0。這不是秘密知情者矩陣，秘密持有人仍未建立。
+- 日常節奏只有 breakfast / lessons / lunch / evening 等通用階段；start/end 全為 null，不能用它判斷角色在某時刻的實際位置。
+- 新增測試檢查 roster 完整性、provenance、知識隔離、空白狀態與 runtime validator；待 CI 驗收。
+- **紅隊仍維持 BLOCKED。** 缺少實際 SIM 起始條件、個別秘密持有人、可計算日程、事件驅動知識更新與離屏行動排程器。
