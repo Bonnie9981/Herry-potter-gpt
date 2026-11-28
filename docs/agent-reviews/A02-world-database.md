@@ -84,3 +84,10 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 新增 8 個第一集章節可確認的場景名稱，標記為 novel_chapter_reference_only；沒有補造樓層、路線、座標或移動時間。
 - 每筆事件有章節定位、參與者、來源及主持限制；timeline 不自動把事件內容寫入 NPC 知識。
 - 新增事件唯一性、來源／人物／地點端點、日期精度與知識隔離測試；CI 待驗收。
+
+### 第一學年事件時間線 CI 驗收（Agent Review Progress #297，2026-11-28）
+- 14 個事件節點均通過唯一 ID／順序、來源登錄、參與者 roster 與 location index 端點檢查。
+- 日期精度測試通過：relative_order／month_or_season／unknown 事件 date 必須 null；只有 exact_date／holiday_date 可填日期。
+- 首次測試發現一筆交誼廳地點 ID 未登錄，已修正；霍格華茲特快車新增為場景參考地點，仍不宣稱路線已知。
+- Agent Review Progress #297 PASS：34 JSON、54 tests、29 原始物件互動測試；NPC 40/40、catalogue 83/83 來源索引命中。
+- 地點 connections 與移動耗時仍未解決，RT-A09-02 保持開啟。
