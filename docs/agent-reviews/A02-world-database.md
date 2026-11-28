@@ -36,3 +36,8 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 
 ## 建議下一步
 先建立可標記 unknown 的空間圖與排課資料模型，再按可信來源填入；不要先大量新增未核實地點。
+
+## 修正追蹤（2026-11-28）
+- 地點索引由 8 擴充至 29 個名稱，新增 parent/level/connections/travel time/access/source 欄位；未知值保留 null。
+- 新增 1991-1992 課程參考資料，包含七門一年級必修、飛行課、三年級起選修、教授及考試年級；未捏造週課表時間。
+- **仍 FAIL：** connections、樓層、門禁與移動耗時仍未有可核實資料，尚不能計算實際路線。
