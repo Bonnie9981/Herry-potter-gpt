@@ -116,6 +116,110 @@
       "locator": "whole_document",
       "verification_status": "verified",
       "scope": "課表缺乏完整正典資料的限制及課堂模擬原則"
+    },
+    {
+      "source_id": "SRC-SPELL-CHARMS",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/charms.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "符咒代表性索引；明示非完整清單"
+    },
+    {
+      "source_id": "SRC-SPELL-DARK",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/dark-magic.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "惡咒、咒罵、詛咒與黑魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-DEFENCE",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/defence-counter.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "防禦、反制與解除魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-HEALING",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/healing-repair.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "治療與修復魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-MOVEMENT",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/movement-summoning.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "召喚、移動與操控魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-TECHNIQUES",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/techniques-special.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "特殊施法技巧及特殊魔法能力"
+    },
+    {
+      "source_id": "SRC-SPELL-TRANSFIGURATION",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/transfiguration.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "變形術分支與實例"
+    },
+    {
+      "source_id": "SRC-POTION-HEALING",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/healing-antidotes.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "治療、解毒與恢復類魔藥索引；配方不完整"
+    },
+    {
+      "source_id": "SRC-POTION-MIND",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/mind-emotion.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "情緒、記憶與控制類魔藥索引"
+    },
+    {
+      "source_id": "SRC-POTION-OTHER",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/other-potions.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "其他特殊魔藥索引"
+    },
+    {
+      "source_id": "SRC-POTION-POISONS",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/poisons-dangerous.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "毒藥與危險魔藥類別說明；未提供完整配方"
+    },
+    {
+      "source_id": "SRC-POTION-SLEEP",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/sleep-awakening.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "睡眠、清醒與狀態調節類魔藥索引"
+    },
+    {
+      "source_id": "SRC-POTION-TRANSFORMATION",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/transformation-identity.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "變形、外貌與身分類魔藥索引"
     }
   ],
   "claim_record_template": {
