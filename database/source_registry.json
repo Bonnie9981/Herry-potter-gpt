@@ -355,6 +355,60 @@
       "verification_status": "partially_verified",
       "scope": "Hagrid 官方人物資料；鑰匙管理員、獵場看守、身世與對奇獸的態度",
       "url": "https://www.harrypotter.com/fact-file/characters-and-pets/rubeus-hagrid"
+    },
+    {
+      "source_id": "SRC-WW-RON-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/ron-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Ron 官方人物資料；全系列回顧，需區分 1991-1992 當下狀態"
+    },
+    {
+      "source_id": "SRC-WW-HERMIONE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/hermione-granger",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Hermione 官方人物資料；學習、勇氣與友誼摘要"
+    },
+    {
+      "source_id": "SRC-WW-FRED-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/fred-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Fred 官方人物資料；雙胞胎、惡作劇與魁地奇摘要"
+    },
+    {
+      "source_id": "SRC-WW-GEORGE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/george-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "George 官方人物資料；雙胞胎、惡作劇與魁地奇摘要"
+    },
+    {
+      "source_id": "SRC-WW-PERCY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/percy-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Percy 官方人物資料；規則、抱負與級長職務摘要"
+    },
+    {
+      "source_id": "SRC-WW-OLIVER-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/oliver-wood",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Oliver 官方人物資料；魁地奇隊長、守門員與競爭性格摘要"
     }
   ],
   "claim_record_template": {
