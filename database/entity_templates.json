@@ -168,7 +168,12 @@
       "inference_basis": null,
       "is_secret": false,
       "disclosure_conditions": [],
-      "status": "unverified"
+      "status": "unverified",
+      "acquisition_channel": null,
+      "source_document_id": null,
+      "disclosure_scope": "unknown",
+      "expires_at": null,
+      "correction_of": null
     },
     "memory_entry_template": {
       "memory_id": null,
@@ -202,6 +207,13 @@
       "記憶必須連結事件或明確標記為傳聞，並保留角色當時的解讀。",
       "行程時間使用 HH:MM，結束時間必須晚於開始時間；未知時間不虛構。",
       "行程與實際位置衝突時，先處理移動時間與例外，不允許瞬間移動。"
+    ],
+    "knowledge_provenance_policy": [
+      "每筆非 unknown 知識必須有 source_id、source_person_id、source_event_id 或 source_document_id。",
+      "每筆非 unknown 知識必須標記 acquisition_channel 或 source_type。",
+      "inferred 必須有 inference_basis；confidence 若填寫須介於 0 與 1。",
+      "秘密必須 is_secret=true 並具備 disclosure_conditions。",
+      "來源不完整的資料只能保留 unverified，不得用於 NPC 對話中的 confirmed knowledge。"
     ]
   },
   "relationship_entry": {
