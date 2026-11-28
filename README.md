@@ -26,6 +26,7 @@
 19. [NPC 個體知識矩陣](database/npc_knowledge_matrix_1991-1992.json)：只預置 self-only 知識，沒有跨 NPC 或劇情秘密授權。
 20. [NPC 日常節奏框架](database/npc_daily_routine_framework.json)：通用活動階段，不虛構鐘點或個人行程。
 21. [NPC 知識事件引擎](engine/NPC_KNOWLEDGE_ENGINE.md)：明確目擊、一對一轉述、秘密授權與敘事知識閘門。
+22. [NPC 日程解析器](engine/NPC_SCHEDULER.md)：解析已來源化的個別日程，處理例外與衝突；未知時不推測角色位置。
 
 ## 核心架構
 
@@ -65,7 +66,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次驗證：Agent Review Progress #340 PASS；新版 69 tests PASS、原始物件互動 29 tests PASS；37 個 JSON 檔驗證通過；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83。
+- 最近一次驗證：Agent Review Progress #347 PASS；新版 77 tests PASS、原始物件互動 29 tests PASS；37 個 JSON 檔驗證通過；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
