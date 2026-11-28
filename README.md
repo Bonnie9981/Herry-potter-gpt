@@ -70,7 +70,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最近一次已確認驗證：Agent Review Progress #443 PASS、Validate simulation data #210 PASS；新版 125 tests PASS、原始物件互動 29 tests PASS；38 個 JSON 檔驗證通過；位置證據 9/9 通過；原著章節 locator audit 9/9 結構化待 CI；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83；isolated mechanics dry-run PASS。地點圖稽核確認 38 節點、0 條路線邊，沒有把未知路線誤判為可走。
+- 最近一次已確認驗證：Agent Review Progress #468 PASS、Validate simulation data #226 PASS；新版 131 tests PASS、原始物件互動 29 tests PASS；39 個 JSON 檔驗證通過；位置證據 9/9、原著章節 locator audit 9/9 通過；NPC 名冊來源行定位 40/40、目錄來源行定位 83/83；isolated mechanics dry-run PASS。地點圖稽核確認 38 節點、0 條路線邊，沒有把未知路線誤判為可走。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案已保存、系統規則已整合，不等於百科資料已全部補完或遊戲主持品質已通過端到端驗收。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
