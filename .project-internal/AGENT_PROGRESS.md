@@ -278,3 +278,11 @@
 - 新增 spatial relation validator 與 7 項測試；primary locator validator 現在要求實際文本檢視紀錄與限制說明；CI 加入空間關係驗證與 artifact。
 - **CI 驗收完成：** Agent Review Progress #520 PASS、Validate simulation data #252 PASS；40 個 JSON 檔通過；新版 unittest 139 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（8/9 直接檢視原著文本）、空間關係 8/8；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
 - 地點圖 42 nodes、0 edges、0 usable edges。空間關係 8 條已納入 world references，但不是導航邊；沒有任何旅行時間或座標被虛構。
+
+ 
+## 第二十輪：學年隔離的空間證據解析器（2026-11-28）
+- 新增 scripts/location_spatial_resolver.py，依 simulation school_year 過濾空間關係；1991–1992 不會看到 1994–1995 的廚房入口下行路線或大廳前室場景，1992–1993 的史萊哲林地牢描述也不會回填到第一學年。
+- 未定年份的 Rowling 作者補充只以 undated_source_not_year_confirmed 標示，不冒充某學年已核實的當前狀態。
+- Resolver 只回傳來源化空間證據，不產生導航 edge、移動事件、座標、通行授權或 travel time。
+- 新增 engine/LOCATION_SPATIAL_RELATIONS.md 與 6 項測試，驗證學年隔離、端點方向、未定年份與 no-route side effect。
+- CI 新增 resolver script 變更觸發路徑；本輪 CI 待執行。
