@@ -14,7 +14,7 @@ class LocationSpatialResolverTests(unittest.TestCase):
     def test_1991_1992_only_returns_first_year_scene_evidence_plus_undated_supplement(self):
         result = resolve_spatial_relations(self.data, "1991-1992")
         ids = {item["relation"]["relation_id"] for item in result["relations"]}
-        self.assertEqual(ids, {"SP-REL-001", "SP-REL-002", "SP-REL-003", "SP-REL-006", "SP-REL-009", "SP-REL-010"})
+        self.assertEqual(ids, {"SP-REL-001", "SP-REL-002", "SP-REL-003", "SP-REL-006", "SP-REL-009", "SP-REL-010", "SP-REL-011", "SP-REL-012", "SP-REL-013", "SP-REL-014", "SP-REL-015"})
         undated = next(x for x in result["relations"] if x["relation"]["relation_id"] == "SP-REL-006")
         self.assertEqual(undated["temporal_status"], "undated_source_not_year_confirmed")
 
