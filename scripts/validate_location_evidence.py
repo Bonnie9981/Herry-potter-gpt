@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def validate(data: dict, locations: dict, registry: dict) -> list[str]:
     errors = []
     location_ids = {item.get("location_id") for item in locations.get("locations", [])}
-    source_ids = {item.get("source_id") for item in registry.get("records", [])}
+    source_types = {item.get("source_id"): item.get("source_type") for item in registry.get("records", [])}
+    source_ids = set(source_types)
     seen = set()
     for index, record in enumerate(data.get("records", [])):
         label = f"records[{index}]"
@@ -24,10 +25,15 @@ def validate(data: dict, locations: dict, registry: dict) -> list[str]:
             errors.append(f"{label}: missing or unresolved entity_ids")
         if not record.get("source_ids") or any(x not in source_ids for x in record.get("source_ids", [])):
             errors.append(f"{label}: missing or unresolved source_ids")
+        referenced_types = {source_types.get(source_id) for source_id in record.get("source_ids", [])}
+        if record.get("source_type") not in referenced_types:
+            errors.append(f"{label}: source_type does not match referenced source registry")
         if record.get("source_type") == "secondary_reference" and record.get("verification_status") == "canon_confirmed":
             errors.append(f"{label}: secondary reference cannot independently establish canon")
-        if record.get("source_type") != "book_primary_source" and record.get("route_usable") is True:
+        if record.get("route_usable") is True and not referenced_types.issubset({"book_primary_source", "official_supplement"}):
             errors.append(f"{label}: non-primary evidence cannot directly authorize a canon route")
+        if record.get("verification_status") not in {"verified", "partially_verified", "unverified", "conflict", "not_applicable"}:
+            errors.append(f"{label}: invalid verification_status")
         if record.get("route_usable") not in (True, False):
             errors.append(f"{label}: route_usable must be explicit boolean")
         if not record.get("time_scope"):
