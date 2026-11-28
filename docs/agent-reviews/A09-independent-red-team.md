@@ -195,3 +195,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - #331 PASS：37 JSON、60 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83 source-line index；mechanics dry-run PASS。
 - 狀態種子覆蓋 40 人，但全數仍是 reference_seed_not_live；知識矩陣只給 self-only，不會誤把角色變成全知。
 - **紅隊仍維持 BLOCKED。** 尚未有 event-driven knowledge propagation、實際秘密持有人、NPC action scheduler、個人課表及完整位置圖。
+
+## 第十二輪：NPC 知識傳播引擎紅隊驗收（Agent Review Progress #340）
+- 8 項測試通過：未列入 perception 的參與者不會得到事件細節；報告者必須先持有資訊；接收者得到 hearsay 而非 confirmed；秘密未經逐次授權不能轉述；轉述不會自動傳給第三人。
+- #340 PASS：37 JSON、69 tests、29 原始物件互動回歸；NPC source index 40/40、catalogue 83/83；mechanics dry-run PASS。
+- 紅隊注意：引擎刻意不自行推算視線、聲音或注意力；若上游錯誤提供 perception list，仍可能錯誤賦予知識。必須補場景 perception resolver 並由位置圖／遮蔽物支持。
+- **BLOCKED 保持不變。** 沒有個別秘密持有人與日常自主排程，仍不能正式開局。
