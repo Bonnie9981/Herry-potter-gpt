@@ -43,7 +43,7 @@ class LocationPrimaryLocatorAuditTests(unittest.TestCase):
     def test_secondary_sources_cannot_be_declared_primary(self):
         row = self.audit["records"][0]
         row["candidate_primary_sources"] = ["SRC-HPLEX-GREAT-HALL"]
-        self.assertTrue(any("must reference book_primary_source" in error for error in validate(self.audit, self.evidence, self.registry)))
+        self.assertTrue(any("candidate sources must be book_primary_source or official_supplement" in error for error in validate(self.audit, self.evidence, self.registry)))
 
 
 if __name__ == "__main__":
