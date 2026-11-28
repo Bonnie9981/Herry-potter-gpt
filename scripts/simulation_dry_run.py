@@ -12,10 +12,12 @@ try:
     )
     from .world_clock import build_action_record
     from .location_spatial_resolver import resolve_spatial_relations
+    from .location_navigation import find_route
 except ImportError:  # direct execution: python scripts/simulation_dry_run.py
     from state_integrity import validate_action, validate_event_log, validate_inventory, validate_npc_record
     from world_clock import build_action_record
     from location_spatial_resolver import resolve_spatial_relations
+    from location_navigation import find_route
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,6 +45,12 @@ def run_dry_run() -> dict:
         raise AssertionError("later-year spatial evidence leaked into the 1991-1992 dry-run")
     if spatial_context["navigation_edges_created"] != 0:
         raise AssertionError("spatial evidence resolver must never create navigation edges")
+    location_data = json.loads((ROOT / "database" / "locations.json").read_text(encoding="utf-8"))
+    opening_route = find_route(location_data, "entrance_hall", "great_hall", simulation_date="1991-09-01")
+    if opening_route.get("route") != ["entrance_hall", "first_year_waiting_chamber", "great_hall"]:
+        raise AssertionError("PS7 date-scoped opening route failed")
+    if find_route(location_data, "entrance_hall", "great_hall", simulation_date="1991-09-02")["status"] != "no_verified_route":
+        raise AssertionError("PS7 scene-only route leaked beyond its evidenced date")
 
     event_id = "EVT-DRYRUN-001"
     action = build_action_record(
@@ -118,6 +126,8 @@ def run_dry_run() -> dict:
         "spatial_evidence_scope": "1991-1992; PASS",
         "spatial_relations_loaded": len(spatial_context["relations"]),
         "navigation_edges_created_by_resolver": spatial_context["navigation_edges_created"],
+        "date_scoped_opening_route": "1991-09-01; PASS",
+        "date_scoped_opening_route_minutes": opening_route["total_minutes"],
         "scope": "mechanics-only; synthetic locations and entities; no canon claims",
     }
 
