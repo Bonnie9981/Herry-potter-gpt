@@ -89,6 +89,7 @@ class LocationNavigationTests(unittest.TestCase):
         self.assertEqual(result["status"], "route_found")
         self.assertEqual(result["route"], ["entrance_hall", "first_year_waiting_chamber", "great_hall"])
         self.assertEqual(result["total_minutes"], 2)
+        self.assertEqual(result["simulation_date"], "1991-09-01")
 
     def test_date_scoped_route_is_not_available_without_date_or_on_another_date(self):
         import json
@@ -108,6 +109,22 @@ class LocationNavigationTests(unittest.TestCase):
         self.assertEqual(generic["usable_edge_count"], 0)
         self.assertEqual(dated["usable_edge_count"], 2)
         self.assertTrue(dated["route_graph_ready"])
+
+    def test_date_scoped_simulation_duration_requires_explicit_note(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
+        edge = actual["locations"][0]["connections"][0]
+        edge.pop("duration_note")
+        self.assertEqual(find_route(actual, "entrance_hall", "great_hall", simulation_date="1991-09-01")["status"], "no_verified_route")
+
+    def test_invalid_simulation_date_does_not_enable_scoped_edge(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
+        self.assertEqual(find_route(actual, "entrance_hall", "great_hall", simulation_date="not-a-date")["status"], "no_verified_route")
 
     def test_graph_audit_reports_unusable_edges(self):
         audit = audit_location_graph(self.data)
