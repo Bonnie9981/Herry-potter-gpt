@@ -71,7 +71,15 @@
       },
       "verification_status": "partially_verified",
       "canon_claim": "PS9 directly demonstrates the spell unlocking one locked door. Broader claims about magical locks or protective enchantments are not established by this scene.",
-      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_context": {
+        "context_type": "observed_spell_use",
+        "user_npc_id": "hermione_granger",
+        "target": "a locked classroom door",
+        "school_year": "1991-1992",
+        "source_scene": "Philosopher's Stone Chapter 9",
+        "instructional_status": "not shown as a taught classroom lesson"
+      }
     },
     {
       "spell_id": "colloportus",
@@ -432,7 +440,21 @@
       },
       "verification_status": "partially_verified",
       "canon_claim": "PS10 directly demonstrates first-year instruction and object levitation. The spell's full limits, weight ceiling and precision controls are not established by this scene.",
-      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE"
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_context": {
+        "context_type": "first_year_charms_lesson_and_later_emergency_use",
+        "teacher_npc_id": "filius_flitwick",
+        "known_student_npc_ids": [
+          "harry_potter",
+          "seamus_finnigan",
+          "ron_weasley",
+          "hermione_granger"
+        ],
+        "practice_target": "feather",
+        "school_year": "1991-1992",
+        "source_scene": "Philosopher's Stone Chapter 10",
+        "instructional_status": "explicitly taught and practised in first-year Charms"
+      }
     },
     {
       "spell_id": "furnunculus",
