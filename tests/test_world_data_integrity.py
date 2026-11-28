@@ -23,7 +23,11 @@ class WorldDataIntegrityTests(unittest.TestCase):
         self.assertTrue(all(x["spatial_group_id"] in groups for x in data["locations"]))
         recovered=next(x for x in data["locations"] if x["location_id"]=="common_room")
         self.assertEqual(recovered["spatial_group_id"],"recovered_unclassified")
-        self.assertTrue(all(x["connections"]==[] for x in data["locations"]))
+        edges = [edge for location in data["locations"] for edge in location["connections"]]
+        self.assertEqual(len(edges), 2)
+        self.assertEqual({edge["valid_dates"][0] for edge in edges}, {"1991-09-01"})
+        self.assertTrue(all(edge["duration_source_status"] == "simulation_rule" and edge["duration_note"] for edge in edges))
+        self.assertTrue(all(edge["status"] == "simulation_rule" for edge in edges))
         self.assertTrue(all(x["travel_time_estimate_minutes"] is None for x in data["locations"]))
     def test_npc_template_has_provenance_templates(self):
         data=json.loads((ROOT/"database/entity_templates.json").read_text(encoding="utf-8"))
