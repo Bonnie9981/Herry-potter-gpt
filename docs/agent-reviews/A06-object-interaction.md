@@ -21,3 +21,7 @@
 
 ## 修正
 - CI 已加入原始物件互動測試步驟；待 PR workflow 結果確認。
+## 修正追蹤（2026-11-28）
+- 原始 deterministic object scenario suite 已納入 PR GitHub Actions。
+- 最近一次 CI：29 tests PASS；新版資料／進度／遷移測試 23 tests PASS。
+- **狀態維持 PASS WITH NOTES：** 正式存檔物件與舊版 scenario engine 的 adapter 尚未完成。
