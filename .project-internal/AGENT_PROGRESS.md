@@ -133,3 +133,9 @@
 - 仍無已核實週課表／逐堂課日期／移動耗時，不能宣稱正式排課模擬完成。
 
 - 課程目錄新增 8 門科目的教師教學特徵摘要，逐筆綁定教職員來源並限制為部分證據；新增 provenance 測試。
+
+
+## 教師教學特徵驗收（Agent Review Progress #236，2026-11-28）
+- 30 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
+- 新版 41 tests PASS；原始物件互動 29 tests PASS。
+- 教師教學特徵來源與範圍限制通過測試；沒有生成虛構課表時間。
