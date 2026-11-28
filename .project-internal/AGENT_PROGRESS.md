@@ -74,7 +74,14 @@
 - 新增 `database/npc_fact_records.json`：22 筆核心人物逐條事實，綁定官方 Wizarding World 補充來源與原始學年索引，並標示時間範圍與主持限制。
 - 新增 `database/npc_relationship_reference.json`：9 條公開關係／職務邊、2 個部分群組；不將公開職務當成動態好感或信任。
 - source_registry 新增 7 筆 official_supplement 外部來源，與 book_primary_source 明確分層。
-- 新增人物索引、人物事實來源、關係端點與 profile-roster 一致性測試；最新 CI 尚待驗收。
+- 新增人物索引、人物事實來源、關係端點與 profile-roster 一致性測試；Agent Review Progress #185 PASS：29 JSON 檔驗證、40/40 NPC 來源行定位、37 tests、29 項原始物件互動回歸全部通過。人物事實與關係圖的來源／端點測試通過。
+
+## NPC 資料庫 CI 驗收（2026-11-28）
+- Agent Review Progress #185 PASS；Validate simulation data #100 PASS。
+- 29 JSON 檔通過；NPC source index 40/40 matched、0 unresolved。
+- 新版 37 tests PASS；原始物件互動 29 tests PASS。
+- 本輪驗收涵蓋人物參考檔與 roster 一致性、人物來源行定位、22 筆人物 claim 的來源與時間限制、9 條關係邊的端點與證據。
+- 以上只驗證參考資料層，不代表已建立活躍 NPC 狀態。
 
 ## 仍未解決的主要缺口
 1. npc_records 仍為空；1991-1992 參考 roster 不是活躍 NPC 狀態。選定 SIM 年代後，仍須建立核心角色狀態及來源支持的日程／知識。
