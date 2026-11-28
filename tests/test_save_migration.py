@@ -11,7 +11,7 @@ class SaveMigrationTests(unittest.TestCase):
           "player":{"name":"Test","pronouns":"they/them","house":"Ravenclaw",
                     "year":"1","attributes":{"mystery_stat":73},
                     "condition":"healthy","custom_extension":{"x":1}},
-          "world_clock":{"date":"1991-09-01","time":"08:00","weekday":"Sunday","term":"Autumn"},
+          "world_clock":{"date":"1991-09-01","time":"08:00","weekday":"Sunday","term":"Autumn","custom_clock_note":"preserve-me"},
           "inventory":[{"item_id":"wand","quantity":1}],
           "class_progress":[],"relationships":[],"quest_flags":{"intro":True},
           "event_log":[{"event_id":"e1"}],"pending_changes":[],"continuity_notes":[],
@@ -26,6 +26,7 @@ class SaveMigrationTests(unittest.TestCase):
         self.assertEqual(result["player"]["gender_or_pronouns"],"they/them")
         self.assertEqual(result["inventory"],self.legacy["inventory"])
         self.assertEqual(result["event_log"],self.legacy["event_log"])
+        self.assertEqual(result["legacy_fields"]["world_clock"]["custom_clock_note"],"preserve-me")
         self.assertEqual(result["legacy_fields"]["player_attributes"],{"mystery_stat":73})
         self.assertEqual(result["legacy_fields"]["player"]["custom_extension"],{"x":1})
         self.assertEqual(result["legacy_fields"]["top_level"]["custom_top_level"],{"keep":True})
