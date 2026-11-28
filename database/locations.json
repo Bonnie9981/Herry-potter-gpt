@@ -2,18 +2,195 @@
   "source": "Recovered conversation dated 2026-11-25 15:01 UTC",
   "source_status": "conversation-summary; not a verbatim original GPT export",
   "locations": [
-    {"location_id":"library","name":"圖書館","status":"confirmed_name","interactions":["自由探索","閱讀","調查","與 NPC 交談"],"first_event":{"exists":true,"content_status":"not_recovered"}},
-    {"location_id":"great_hall","name":"大廳","status":"confirmed_name","interactions":["自由探索","觀察","與 NPC 交談"]},
-    {"location_id":"courtyard","name":"庭院","status":"confirmed_name","interactions":["自由探索","觀察","與 NPC 交談"]},
-    {"location_id":"moving_staircase_corridor","name":"移動樓梯廊","status":"confirmed_name","interactions":["自由探索","移動","觀察"]},
-    {"location_id":"charms_classroom","name":"魔咒學教室","status":"confirmed_name","interactions":["上課","練習","調查","與 NPC 交談"]},
-    {"location_id":"greenhouse","name":"溫室","status":"confirmed_name","interactions":["自由探索","觀察","植物互動","與 NPC 交談"]},
-    {"location_id":"common_room","name":"交誼廳","status":"confirmed_name","interactions":["自由探索","休息","與 NPC 交談"]},
-    {"location_id":"black_lake","name":"黑湖","status":"confirmed_name","interactions":["自由探索","觀察","調查"]}
+    {
+      "location_id": "library",
+      "name": "圖書館",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "閱讀",
+        "調查",
+        "與 NPC 交談"
+      ],
+      "first_event": {
+        "exists": true,
+        "content_status": "not_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "great_hall",
+      "name": "大廳",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "觀察",
+        "與 NPC 交談"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "courtyard",
+      "name": "庭院",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "觀察",
+        "與 NPC 交談"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "moving_staircase_corridor",
+      "name": "移動樓梯廊",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "移動",
+        "觀察"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "charms_classroom",
+      "name": "魔咒學教室",
+      "status": "confirmed_name",
+      "interactions": [
+        "上課",
+        "練習",
+        "調查",
+        "與 NPC 交談"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "greenhouse",
+      "name": "溫室",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "觀察",
+        "植物互動",
+        "與 NPC 交談"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "common_room",
+      "name": "交誼廳",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "休息",
+        "與 NPC 交談"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    },
+    {
+      "location_id": "black_lake",
+      "name": "黑湖",
+      "status": "confirmed_name",
+      "interactions": [
+        "自由探索",
+        "觀察",
+        "調查"
+      ],
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [],
+      "provenance": "recovered_name_only"
+    }
   ],
   "notes": [
     "名稱來自舊對話可恢復摘要。",
     "具體地圖座標、路徑、房間連通、門禁與完整互動清單尚未恢復。",
     "不得將網站原型的碰撞、A* 尋路、虛擬搖桿或 3D 場景實作視為原版 GPT 規則。"
+  ],
+  "graph_schema": {
+    "parent_id": null,
+    "level": null,
+    "zone_type": "unknown",
+    "connections": [],
+    "travel_time_estimate_minutes": null,
+    "access_rules": [],
+    "opening_hours": null,
+    "visibility": "unknown",
+    "source_ids": [],
+    "note": "null/unknown means not established; empty connections does not mean inaccessible."
+  },
+  "movement_policy": [
+    "Only explicitly recorded connections may be treated as verified routes.",
+    "Unknown travel times must be narrated conservatively and marked as estimates; never claim canon precision.",
+    "A moving staircase or changing route must be represented as a time-dependent connection, not a permanent edge.",
+    "Access restrictions require source evidence or explicit simulation-rule provenance."
   ]
 }
