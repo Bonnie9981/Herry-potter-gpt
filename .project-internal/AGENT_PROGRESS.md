@@ -199,3 +199,12 @@
 - 第一次測試因測試門檻錯誤要求 staff routine 也至少 5 個階段而失敗；修正為 student 7 phases、staff 3 phases 後，完整測試通過。
 - 本輪新增 3 份資料檔及 6 項測試：40 位 NPC 狀態種子、40 人 self-only 知識矩陣、學生／教職員日常節奏框架。
 - 這仍是 reference bootstrap，不是 live SIM；位置、私人目標、秘密持有人、個人課表與記憶均未被預填。
+
+## 第五輪：事件驅動 NPC 知識傳播引擎（Agent Review Progress #340，2026-11-28）
+- 新增 `scripts/npc_knowledge.py`：`apply_observation` 只寫入明確指定給該 NPC 的感官觀察；不因參與事件就自動取得全部細節。
+- 新增 `deliver_report`：一位已持有資訊的 NPC 才能向一位明確對象轉述；接收方只得到 hearsay，不能被標記為已驗證事實；沒有自動群體或傳遞鏈擴散。
+- 秘密轉述預設拒絕；必須對該次傳遞明確授權，接收後仍標記 recipient_only，不能自動再轉述。
+- 新增 `knowledge_access` 敘事閘門，區分來源知識、傳聞、推論／信念、受限秘密與未知。
+- 新增 `engine/NPC_KNOWLEDGE_ENGINE.md` 執行契約與 8 項測試。
+- Agent Review Progress #340 PASS：37 JSON；新版 69 tests PASS；原始物件互動 29 tests PASS；NPC 40/40、catalogue 83/83 source index；mechanics dry-run PASS。Validate simulation data #163 PASS。
+- 限制：尚未自動計算視線、聲音、距離與注意力；上游場景引擎必須提供每位 NPC 的實際 perception list。秘密持有人名單仍未建立。
