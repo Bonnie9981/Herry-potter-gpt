@@ -28,7 +28,7 @@ class WorldInvariantTests(unittest.TestCase):
         self.assertTrue(any("duplicate" in e for e in errors))
         self.assertTrue(any("quantity" in e for e in errors))
     def test_single_item_cannot_have_owner_and_location(self):
-        self.assertTrue(validate_inventory([{"item_id":"book","owner_id":"npc","location_id":"library"}]))
+        self.assertTrue(validate_inventory([{"item_id":"book","holder_id":"npc","location_id":"library"}]))
     def test_duplicate_event_ids_rejected(self):
         self.assertTrue(validate_event_log([{"event_id":"e1"},{"event_id":"e1"}]))
     def test_action_duration_must_match_clock(self):
