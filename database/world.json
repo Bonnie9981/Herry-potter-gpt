@@ -25,7 +25,8 @@
     "schema": "schema.json",
     "source_registry": "source_registry.json",
     "spells": "spell_catalogue.json",
-    "curriculum": "curriculum/1991-1992.json"
+    "curriculum": "curriculum/1991-1992.json",
+    "hogwarts_reference": "hogwarts_reference.json"
   },
   "classes": [],
   "items": [],
