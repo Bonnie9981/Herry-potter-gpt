@@ -276,4 +276,5 @@
 - 將 PS7 新生等候室、GF17 大廳後方小前室、GF21 廚房走廊、PS8 地牢區域拆成四個獨立空間節點；地點節點由 38 增至 42。
 - 新增 database/location_spatial_relations.json，8 條有向／場景關係，分別保留 1991–1992、1992–1993、1994–1995 或未定年份的作者補充範圍。這是空間證據層，不是導航 connections；所有 travel_time_minutes、coordinates 均為 null，route_authorized=false。
 - 新增 spatial relation validator 與 7 項測試；primary locator validator 現在要求實際文本檢視紀錄與限制說明；CI 加入空間關係驗證與 artifact。
-- 本輪 CI 待新提交完成後更新。navigation graph 仍須維持 0 edges，直到有可用的 1991–1992 路線及可靠耗時證據。
+- **CI 驗收完成：** Agent Review Progress #520 PASS、Validate simulation data #252 PASS；40 個 JSON 檔通過；新版 unittest 139 tests PASS、原始物件互動 29 tests PASS；位置證據 9/9、原著章節 audit 9/9（8/9 直接檢視原著文本）、空間關係 8/8；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
+- 地點圖 42 nodes、0 edges、0 usable edges。空間關係 8 條已納入 world references，但不是導航邊；沒有任何旅行時間或座標被虛構。
