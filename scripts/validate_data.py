@@ -18,7 +18,7 @@ def main():
             for path in sorted(root.rglob("*.json")):
                 try: read(path); checked+=1
                 except Exception as exc: errors.append(f"{path.relative_to(ROOT)}: invalid JSON: {exc}")
-    required=["database/schema.json","database/world.json","database/npcs.json","database/locations.json","database/magic_system.json","database/simulation_modules.json","database/talent_catalogue.json","database/casting_profiles.json","database/potion_system.json","database/entity_templates.json","saves/SIM-TEMPLATE.json","tests/quality_gates.json","tests/agent_review_matrix.json"]
+    required=["database/schema.json","database/world.json","database/npcs.json","database/locations.json","database/magic_system.json","database/simulation_modules.json","database/talent_catalogue.json","database/casting_profiles.json","database/potion_system.json","database/entity_templates.json","saves/SIM-TEMPLATE.json","tests/quality_gates.json","tests/agent_review_matrix.json","database/source_registry.json"]
     for name in required:
         if not (ROOT/name).is_file(): errors.append(f"missing required file: {name}")
     def safe_read(name):
@@ -43,7 +43,7 @@ def main():
         for edge in item.get("connections",[]):
             target=edge if isinstance(edge,str) else edge.get("target_id")
             if target and target not in ids: errors.append(f"location {item.get('location_id')} has unresolved connection {target}")
-    # No confirmed NPC knowledge may be source-free.
+    # Source registry records must resolve to repository files.\n    registry=safe_read("database/source_registry.json")\n    source_ids=set()\n    for i,source in enumerate(registry.get("records",[])):\n        sid=source.get("source_id")\n        if not sid or sid in source_ids: errors.append(f"source_registry records[{i}] missing or duplicate source_id")\n        source_ids.add(sid)\n        source_path=source.get("path")\n        if source_path and not (ROOT/source_path).is_file(): errors.append(f"source_registry records[{i}] path does not resolve: {source_path}")\n    # No confirmed NPC knowledge may be source-free.
     npcs=safe_read("database/npcs.json")
     for i,npc in enumerate(npcs.get("npc_records",[])):
         knowledge=npc.get("knowledge",{})
