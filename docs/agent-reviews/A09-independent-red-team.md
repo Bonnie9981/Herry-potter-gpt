@@ -176,3 +176,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 自查原著章節後發現兩筆過度列入參與者：Quirrell 不應列為萬聖節女生盥洗室巨怪事件的現場參與者；Dumbledore 不在活板門地下最後對峙現場。
 - 已移除上述錯誤參與者，將最終事件描述拆清楚為地下關卡／最後對峙，另新增 Harry 在醫療翼醒來後與 Dumbledore 談話的後續事件。
 - 這項修正避免把「劇情相關人物」等同「現場參與者」，也將後續揭露限制在實際談話場景。
+
+### 15 節點時間線獨立複驗（Agent Review Progress #309，2026-11-28）
+- 對照第一集章節順序修正兩項參與者錯置：Quirrell 不在女生盥洗室巨怪事件現場；Dumbledore 不在活板門地下最後對峙現場。
+- 新增 Harry 醒來後於醫療翼與 Dumbledore 談話的後續節點，避免把後續揭露提前同步。
+- Agent Review Progress #309 PASS：34 JSON、54 tests、29 原始物件回歸；NPC 40/40、catalogue 83/83；dry-run PASS。
+- **紅隊仍維持 BLOCKED。** 地點路線圖、active NPC 狀態、真實日程、NPC 秘密持有人及完整自主決策仍未完成。
