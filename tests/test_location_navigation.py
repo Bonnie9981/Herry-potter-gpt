@@ -75,9 +75,39 @@ class LocationNavigationTests(unittest.TestCase):
         actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
         audit = audit_location_graph(actual)
         self.assertEqual(audit["location_count"], 42)
-        self.assertEqual(audit["edge_count"], 0)
+        self.assertEqual(audit["edge_count"], 2)
         self.assertEqual(audit["usable_edge_count"], 0)
         self.assertFalse(audit["route_graph_ready"])
+        self.assertEqual(len(audit["warnings"]), 2)
+
+    def test_date_scoped_ps7_route_is_available_only_on_1991_09_01(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
+        result = find_route(actual, "entrance_hall", "great_hall", simulation_date="1991-09-01")
+        self.assertEqual(result["status"], "route_found")
+        self.assertEqual(result["route"], ["entrance_hall", "first_year_waiting_chamber", "great_hall"])
+        self.assertEqual(result["total_minutes"], 2)
+
+    def test_date_scoped_route_is_not_available_without_date_or_on_another_date(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
+        self.assertEqual(find_route(actual, "entrance_hall", "great_hall")["status"], "no_verified_route")
+        self.assertEqual(find_route(actual, "entrance_hall", "great_hall", simulation_date="1991-09-02")["status"], "no_verified_route")
+
+    def test_date_scoped_graph_audit_requires_matching_date(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        actual = json.loads((root / "database/locations.json").read_text(encoding="utf-8"))
+        generic = audit_location_graph(actual)
+        dated = audit_location_graph(actual, simulation_date="1991-09-01")
+        self.assertEqual(generic["usable_edge_count"], 0)
+        self.assertEqual(dated["usable_edge_count"], 2)
+        self.assertTrue(dated["route_graph_ready"])
 
     def test_graph_audit_reports_unusable_edges(self):
         audit = audit_location_graph(self.data)
