@@ -66,3 +66,8 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新增三項測試及來源／四學院／幽靈一致性驗證。
 - 最新 Actions Agent Review Progress #102 與 Validate simulation data #56 均 PASS；32 個新版測試、29 個原始物件測試及 26 個 JSON 檔驗證通過。
 - 尚未解除 RT-A09-02：資料庫仍沒有足以計算路線的城堡連接圖。
+
+## 最新 CI 複查（2026-11-28）
+- Agent Review Progress #108 PASS；Validate simulation data #60 PASS。
+- 新版 32 tests PASS；原始物件互動 29 tests PASS；共 61 tests，26 個 JSON 檔驗證通過。
+- 開局裁決仍 BLOCKED：完整 NPC 活躍狀態、城堡路線圖、魔法百科來源定位及端到端主持 dry-run 尚未完成。
