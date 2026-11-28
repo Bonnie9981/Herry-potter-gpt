@@ -32,6 +32,7 @@ def main() -> int:
         "database/casting_profiles.json", "database/potion_system.json",
         "database/entity_templates.json", "database/source_registry.json",
         "database/spell_catalogue.json", "database/potion_catalogue.json",
+        "database/hogwarts_reference.json",
         "saves/SIM-TEMPLATE.json", "tests/quality_gates.json",
         "tests/agent_review_matrix.json"
     ]
@@ -87,6 +88,18 @@ def main() -> int:
         for source_id in item.get("source_ids", []):
             if source_id not in source_ids:
                 errors.append(f"locations[{i}] references unknown source_id {source_id}")
+
+    hogwarts = safe_read("database/hogwarts_reference.json")
+    for source_id in hogwarts.get("source_ids", []):
+        if source_id not in source_ids:
+            errors.append(f"hogwarts_reference references unknown source_id {source_id}")
+    house_ids = {house.get("house_id") for house in hogwarts.get("houses", [])}
+    if len(house_ids) != 4:
+        errors.append("hogwarts_reference must define exactly four houses")
+    ghost_ids = {ghost.get("ghost_id") for ghost in hogwarts.get("ghosts", [])}
+    for house in hogwarts.get("houses", []):
+        if house.get("ghost_id") not in ghost_ids:
+            errors.append(f"house {house.get('house_id')} references unknown house ghost")
 
     for catalogue_name, id_field, collection in (
         ("database/spell_catalogue.json", "spell_id", "spells"),
