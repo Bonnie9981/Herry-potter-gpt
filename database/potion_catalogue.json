@@ -33,7 +33,8 @@
         "chapter_title": "The Potions Master",
         "inspection_status": "primary_text_inspected",
         "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
-        "inspection_note": "PS8 describes weighing dried nettles, crushing snake fangs, stewing horned slugs, and Snape's warning that porcupine quills must be added only after removing the cauldron from the fire."
+        "inspection_note": "PS8 describes weighing dried nettles, crushing snake fangs, stewing horned slugs, and Snape's warning that porcupine quills must be added only after removing the cauldron from the fire.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locators are recorded; no edition-specific page number is inferred."
       },
       "verification_status": "partially_verified",
       "recipe_status": "partial_materials_and_operations_only",
@@ -380,7 +381,8 @@
         "chapter_title": "The Potions Master",
         "inspection_status": "primary_text_inspected",
         "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
-        "inspection_note": "Snape explains that asphodel and wormwood make a sleeping potion known as the Draught of Living Death; no complete recipe is given."
+        "inspection_note": "Snape explains that asphodel and wormwood make a sleeping potion known as the Draught of Living Death; no complete recipe is given.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locators are recorded; no edition-specific page number is inferred."
       },
       "verification_status": "partially_verified",
       "recipe_status": "partial_components_only",
