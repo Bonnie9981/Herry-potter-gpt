@@ -285,4 +285,5 @@
 - 未定年份的 Rowling 作者補充只以 undated_source_not_year_confirmed 標示，不冒充某學年已核實的當前狀態。
 - Resolver 只回傳來源化空間證據，不產生導航 edge、移動事件、座標、通行授權或 travel time。
 - 新增 engine/LOCATION_SPATIAL_RELATIONS.md 與 6 項測試，驗證學年隔離、端點方向、未定年份與 no-route side effect。
-- CI 新增 resolver script 變更觸發路徑；本輪 CI 待執行。
+- CI 新增 resolver script 變更觸發路徑，並把 1991–1992 空間證據解析整合進 isolated mechanics dry-run；dry-run 斷言 PS7／PS8 三條關係可用、後續學年 GF／CS 關係不得洩漏，resolver 不建立任何 navigation edge。
+- **CI 驗收完成：** Agent Review Progress #543 PASS、Validate simulation data #265 PASS；40 JSON、145 tests、29 原始物件互動回歸通過；定位 9/9（8/9 直接檢視原著文本）、空間關係 8/8；NPC 40/40、catalogue 83/83；isolated dry-run PASS，空間年份隔離 PASS。
