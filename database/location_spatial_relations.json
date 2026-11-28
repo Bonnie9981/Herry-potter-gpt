@@ -1,0 +1,144 @@
+{
+  "version": "1.0.0",
+  "purpose": "A source-backed spatial relation layer that preserves scene order, room identity, and school-year scope without inventing route geometry or travel duration.",
+  "policy": [
+    "Spatial relations are not navigation edges and never authorize movement by themselves.",
+    "A described room sequence is recorded as an observed scene transition, not a measured route.",
+    "School-year scope is mandatory where evidence comes from a later-year scene.",
+    "Undated authorial supplements retain undated scope; do not silently assign them to a particular school year.",
+    "Unknown geometry, exact floor, coordinates, distance, access state and travel time remain null or unstated."
+  ],
+  "records": [
+    {
+      "relation_id": "SP-REL-001",
+      "from_id": "entrance_hall",
+      "relation_type": "scene_transition",
+      "to_id": "first_year_waiting_chamber",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "McGonagall leads the first-years from the Entrance Hall into a small empty chamber off the hall.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-002",
+      "from_id": "first_year_waiting_chamber",
+      "relation_type": "scene_transition",
+      "to_id": "great_hall",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The first-years leave the chamber, cross the hall and pass through double doors into the Great Hall.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-003",
+      "from_id": "potions_classroom",
+      "relation_type": "located_within",
+      "to_id": "dungeon_area",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1991-1992"
+      ],
+      "time_scope": "1991–1992; Philosopher's Stone Chapter 8",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The novel states that Potions lessons take place down in one of the dungeons; no specific dungeon chamber or Entrance Hall route is identified.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-004",
+      "from_id": "entrance_hall",
+      "relation_type": "descends_to_corridor",
+      "to_id": "kitchen_corridor",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1994-1995"
+      ],
+      "time_scope": "Goblet of Fire Chapters 17 and 21; fourth-year scenes",
+      "source_ids": [
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The door to the right of the Entrance Hall marble staircase leads down stone steps; Chapter 21 revisits the door and follows the descent to the broad corridor.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-005",
+      "from_id": "kitchen_corridor",
+      "relation_type": "contains_entrance_to",
+      "to_id": "kitchens",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1994-1995"
+      ],
+      "time_scope": "Goblet of Fire Chapter 21; fourth-year scene",
+      "source_ids": [
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "The corridor has the still-life fruit painting; the pear transforms into a handle that opens the kitchen entrance.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-006",
+      "from_id": "kitchen_corridor",
+      "relation_type": "shares_corridor_with_entrance_to",
+      "to_id": "hufflepuff_basement",
+      "direction": "from_to",
+      "applicable_school_years": [],
+      "time_scope": "Undated J.K. Rowling authorial supplement; Hufflepuff Common Room",
+      "source_ids": [
+        "SRC-WW-HUFFLEPUFF-COMMON-ROOM"
+      ],
+      "verification_status": "authorial_supplement_inspected",
+      "evidence_summary": "Rowling places the Hufflepuff common-room entrance in the same corridor as the Hogwarts kitchens.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    },
+    {
+      "relation_id": "SP-REL-007",
+      "from_id": "great_hall",
+      "relation_type": "connected_by_door_to",
+      "to_id": "antechamber_of_great_hall",
+      "direction": "from_to",
+      "applicable_school_years": [
+        "1994-1995"
+      ],
+      "time_scope": "Goblet of Fire Chapter 17; fourth-year scene",
+      "source_ids": [
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "verification_status": "primary_text_inspected",
+      "evidence_summary": "A door behind the teachers' table opens from the Great Hall into a smaller room with a fireplace and portraits.",
+      "route_authorized": false,
+      "travel_time_minutes": null,
+      "coordinates": null
+    }
+  ]
+}
