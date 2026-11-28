@@ -1,0 +1,215 @@
+{
+  "source": "original/global/systems/talent/talent-catalogue.md",
+  "source_status": "verbatim-source-preserved; structured-index",
+  "scale": {
+    "min": 0,
+    "max": 100
+  },
+  "rule": "天賦影響學習速度、感知、控制潛質或特定領域直覺，不等於已學會；天賦滿分不提供缺失知識。",
+  "talents": [
+    {
+      "name": "邏輯推理",
+      "effect": "因果分析、演繹、排除矛盾",
+      "high_score_expression": "快速拆解複雜問題",
+      "does_not_grant": "缺失的事實"
+    },
+    {
+      "name": "記憶力",
+      "effect": "編碼、保存、提取資訊",
+      "high_score_expression": "接觸後近乎精確記憶",
+      "does_not_grant": "未讀過的書"
+    },
+    {
+      "name": "模式辨識",
+      "effect": "從大量訊息發現規律",
+      "high_score_expression": "快速察覺隱藏模式",
+      "does_not_grant": "模式背後的全部解釋"
+    },
+    {
+      "name": "空間想像",
+      "effect": "三維結構、方向與形態操作",
+      "high_score_expression": "心中精準旋轉複雜結構",
+      "does_not_grant": "變形術知識"
+    },
+    {
+      "name": "創造力",
+      "effect": "新方法、新組合與假設",
+      "high_score_expression": "快速提出原創解法",
+      "does_not_grant": "解法必定正確或可行"
+    },
+    {
+      "name": "專注力",
+      "effect": "長時間維持注意",
+      "high_score_expression": "長時間精細作業",
+      "does_not_grant": "不受疼痛、疲勞影響"
+    },
+    {
+      "name": "魔法感知",
+      "effect": "感受魔力與魔法異常",
+      "high_score_expression": "察覺細微魔法變化",
+      "does_not_grant": "自動辨識所有來源"
+    },
+    {
+      "name": "魔法直覺",
+      "effect": "理解魔法作用與結構",
+      "high_score_expression": "接觸後迅速抓到原理",
+      "does_not_grant": "未接觸的秘密與歷史"
+    },
+    {
+      "name": "魔力控制",
+      "effect": "精細調整魔力",
+      "high_score_expression": "極細微、穩定地控制輸出",
+      "does_not_grant": "最大輸出必然很高"
+    },
+    {
+      "name": "魔力輸出潛質",
+      "effect": "可調動的魔力輸出上限",
+      "high_score_expression": "高輸出潛力",
+      "does_not_grant": "精準控制"
+    },
+    {
+      "name": "施法速度",
+      "effect": "完成施法所需時間",
+      "high_score_expression": "快速施法",
+      "does_not_grant": "未學會的咒語"
+    },
+    {
+      "name": "施法穩定性",
+      "effect": "重複施法一致性",
+      "high_score_expression": "多次施法結果高度一致",
+      "does_not_grant": "每次都成功"
+    },
+    {
+      "name": "精細操作",
+      "effect": "小幅度、複雜操作",
+      "high_score_expression": "極高精度的微調",
+      "does_not_grant": "操作原理知識"
+    },
+    {
+      "name": "魔法適應力",
+      "effect": "適應陌生魔法條件",
+      "high_score_expression": "快速適應新環境與新機制",
+      "does_not_grant": "無限抵抗力"
+    },
+    {
+      "name": "變形學天賦",
+      "effect": "形態、本質轉換的理解與操控",
+      "high_score_expression": "快速理解變形結構",
+      "does_not_grant": "未學過的變形咒與理論"
+    },
+    {
+      "name": "符咒學天賦",
+      "effect": "附加效果、功能性魔法的理解",
+      "high_score_expression": "快速掌握新型符咒原理",
+      "does_not_grant": "自動知道所有咒語"
+    },
+    {
+      "name": "魔藥學天賦",
+      "effect": "材料、步驟、火候與誤差判斷",
+      "high_score_expression": "高效率調整已知配方",
+      "does_not_grant": "未知配方與材料"
+    },
+    {
+      "name": "黑魔法防禦天賦",
+      "effect": "威脅辨識、反制思考與防禦施法",
+      "high_score_expression": "快速判斷危險並選擇反制",
+      "does_not_grant": "實戰經驗與所有反咒"
+    },
+    {
+      "name": "魔法史天賦",
+      "effect": "歷史脈絡與史料分析",
+      "high_score_expression": "快速整理複雜史料",
+      "does_not_grant": "未讀史料內容"
+    },
+    {
+      "name": "天文學天賦",
+      "effect": "觀測、計算與星象辨識",
+      "high_score_expression": "精準觀測與推算",
+      "does_not_grant": "占卜或預言能力"
+    },
+    {
+      "name": "藥草學天賦",
+      "effect": "植物辨識、照護與反應觀察",
+      "high_score_expression": "快速理解植物需求",
+      "does_not_grant": "未接觸植物的知識"
+    },
+    {
+      "name": "飛行天賦",
+      "effect": "平衡、反應、空間與掃帚操控",
+      "high_score_expression": "本能般操控飛行",
+      "does_not_grant": "魁地奇戰術與球技"
+    },
+    {
+      "name": "魁地奇專項",
+      "effect": "依追蹤手、打擊手、搜捕手、守門員等細分",
+      "high_score_expression": "該位置頂尖潛質",
+      "does_not_grant": "團隊默契與比賽經驗"
+    },
+    {
+      "name": "奇獸飼育天賦",
+      "effect": "動物行為觀察、風險判讀與照護",
+      "high_score_expression": "快速讀懂生物行為",
+      "does_not_grant": "所有魔法生物知識"
+    },
+    {
+      "name": "麻瓜研究天賦",
+      "effect": "理解麻瓜科技、制度與文化",
+      "high_score_expression": "快速吸收跨文化資訊",
+      "does_not_grant": "未接觸的麻瓜知識"
+    },
+    {
+      "name": "占卜技巧天賦",
+      "effect": "象徵解讀、觀察與詮釋",
+      "high_score_expression": "擅長解讀占卜線索",
+      "does_not_grant": "真正預言能力"
+    },
+    {
+      "name": "預言天賦",
+      "effect": "非自主或半自主的未來片段感知",
+      "high_score_expression": "可能無師自通出現預兆",
+      "does_not_grant": "任意預知、必然準確"
+    },
+    {
+      "name": "算術占卜天賦",
+      "effect": "數字模式、數理推算與魔法數值",
+      "high_score_expression": "快速掌握複雜推算",
+      "does_not_grant": "占卜學預言"
+    },
+    {
+      "name": "古代神秘文字天賦",
+      "effect": "古文字模式與語言結構理解",
+      "high_score_expression": "快速辨識陌生文字規律",
+      "does_not_grant": "未見過文本的翻譯內容"
+    },
+    {
+      "name": "鍊金術天賦",
+      "effect": "物質轉化、魔法材料與複合系統理解",
+      "high_score_expression": "快速掌握複雜理論",
+      "does_not_grant": "魔法石等特殊材料或成果"
+    },
+    {
+      "name": "破心術潛質",
+      "effect": "探查心智的適性",
+      "high_score_expression": "更容易學習相關技術",
+      "does_not_grant": "未經學習即可讀取所有思想"
+    },
+    {
+      "name": "大腦封閉術潛質",
+      "effect": "心智防護與情緒控制適性",
+      "high_score_expression": "更容易建立防護",
+      "does_not_grant": "絕對不受侵入"
+    },
+    {
+      "name": "護法咒適性",
+      "effect": "施展護法咒的情緒與魔力適性",
+      "high_score_expression": "較容易形成穩定護法",
+      "does_not_grant": "未學咒語、無需正面記憶"
+    },
+    {
+      "name": "阿尼馬格斯適性",
+      "effect": "特殊變形的適應條件",
+      "high_score_expression": "可能較適合完成訓練",
+      "does_not_grant": "自動成為阿尼馬格斯"
+    }
+  ]
+}
