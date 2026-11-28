@@ -239,7 +239,8 @@
         "justin_finch_fletchley",
         "draco_malfoy",
         "vincent_crabbe",
-        "gregory_goyle"
+        "gregory_goyle",
+        "percy_weasley"
       ],
       "participant_groups": [
         "first_year_students_1991_incomplete_roster",
@@ -301,7 +302,8 @@
           "claim": "A hook-nosed teacher at the High Table looks directly at Harry; Harry experiences a sharp pain in his scar. Harry has not yet identified the teacher by name.",
           "source_ids": [
             "SRC-BOOK-PHILOSOPHERS-STONE"
-          ]
+          ],
+          "source_event_id": "SCENE-PS7-007"
         },
         {
           "knowledge_event_id": "PS7-KNOW-002",
@@ -311,7 +313,8 @@
           "claim": "The teacher is Professor Snape, who teaches Potions and is Head of Slytherin House.",
           "source_ids": [
             "SRC-BOOK-PHILOSOPHERS-STONE"
-          ]
+          ],
+          "source_event_id": "SCENE-PS7-007"
         }
       ],
       "evidence_summary": "The first-years enter the Great Hall for Sorting and the start-of-term banquet. The scene explicitly records the listed students' house assignments. Harry later asks Percy about the hook-nosed teacher, and Percy identifies Snape and his school role.",
