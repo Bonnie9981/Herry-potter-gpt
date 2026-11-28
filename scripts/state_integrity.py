@@ -5,7 +5,7 @@ import math
 import re
 
 TIME_RE = re.compile(r"^(?:[01]\d|2[0-3]):[0-5]\d$")
-KNOWN_KINDS = {"observed", "heard", "reported", "inferred", "belief", "rumor"}
+KNOWN_KINDS = {"observed", "heard", "reported", "inferred", "belief", "rumor", "unknown"}
 
 def validate_npc_record(npc: dict) -> list[str]:
     errors=[]
@@ -17,10 +17,19 @@ def validate_npc_record(npc: dict) -> list[str]:
                 errors.append(f"{npc_id}.{group}[{index}] must be a structured object")
                 continue
             kind=item.get("knowledge_type","unknown")
-            if item.get("claim") and (group in ("confirmed","secrets") or kind != "unknown") and not any(item.get(k) for k in ("source_id","source_person_id","source_event_id")):
+            has_claim=bool(item.get("claim"))
+            has_source=any(item.get(k) for k in ("source_id","source_person_id","source_event_id","source_document_id"))
+            if kind not in KNOWN_KINDS:
+                errors.append(f"{npc_id}.{group}[{index}] has invalid knowledge_type")
+            if has_claim and kind != "unknown" and not has_source:
                 errors.append(f"{npc_id}.{group}[{index}] has no knowledge provenance")
+            if has_claim and kind != "unknown" and not any(item.get(k) for k in ("acquisition_channel","source_type")):
+                errors.append(f"{npc_id}.{group}[{index}] has no acquisition channel")
             if kind=="inferred" and not item.get("inference_basis"):
                 errors.append(f"{npc_id}.{group}[{index}] inference has no basis")
+            confidence=item.get("confidence")
+            if confidence is not None and (isinstance(confidence,bool) or not isinstance(confidence,(int,float)) or not 0 <= confidence <= 1):
+                errors.append(f"{npc_id}.{group}[{index}] confidence must be between 0 and 1")
             if group=="secrets" or item.get("is_secret"):
                 if not item.get("is_secret") or not item.get("disclosure_conditions"):
                     errors.append(f"{npc_id}.{group}[{index}] secret lacks disclosure conditions")
