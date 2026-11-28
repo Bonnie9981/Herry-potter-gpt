@@ -39,6 +39,8 @@ jobs:
         run: python scripts/check_agent_progress.py
       - name: Run migration and world integrity tests
         run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Run original object-interaction regression suite
+        run: python -m unittest discover -s original/tests -p 'test_item_scenarios.py' -v
       - name: Create progress snapshot
         run: |
           mkdir -p build
