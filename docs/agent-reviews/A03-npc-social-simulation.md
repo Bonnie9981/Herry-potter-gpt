@@ -91,3 +91,10 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - dry-run 曾因測試 NPC knowledge 未填 acquisition_channel 失敗；補齊 fixture 後通過。
 - 新增兩項 validator regression tests；Agent Review Progress #275 PASS：33 JSON、50 tests、29 原始物件互動回歸；40/40 NPC locator、83/83 catalogue source locator。
 - **A03 結論：PASS WITH NOTES。** 知識資料結構與驗證器已落地；仍未建立實際 NPC active knowledge、個人日程與離屏自主決策。
+
+## 第四輪：NPC 初始狀態與個體知識基線（2026-11-28）
+- 新增 40 位 roster NPC 的狀態種子，但刻意標記為 `reference_seed_not_live`：未選定實際 SIM 起始時間前，current location、activity、condition、private goals、memory、relationships 與 personal schedule 不可填值。
+- 新增 self-only knowledge matrix：每人只預置自己可直接知道的身份／職務／學院／年級；未授權任何跨 NPC 知識或劇情秘密。世界資料庫中存在某秘密不代表角色知道。
+- 新增學生／教職員 coarse daily-routine framework；只記活動階段，不給未核實的鐘點。原始 timetable policy 也明示完整週課表無法由小說還原。
+- 新增 5 項 bootstrap 測試，並直接呼叫 `validate_npc_record` 檢查所有種子能通過執行期 NPC 契約。
+- **A03 結論仍為 PASS WITH NOTES。** 這是狀態初始化和知識邊界的基礎，不是 NPC 已能離屏自主生活；下一步需做事件驅動知識傳播與 NPC action scheduler。
