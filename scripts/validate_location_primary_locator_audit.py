@@ -84,7 +84,7 @@ def main() -> int:
     errors = validate(audit, evidence, registry)
     print(f"Audited {len(audit.get('records', []))} chapter-locator records.")
     if errors:
-        print("\\n".join(errors))
+        print(chr(10).join(errors))
         return 1
     inspected = sum(bool(row.get("primary_text_checked")) for row in audit.get("records", []))
     print(f"Directly inspected primary text for {inspected} of {len(audit.get('records', []))} claims.")
