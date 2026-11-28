@@ -77,3 +77,10 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 30 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
 - 新版 41 tests PASS；原始物件互動 29 tests PASS。
 - 教師教學特徵的來源 ID 與範圍限制測試通過；週課表仍保持未知，沒有新增虛構時段。
+
+## 第三輪：1991–1992 第一集事件時間線（2026-11-28）
+- 新增 `database/world_event_timeline_1991-1992.json`：建立 14 個按原著章節排序的事件節點，涵蓋 1991 年夏季至 1992 學年結束。
+- 日期只在有依據時填入：Harry 生日 7/31、開學 9/1、萬聖節 10/31、聖誕節 12/25；其餘使用 relative_order、month_or_season 或 unknown，date 保持 null。
+- 新增 8 個第一集章節可確認的場景名稱，標記為 novel_chapter_reference_only；沒有補造樓層、路線、座標或移動時間。
+- 每筆事件有章節定位、參與者、來源及主持限制；timeline 不自動把事件內容寫入 NPC 知識。
+- 新增事件唯一性、來源／人物／地點端點、日期精度與知識隔離測試；CI 待驗收。
