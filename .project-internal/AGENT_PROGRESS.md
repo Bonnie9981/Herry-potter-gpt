@@ -178,3 +178,9 @@
 - 自查章節後發現巨怪事件不應列 Quirrell 為女生盥洗室現場參與者，地下最後對峙也不應列 Dumbledore 為現場參與者。
 - 已修正兩筆 participants，將地下關卡與 Harry 獨自面對 Quirrell 的階段寫清楚，新增醫療翼醒來後 Harry 與 Dumbledore 談話事件（order 15）。
 - 本次為來源閱讀後的人工紅隊修正，待 CI 重新驗收。
+
+### 15 節點事件時間線最終驗收（Agent Review Progress #309，2026-11-28）
+- 紅隊修正巨怪事件與地下最後對峙的現場參與者，並新增醫療翼後續談話節點；事件數由 14 擴充至 15。
+- Agent Review Progress #309 PASS：34 JSON；新版 54 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40；catalogue source index 83/83；isolated mechanics dry-run PASS。
+- Validate simulation data #151 PASS。
+- 仍未解：完整日曆／課表、精確城堡路線、NPC active states、秘密持有人清單及完整離屏自主決策。
