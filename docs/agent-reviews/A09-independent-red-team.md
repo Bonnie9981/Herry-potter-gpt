@@ -260,5 +260,5 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 找出並修正高風險錯誤：PS8 的「Potions lessons took place down in one of the dungeons」不代表 Entrance Hall 有一條直達 Potions classroom 的特定門。原 evidence 已移除這個虛構通路。
 - Slytherin common room 現有 CS12 原著定位：地下房間、藏在石牆後；不代表它直接連到 Entrance Hall，也不代表 1991–1992 route。
 - 新增四個原著描述空間節點與 8 條 temporal-scoped spatial relations。所有 relation 明確 route_authorized=false、travel_time_minutes=null、coordinates=null，且不寫入 locations[].connections。
-- 新增 validator 與測試，確保端點、來源型別、學年、未知耗時／座標與路線授權閘門。
+- 新增 validator 與測試，確保端點、來源型別、學年、未知耗時／座標與路線授權閘門。CI #520／#252 PASS：40 JSON、139 tests、29 原始物件回歸；定位 9/9、空間關係 8/8；42 nodes、0 navigation edges。
 - **紅隊裁決：RT-A09-02 仍 P1，開局 BLOCKED。** 這輪改善空間資料可信度與粒度，但沒有製造可計算路線，也沒有 active NPC position、日程或完整感知幾何。
