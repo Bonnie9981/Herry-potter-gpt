@@ -70,3 +70,5 @@ database/world.json、database/locations.json、original/global/hogwarts/curricu
 - 新版 40 tests PASS；原始物件互動 29 tests PASS。
 - lesson catalogue 的 13 科來源 ID、任課教師 ID、年級門檻與週課表 unknown/null 邊界測試通過。
 - **仍 FAIL：** 沒有經來源核實的每週鐘點表、逐堂課日期及移動圖；不能進行精確缺課／到課時間模擬。
+
+- 另為 8 門有來源摘要的科目補上教師教學特徵證據（如 McGonagall 重視規矩、Flitwick 教學細緻、Snape 嚴厲、Hooch 重視飛行安全）；每筆連結教職員來源並註明不是完整教學風格，不將摘要寫成固定台詞或每堂課腳本。
