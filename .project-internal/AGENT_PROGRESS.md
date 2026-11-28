@@ -237,3 +237,12 @@
 - **CI 驗收完成：** Agent Review Progress #391 PASS、Validate simulation data #186 PASS。37 個 JSON 檔驗證通過；新版 unittest 107 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
 - 16 項行動規劃測試涵蓋 schedule／goal／location／knowledge／evidence／source status／priority conflict／純函式無副作用。
 - **A03 維持 PASS WITH NOTES；A09 開局仍 BLOCKED。** 目前 roster 沒有完整 active goals、日程與位置，故沒有任何正典 NPC 被賦予自主行動；本輪建立的是決策閘門，不是完整離屏自主生活。
+
+
+## 第十六輪：來源受限的地點導航引擎（2026-11-28）
+- 實際盤點 `database/locations.json`：38 個地點、7 個空間群組、0 條 connections；因此不可能誠實地計算目前霍格華茲的任何兩點路線。
+- 對照 `original/global/hogwarts/locations.md`：它提供地點分類與部分入口描述，但未提供可重建的逐點樓層圖、完整相鄰關係或移動耗時。未把群組分類轉成虛構路線。
+- 新增 `scripts/location_navigation.py`：以有向圖 Dijkstra 找最短時間路徑；只接受明確標記的可信邊，且每條邊都必須有 source/rule ID。移動樓梯未確認對齊、門禁未知／未授權、通道封閉或未驗證時拒絕通行；不自動補反向邊。
+- 新增 `scripts/audit_location_graph.py`、`engine/LOCATION_NAVIGATION.md` 與導航測試，包含最短路徑、方向性、未知路線、門禁、封閉通道、移動樓梯與來源缺失。
+- 加入來源登錄 `SRC-SIM-LOCATION-ROUTE-RULES`，明確區分模擬器路線規則與正典地圖來源。
+- **待 CI 驗收。** 目前 38 個地點的 connections 仍為空，導航引擎可測但沒有真實路線可查。這輪沒有添加任何推測的樓層、走廊、門或移動時間。
