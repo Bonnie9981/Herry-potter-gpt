@@ -513,6 +513,51 @@
       "locator": "whole_document",
       "verification_status": "partially_verified",
       "scope": "奇獸飼育學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-WW-WEASLEY-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Weasley family composition, Arthur/Molly and their seven children; retrospective facts must be time-gated",
+      "url": "https://www.harrypotter.com/fact-file/magical-miscellany/the-weasleys"
+    },
+    {
+      "source_id": "SRC-WW-SACRED-28",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World feature; external source",
+      "verification_status": "partially_verified",
+      "scope": "Sacred Twenty-Eight family background and selected Longbottom/Malfoy/Weasley/Prewett facts; retrospective facts must be time-gated",
+      "url": "https://www.harrypotter.com/features/who-are-the-sacred-twenty-eight"
+    },
+    {
+      "source_id": "SRC-WW-MALFOY-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World feature; external source",
+      "verification_status": "partially_verified",
+      "scope": "Malfoy family members, Draco as only child of Lucius and Narcissa, historical family details",
+      "url": "https://www.harrypotter.com/features/harry-potter-101-the-malfoy-family"
+    },
+    {
+      "source_id": "SRC-WW-POTTER-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "J.K. Rowling writing hosted by Wizarding World; external source",
+      "verification_status": "partially_verified",
+      "scope": "Potter lineage and James's parents Fleamont and Euphemia; later genealogy must be time-gated",
+      "url": "https://www.harrypotter.com/pt/writing-by-jk-rowling/the-potter-family"
+    },
+    {
+      "source_id": "SRC-WW-DURSLEY-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World feature; external source",
+      "verification_status": "partially_verified",
+      "scope": "Petunia as Lily's sister, Petunia/Vernon marriage and Dudley as their son; Harry's aunt/uncle/cousin relationships",
+      "url": "https://www.harrypotter.com/features/why-did-harry-potter-live-with-the-dursleys"
     }
   ],
   "claim_record_template": {
