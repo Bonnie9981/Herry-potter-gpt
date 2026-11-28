@@ -27,7 +27,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "castle_public_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index_cross_reference",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "主要公共空間／圖書館"
+      }
     },
     {
       "location_id": "great_hall",
@@ -49,7 +55,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "castle_public_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index_cross_reference",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "主要公共空間／大廳"
+      }
     },
     {
       "location_id": "courtyard",
@@ -71,7 +83,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "castle_public_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index_cross_reference",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "主要公共空間／庭院"
+      }
     },
     {
       "location_id": "moving_staircase_corridor",
@@ -93,7 +111,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "recovered_unclassified",
+      "spatial_group_evidence": {
+        "kind": "recovered_name_only",
+        "source_id": "SRC-LOCATION-RECOVERY",
+        "locator": "移動樓梯與走廊位置未定位"
+      }
     },
     {
       "location_id": "charms_classroom",
@@ -116,7 +140,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index_cross_reference",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／符咒學教室"
+      }
     },
     {
       "location_id": "greenhouse",
@@ -139,7 +169,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "hogwarts_grounds",
+      "spatial_group_evidence": {
+        "kind": "original_project_index_cross_reference",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "校園周邊／溫室群"
+      }
     },
     {
       "location_id": "common_room",
@@ -161,7 +197,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "recovered_unclassified",
+      "spatial_group_evidence": {
+        "kind": "recovered_name_only",
+        "source_id": "SRC-LOCATION-RECOVERY",
+        "locator": "未指定學院的交誼廳名稱"
+      }
     },
     {
       "location_id": "black_lake",
@@ -183,7 +225,13 @@
       "source_ids": [
         "SRC-LOCATION-RECOVERY"
       ],
-      "provenance": "recovered_name_only"
+      "provenance": "recovered_name_only",
+      "spatial_group_id": "hogwarts_grounds",
+      "spatial_group_evidence": {
+        "kind": "original_project_index_cross_reference",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "校園周邊／黑湖"
+      }
     },
     {
       "location_id": "entrance_hall",
@@ -202,7 +250,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_public_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "主要公共空間／入口大廳"
+      }
     },
     {
       "location_id": "infirmary",
@@ -221,7 +275,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_public_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "主要公共空間／醫療翼"
+      }
     },
     {
       "location_id": "classroom_corridors",
@@ -240,7 +300,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_public_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "主要公共空間／禮堂與教室走廊"
+      }
     },
     {
       "location_id": "gryffindor_tower",
@@ -259,7 +325,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_common_rooms",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "學院交誼廳／葛來分多塔"
+      }
     },
     {
       "location_id": "hufflepuff_basement",
@@ -278,7 +350,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_common_rooms",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "學院交誼廳／赫夫帕夫地下室"
+      }
     },
     {
       "location_id": "ravenclaw_tower",
@@ -297,7 +375,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_common_rooms",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "學院交誼廳／雷文克勞西塔樓"
+      }
     },
     {
       "location_id": "slytherin_dungeons",
@@ -316,7 +400,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_common_rooms",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "學院交誼廳／史萊哲林地牢"
+      }
     },
     {
       "location_id": "transfiguration_classroom",
@@ -335,7 +425,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／變形學教室"
+      }
     },
     {
       "location_id": "potions_classroom",
@@ -354,7 +450,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／魔藥學教室"
+      }
     },
     {
       "location_id": "dungeon_storage",
@@ -373,7 +475,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／地牢儲藏室"
+      }
     },
     {
       "location_id": "astronomy_tower",
@@ -392,7 +500,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／天文塔"
+      }
     },
     {
       "location_id": "defence_classroom",
@@ -411,7 +525,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／黑魔法防禦術教室"
+      }
     },
     {
       "location_id": "history_classroom",
@@ -430,7 +550,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／魔法史教室"
+      }
     },
     {
       "location_id": "flying_grounds",
@@ -449,7 +575,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "hogwarts_grounds",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／飛行場地"
+      }
     },
     {
       "location_id": "quidditch_pitch",
@@ -468,7 +600,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "hogwarts_grounds",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／魁地奇球場"
+      }
     },
     {
       "location_id": "headmasters_office",
@@ -487,7 +625,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／校長室"
+      }
     },
     {
       "location_id": "teachers_offices",
@@ -506,7 +650,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／教師辦公室"
+      }
     },
     {
       "location_id": "kitchens",
@@ -525,7 +675,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "castle_teaching_spaces",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "教學與專用空間／廚房與家養小精靈工作區"
+      }
     },
     {
       "location_id": "forbidden_forest",
@@ -544,7 +700,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "hogwarts_grounds",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "校園周邊／禁忌森林"
+      }
     },
     {
       "location_id": "hagrid_hut",
@@ -563,7 +725,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "hogwarts_grounds",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "校園周邊／海格小屋"
+      }
     },
     {
       "location_id": "hogsmeade",
@@ -582,7 +750,13 @@
         "SRC-HOGWARTS-LOCATIONS"
       ],
       "provenance": "original_project_location_index",
-      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。"
+      "note": "名稱與用途來自專案保存的部分地點索引；樓層、精確路線、距離及門禁未核實。",
+      "spatial_group_id": "external_settlement",
+      "spatial_group_evidence": {
+        "kind": "original_project_index",
+        "source_id": "SRC-HOGWARTS-LOCATIONS",
+        "locator": "校園周邊／活米村"
+      }
     }
   ],
   "notes": [
@@ -607,5 +781,38 @@
     "Unknown travel times must be narrated conservatively and marked as estimates; never claim canon precision.",
     "A moving staircase or changing route must be represented as a time-dependent connection, not a permanent edge.",
     "Access restrictions require source evidence or explicit simulation-rule provenance."
-  ]
+  ],
+  "spatial_groups": {
+    "castle_public_spaces": {
+      "description": "原始地點索引「主要公共空間」分組；不表示彼此相鄰或已知樓層。",
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_section": "主要公共空間"
+    },
+    "castle_common_rooms": {
+      "description": "原始地點索引「學院交誼廳」分組；入口條件另行記錄，不推導可通行路線。",
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_section": "學院交誼廳"
+    },
+    "castle_teaching_spaces": {
+      "description": "原始地點索引「教學與專用空間」分組；不推導教室樓層或距離。",
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_section": "教學與專用空間"
+    },
+    "hogwarts_grounds": {
+      "description": "原始地點索引「校園周邊」分組；不推導各地點間距離或路線。",
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_section": "校園周邊"
+    },
+    "external_settlement": {
+      "description": "校外聚落；與城堡／校園地點分開，不推導旅程時間。",
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_section": "校園周邊"
+    },
+    "recovered_unclassified": {
+      "description": "僅由對話摘要恢復名稱，現有證據不足以分類；維持未知。",
+      "source_id": "SRC-LOCATION-RECOVERY",
+      "source_section": null
+    }
+  },
+  "spatial_group_policy": "Spatial groups are source-section classifications only. They do not imply parent-child containment, adjacency, path connectivity, floor, distance, travel time, or access. Connections remain empty until independently verified."
 }
