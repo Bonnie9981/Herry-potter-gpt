@@ -152,3 +152,10 @@
 - 測試初次失敗 2 項：Ginny 被錯列為 1991-1992 active roster；Fred／George habits 缺少 claim-level provenance。
 - 已依學年時間線將 Ginny 標為 offstage_reference，並為雙胞胎 habits 補來源與時間範圍；無來源的 Draco social_approach 改為 unknown。
 - 不掩蓋首次失敗；待後續 CI 重新驗收。
+
+## NPC 知識執行契約與驗收（Agent Review Progress #275，2026-11-28）
+- `scripts/state_integrity.py` 現在驗證 NPC knowledge 的 provenance、acquisition channel、knowledge_type、inference_basis、secret disclosure conditions，以及 confidence 0–1 範圍。
+- `database/entity_templates.json` 的 knowledge item 欄位與 `database/npc_knowledge_policy.json` 對齊；NPC reference files 已由 `database/npcs.json` 與 `database/world.json` 掛接。
+- dry-run fixture 同步補上 direct_observation acquisition channel；測試曾因 fixture 與新契約不一致而失敗，已修正並重新執行。
+- Agent Review Progress #275：PASS；33 JSON files validated；新版 50 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83；isolated mechanics dry-run PASS。
+- 這是知識欄位與資料驗證層的進展，不代表已建立角色的活躍知識、秘密持有人或完整 NPC 自主生活。
