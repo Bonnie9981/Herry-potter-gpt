@@ -11,7 +11,7 @@
   "traversal_type": "corridor|staircase|door|passage|outdoor_path|moving_staircase",
   "duration_minutes": 3,
   "status": "verified|canon_confirmed|simulation_rule|player_custom|unverified",
-  "source_ids": [],
+  "source_ids": ["SRC-..."],
   "requires_access": false,
   "access_granted": null,
   "closed": false,
@@ -20,11 +20,11 @@
 }
 ```
 
-- `verified`／`canon_confirmed` 邊必須有來源 ID；`simulation_rule`／`player_custom` 是明確標記的模擬規則或玩家自訂路線，不可冒充原著地圖。
+- 每條可用邊都必須有來源／規則 ID；`verified`／`canon_confirmed` 邊還必須使用可追溯的原著或官方來源，不能拿模擬規則冒充正典。
 - 邊為有向；不自動推定雙向通行。若兩方向皆可走，資料需分別記錄。
 - duration 必須是正整數。未驗證、封閉、門禁未授權、移動樓梯未確認對齊的邊不會被使用。
 - 找不到路徑時回傳 `no_verified_route`，不以「同一棟城堡」或同一 spatial group 當捷徑。
-- `audit_location_graph` 會統計地點、邊、可用邊與錯誤。
+- `audit_location_graph` 與 `scripts/audit_location_graph.py` 會統計地點、邊、可用邊與錯誤。
 
 ## 現有資料狀態
 
