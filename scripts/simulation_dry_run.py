@@ -6,10 +6,14 @@ import copy
 import json
 from pathlib import Path
 
-from scripts.state_integrity import (
-    validate_action, validate_event_log, validate_inventory, validate_npc_record,
-)
-from scripts.world_clock import build_action_record
+try:
+    from .state_integrity import (
+        validate_action, validate_event_log, validate_inventory, validate_npc_record,
+    )
+    from .world_clock import build_action_record
+except ImportError:  # direct execution: python scripts/simulation_dry_run.py
+    from state_integrity import validate_action, validate_event_log, validate_inventory, validate_npc_record
+    from world_clock import build_action_record
 
 ROOT = Path(__file__).resolve().parents[1]
 
