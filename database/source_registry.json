@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "policy": "A source record identifies a source artifact, not proof that every claim in it is canon. Each claim must retain its own locator and verification status.",
+  "verification_statuses": [
+    "verified",
+    "partially_verified",
+    "unverified",
+    "conflict",
+    "not_applicable"
+  ],
+  "source_types": [
+    "original_project_instruction",
+    "original_project_database",
+    "book_primary_source",
+    "official_supplement",
+    "film_adaptation",
+    "game_adaptation",
+    "stage_adaptation",
+    "player_custom",
+    "simulation_rule",
+    "secondary_reference"
+  ],
+  "records": [
+    {
+      "source_id": "SRC-ORIG-INSTRUCTIONS",
+      "source_type": "original_project_instruction",
+      "path": "original/docs/霍格華茲模擬器完整指令.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "原始 GPT 主持指令逐字稿；不等同原著正典"
+    },
+    {
+      "source_id": "SRC-ORIG-CHECKLIST",
+      "source_type": "original_project_instruction",
+      "path": "original/docs/模擬回合檢查清單.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "原始回合 QA 規則"
+    },
+    {
+      "source_id": "SRC-ORIG-NPC-MODEL",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/npc-model.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "NPC 模擬規則；不是逐名 NPC 正典資料"
+    },
+    {
+      "source_id": "SRC-ORIG-ITEM-RULES",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/item-and-world-interaction.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "物件互動規則與示例；示例明示非新增正典事實"
+    },
+    {
+      "source_id": "SRC-ORIG-STATE-MODEL",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/state-model.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "模擬狀態欄位規格"
+    },
+    {
+      "source_id": "SRC-ORIG-ENGINE",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/simulation-engine.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "高自由度主持引擎規則"
+    },
+    {
+      "source_id": "SRC-CURRICULUM-INDEX",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/curriculum.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "課程摘要；每週課表尚未恢復"
+    },
+    {
+      "source_id": "SRC-CANON-TIMELINE-INDEX",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/canon-school-timeline.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "事件索引；各事件細節仍須回查原著章節"
+    },
+    {
+      "source_id": "SRC-LOCATION-RECOVERY",
+      "source_type": "original_project_instruction",
+      "path": "database/locations.json",
+      "locator": "source field and each location record",
+      "verification_status": "partially_verified",
+      "scope": "八個地點名稱來自對話摘要，非原始 GPT 匯出逐字稿"
+    }
+  ],
+  "claim_record_template": {
+    "claim_id": null,
+    "entity_id": null,
+    "claim": null,
+    "source_ids": [],
+    "source_locator": null,
+    "source_type": null,
+    "verification_status": "unverified",
+    "confidence": null,
+    "checked_at": null,
+    "notes": null
+  },
+  "rules": [
+    "A source file may contain simulation rules, user-authored content or summaries; do not label all its content as canon.",
+    "A canon claim must cite a primary book locator or an explicitly identified official source.",
+    "If only a whole-document locator is available, keep the claim partially verified or unverified.",
+    "Conflicting editions/adaptations remain separate records; never silently merge them.",
+    "Do not fabricate chapter numbers, page numbers, URLs, dates or quotations."
+  ]
+}
