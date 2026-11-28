@@ -83,6 +83,17 @@ def main() -> int:
             errors.append(f"source_registry records[{i}] path does not resolve: {source_path}")
 
     npcs = safe_read("database/npcs.json")
+    for roster_ref in npcs.get("reference_roster_refs", []):
+        if not (ROOT / "database" / roster_ref).is_file():
+            errors.append(f"NPC reference roster does not resolve: {roster_ref}")
+    for roster_ref in npcs.get("reference_roster_refs", []):
+        roster = safe_read("database/" + roster_ref)
+        for group in ("staff", "students"):
+            for i, person in enumerate(roster.get(group, [])):
+                for source_id in person.get("source_ids", []):
+                    if source_id not in source_ids:
+                        errors.append(f"{roster_ref}.{group}[{i}] references unknown source_id {source_id}")
+
     for i, npc in enumerate(npcs.get("npc_records", [])):
         knowledge = npc.get("knowledge", {})
         entries = []
