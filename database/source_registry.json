@@ -92,6 +92,30 @@
       "locator": "source field and each location record",
       "verification_status": "partially_verified",
       "scope": "八個地點名稱來自對話摘要，非原始 GPT 匯出逐字稿"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-STAFF-1991",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/staff-1991.md",
+      "locator": "staff table and elective-teacher notes",
+      "verification_status": "partially_verified",
+      "scope": "1991-1992 教職員索引；個別職務仍須按原著章節或官方資料逐條回查"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/students-1991.md",
+      "locator": "1991 first-years and important students sections",
+      "verification_status": "partially_verified",
+      "scope": "1991-1992 重要學生索引；文件明示非完整全校名冊"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-TIMETABLE",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/timetable-and-lessons.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "課表缺乏完整正典資料的限制及課堂模擬原則"
     }
   ],
   "claim_record_template": {
