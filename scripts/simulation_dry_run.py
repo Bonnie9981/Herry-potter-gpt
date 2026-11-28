@@ -13,11 +13,13 @@ try:
     from .world_clock import build_action_record
     from .location_spatial_resolver import resolve_spatial_relations
     from .location_navigation import find_route
+    from .scene_knowledge_bridge import build_scene_knowledge_snapshot
 except ImportError:  # direct execution: python scripts/simulation_dry_run.py
     from state_integrity import validate_action, validate_event_log, validate_inventory, validate_npc_record
     from world_clock import build_action_record
     from location_spatial_resolver import resolve_spatial_relations
     from location_navigation import find_route
+    from scene_knowledge_bridge import build_scene_knowledge_snapshot
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -38,6 +40,12 @@ def run_dry_run() -> dict:
     scene_timeline = json.loads((ROOT / "database" / "scene_timeline_1991-09-01.json").read_text(encoding="utf-8"))
     if len(scene_timeline.get("events", [])) != 8 or scene_timeline.get("live_npc_states_created") is not False:
         raise AssertionError("Opening scene timeline must contain eight ordered beats and remain non-live")
+    scene_knowledge = build_scene_knowledge_snapshot(scene_timeline)
+    harry_knowledge = scene_knowledge["npc_knowledge"]["harry_potter"]["knowledge"]
+    if len(harry_knowledge["heard_information"]) != 1 or scene_knowledge["group_broadcasts"] != 0:
+        raise AssertionError("PS7 one-to-one Percy-to-Harry knowledge report failed")
+    if "ron_weasley" in scene_knowledge["npc_knowledge"]:
+        raise AssertionError("PS7 report must not fan out to Ron or other first-years")
     spatial_data = json.loads((ROOT / "database" / "location_spatial_relations.json").read_text(encoding="utf-8"))
     spatial_context = resolve_spatial_relations(spatial_data, save["world_clock"]["school_year"])
     spatial_ids = {item["relation"]["relation_id"] for item in spatial_context["relations"]}
@@ -147,6 +155,7 @@ def run_dry_run() -> dict:
         "full_ps7_arrival_route": "1991-09-01; PASS",
         "full_ps7_arrival_route_minutes": arrival_route["total_minutes"],
         "opening_scene_timeline": "8 ordered beats; non-live; PASS",
+        "scene_knowledge_bridge": "Percy-to-Harry one-to-one; hearsay; no fan-out; PASS",
         "scope": "mechanics-only; synthetic locations and entities; no canon claims",
     }
 
