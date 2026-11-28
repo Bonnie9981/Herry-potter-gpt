@@ -763,6 +763,230 @@
         "source_id": "SRC-HOGWARTS-LOCATIONS",
         "locator": "校園周邊／活米村"
       }
+    },
+    {
+      "location_id": "privet_drive",
+      "name": "水蠟樹街（Privet Drive）",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "hut_on_rock",
+      "name": "海上小屋（Hut-on-the-Rock）",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "diagon_alley",
+      "name": "斜角巷（Diagon Alley）",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "gringotts",
+      "name": "古靈閣（Gringotts）",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "kings_cross_platform_9_3_4",
+      "name": "九又四分之三月台",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "girls_bathroom",
+      "name": "二樓女生盥洗室",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "mirror_room",
+      "name": "厄里斯魔鏡所在空房",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
+    },
+    {
+      "location_id": "trapdoor_chambers",
+      "name": "活板門下方地下關卡",
+      "status": "novel_referenced_name",
+      "interactions": [],
+      "first_event": {
+        "exists": true,
+        "content_status": "chapter_referenced_not_fully_recovered"
+      },
+      "parent_id": null,
+      "level": null,
+      "zone_type": "unknown",
+      "connections": [],
+      "travel_time_estimate_minutes": null,
+      "access_rules": [],
+      "opening_hours": null,
+      "visibility": "unknown",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "provenance": "novel_chapter_reference_only",
+      "spatial_group_id": "external_novel_sites",
+      "spatial_group_evidence": {
+        "kind": "primary_novel_chapter_locator",
+        "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+        "locator": "See event timeline chapter_locator"
+      }
     }
   ],
   "notes": [
@@ -818,6 +1042,11 @@
       "description": "僅由對話摘要恢復名稱，現有證據不足以分類；維持未知。",
       "source_id": "SRC-LOCATION-RECOVERY",
       "source_section": null
+    },
+    "external_novel_sites": {
+      "description": "依第一集原著章節可確認名稱的校外／專用場景；不代表已知路線、距離、座標或通行時間。",
+      "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_section": "Chapters 4–17"
     }
   },
   "spatial_group_policy": "Spatial groups are source-section classifications only. They do not imply parent-child containment, adjacency, path connectivity, floor, distance, travel time, or access. Connections remain empty until independently verified."
