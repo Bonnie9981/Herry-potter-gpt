@@ -116,3 +116,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 新版 37 tests PASS；原始物件互動 29 tests PASS；progress registry 與 dry-run PASS。
 - 新增的 22 筆人物事實與 9 條公開關係邊均通過來源 ID／NPC 端點驗證。
 - 紅隊結論：reference data layer 結構與追溯性通過；RT-A09-01 仍是 P1，因為這些仍不是可直接執行的 active NPC state，不能讓主持器假裝知道每個人的私人目標、秘密、日程和位置。
+
+### 第六輪擴充 CI（Agent Review Progress #201，2026-11-28）
+- 29 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
+- 新版 38 tests PASS；原始物件互動 29 tests PASS。
+- 32 筆 claim-level NPC facts、13 條公開關係／職務邊及 12 位核心人物的補充證據來源檢查通過。
+- 紅隊仍不核准開局：reference profiles 是主持參考資料，並未解決 active NPC state、真實日程、秘密知情者及離屏自主決策。
