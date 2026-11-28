@@ -1,0 +1,203 @@
+{
+  "version": "2.0.0",
+  "provenance_enum": [
+    "canon_confirmed",
+    "canon_partial",
+    "inference",
+    "simulation_rule",
+    "player_custom",
+    "unverified",
+    "conflict"
+  ],
+  "character": {
+    "simulation_id": "SIM-NNN",
+    "name": null,
+    "birthday": null,
+    "gender_or_pronouns": null,
+    "house": null,
+    "year": null,
+    "heritage": null,
+    "family": {
+      "members": [],
+      "atmosphere": null,
+      "economic_status": null
+    },
+    "personality": [],
+    "wand": {
+      "wood": null,
+      "core": null,
+      "length": null,
+      "source_status": "unknown"
+    },
+    "pets": [],
+    "interests": [],
+    "talents": [],
+    "basic_abilities": {},
+    "knowledge": [],
+    "skills": [],
+    "condition": {
+      "health": null,
+      "injuries": [],
+      "fatigue": null,
+      "hunger": null,
+      "thirst": null,
+      "stress": null,
+      "focus": null,
+      "magic_load": null
+    },
+    "location_id": null,
+    "known_information": [],
+    "player_ooc_information": [],
+    "created_fields_pending_confirmation": []
+  },
+  "talent_entry": {
+    "domain": null,
+    "subdomain": null,
+    "score_0_100": null,
+    "effect": null,
+    "practice_required": null,
+    "practice_reason": null,
+    "current_real_ability": null,
+    "source_status": "simulation_rule"
+  },
+  "skill_entry": {
+    "skill_id": null,
+    "name": null,
+    "knowledge_level": null,
+    "proficiency_0_100": null,
+    "stage": null,
+    "learned_from": null,
+    "known_limits": [],
+    "last_use_result": null
+  },
+  "spell_entry": {
+    "spell_id": null,
+    "name": null,
+    "category": null,
+    "effect_profile": null,
+    "effect_description": null,
+    "casting_conditions": [],
+    "limits": [],
+    "counters": [],
+    "canon_source": null,
+    "character_knows": false,
+    "learned": false,
+    "proficiency_0_100": 0,
+    "performance_history": [],
+    "source_status": "unverified"
+  },
+  "potion_entry": {
+    "potion_id": null,
+    "name": null,
+    "recipe_known": false,
+    "recipe_source": null,
+    "ingredients": [],
+    "method_steps": [],
+    "known_limits": [],
+    "batches": [],
+    "source_status": "unverified"
+  },
+  "item_entry": {
+    "item_id": null,
+    "name": null,
+    "type": null,
+    "owner_id": null,
+    "location_id": null,
+    "quantity": 1,
+    "quality": null,
+    "state": null,
+    "known_uses": [],
+    "unknown_uses": [],
+    "source_id": null,
+    "acquired_at": null,
+    "history": []
+  },
+  "npc_entry": {
+    "npc_id": null,
+    "name": null,
+    "identity": {
+      "age": null,
+      "year": null,
+      "house": null,
+      "role": null,
+      "source_ids": []
+    },
+    "public_profile": {},
+    "inner_profile": {
+      "values": [],
+      "long_term_goals": [],
+      "short_term_goals": [],
+      "needs": [],
+      "fears": [],
+      "strengths": [],
+      "blind_spots": [],
+      "stress_response": null
+    },
+    "knowledge": {
+      "confirmed": [],
+      "beliefs": [],
+      "unknown": [],
+      "witnessed_events": [],
+      "heard_information": [],
+      "secrets": []
+    },
+    "schedule": [],
+    "current_state": {
+      "location_id": null,
+      "activity": null,
+      "updated_at": null
+    },
+    "memory": [],
+    "relationships": []
+  },
+  "relationship_entry": {
+    "target_id": null,
+    "familiarity": 0,
+    "trust": 0,
+    "respect": 0,
+    "closeness": 0,
+    "rivalry": 0,
+    "wariness": 0,
+    "hostility": 0,
+    "romantic_interest": null,
+    "evidence_event_ids": [],
+    "last_updated": null
+  },
+  "quest_entry": {
+    "quest_id": null,
+    "title": null,
+    "type": null,
+    "status": "undiscovered",
+    "source_id": null,
+    "discovered_at": null,
+    "confirmed_facts": [],
+    "unverified_hypotheses": [],
+    "next_leads": [],
+    "time_window": null,
+    "missed_consequences": [],
+    "related_entities": []
+  },
+  "event_entry": {
+    "event_id": null,
+    "world_datetime": null,
+    "location_id": null,
+    "participants": [],
+    "witnesses": [],
+    "description": null,
+    "direct_consequences": [],
+    "delayed_consequences": [],
+    "player_knows": false,
+    "npc_knowledge_sources": {},
+    "source_status": "simulation_rule"
+  },
+  "pending_change": {
+    "entity_id": null,
+    "field": null,
+    "old_value": null,
+    "proposed_value": null,
+    "reason": null,
+    "event_id": null,
+    "confidence": null,
+    "requires_player_approval": true
+  }
+}
