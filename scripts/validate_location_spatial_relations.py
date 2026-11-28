@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_RELATIONS = {
-    "scene_transition", "located_within", "descends_to_corridor",
+    "scene_transition", "scene_traversal_sequence", "doorway_entry_via_password", "located_within", "descends_to_corridor",
     "contains_entrance_to", "shares_corridor_with_entrance_to",
     "connected_by_door_to",
 }
@@ -50,6 +50,8 @@ def validate(data: dict, locations: dict, registry: dict) -> list[str]:
             errors.append(f"{label}: spatial relation cannot invent coordinates")
         if row.get("relation_type") == "shares_corridor_with_entrance_to" and not any(source_types.get(s) == "official_supplement" for s in (source_ids or [])):
             errors.append(f"{label}: shared-corridor claim requires an authorial/official supplement")
+        if row.get("relation_type") == "doorway_entry_via_password" and (row.get("access_controlled") is not True or row.get("access_method") != "portrait_password"):
+            errors.append(f"{label}: password-controlled doorway relation must declare its access gate")
     return errors
 
 
