@@ -98,3 +98,9 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 新增學生／教職員 coarse daily-routine framework；只記活動階段，不給未核實的鐘點。原始 timetable policy 也明示完整週課表無法由小說還原。
 - 新增 5 項 bootstrap 測試，並直接呼叫 `validate_npc_record` 檢查所有種子能通過執行期 NPC 契約。
 - **A03 結論仍為 PASS WITH NOTES。** 這是狀態初始化和知識邊界的基礎，不是 NPC 已能離屏自主生活；下一步需做事件驅動知識傳播與 NPC action scheduler。
+
+### 第四輪 CI 驗收（Agent Review Progress #331，2026-11-28）
+- 37 JSON files validated；新版 60 tests PASS；原始物件互動 29 tests PASS；NPC source index 40/40、catalogue source index 83/83。
+- 首次 CI 暴露 routine test 對 staff/student 套用同一階段數的錯誤；修正角色別門檻後全數通過。
+- 6 項 bootstrap 測試確認 40 人 roster 對齊、狀態未假裝 live、self-only knowledge 有 provenance、無跨 NPC／秘密授權、routine 無虛構鐘點，並通過 runtime validator。
+- A03 仍 PASS WITH NOTES：事件驅動知識傳播、秘密持有人與離屏自主排程器仍未實作。
