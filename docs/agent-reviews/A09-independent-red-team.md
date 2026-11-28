@@ -71,3 +71,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - Agent Review Progress #108 PASS；Validate simulation data #60 PASS。
 - 新版 32 tests PASS；原始物件互動 29 tests PASS；共 61 tests，26 個 JSON 檔驗證通過。
 - 開局裁決仍 BLOCKED：完整 NPC 活躍狀態、城堡路線圖、魔法百科來源定位及端到端主持 dry-run 尚未完成。
+
+
+## 第三輪：來源可追溯性工具補強（2026-11-28）
+- 新增 scripts/build_source_index.py，讀取 source_registry，逐條掃描咒語與魔藥各自宣告的來源檔，輸出 `build/catalogue-source-index.json`，包含匹配行號、原文片段、來源路徑及未匹配狀態。
+- Agent Review Progress workflow 已加入來源索引建置步驟，並把索引與進度快照一併上傳。
+- 這能讓條目回到 repo 內原始整理文件，改善 P2 的「專案來源定位」；但不等於原著章節／頁碼定位，也不代表條目已獲得獨立正典驗證。
+- 本次尚待 GitHub Actions 實際執行後確認匹配率；未匹配條目會留在 unresolved，不會以猜測填補。
+- RT-A09-01、RT-A09-02、RT-A09-03、RT-A09-04 仍未解除，開局狀態維持 BLOCKED。
