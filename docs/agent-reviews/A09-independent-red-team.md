@@ -129,3 +129,9 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 8 門一年級基礎／必修與 5 門三年級起選修分開；1991-1992 奇獸飼育學教師保持 null，避免將海格 1993 年起的職務提前。
 - 13 個科目來源逐筆登錄，curriculum/world references 已掛接；測試要求 weekly_slots、lesson_order 仍為 null，禁止將未知週課表冒充正典。
 - **仍保留 P1：** 目前只建立科目參考，不是每週 timetable；沒有時段仍不能做正式課表衝突、缺課或 NPC 到課模擬。地點移動圖也未解決。
+
+### 第七輪課程資料庫 CI 驗收（Agent Review Progress #219，2026-11-28）
+- 30 JSON 檔驗證通過；NPC source index 40/40 matched、0 unresolved。
+- 新版 40 tests PASS；原始物件互動 29 tests PASS。
+- 13 科目來源、教師端點、年級門檻與不虛構 timetable 的限制均通過測試。
+- 紅隊仍維持 BLOCKED：課程參考資料不能代替每週鐘點表；位置圖未完成前也不能推導上課移動耗時。
