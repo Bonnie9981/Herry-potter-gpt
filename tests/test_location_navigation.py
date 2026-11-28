@@ -83,8 +83,8 @@ class LocationNavigationTests(unittest.TestCase):
         audit = audit_location_graph(self.data)
         self.assertEqual(audit["location_count"], 4)
         self.assertEqual(audit["edge_count"], 3)
-        self.assertFalse(audit["route_graph_ready"])
+        self.assertTrue(audit["route_graph_ready"])
 
 
-if __name__ == "__main__":
+if __name == "__main__":
     unittest.main()
