@@ -55,3 +55,8 @@
 
 ## 開局裁決
 BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍須完成或經玩家明確接受風險；且至少要完成一次端到端模擬 dry-run 與存檔恢復，才能重新評估開局。
+## 後續補強複查（2026-11-28）
+- 新增 scripts/world_clock.py，支援 IANA 時區及夏令時間切換的實際經過時間計算。
+- 新增 6 項時鐘測試；最新 GitHub Actions Agent Review Progress #92 PASS、Validate simulation data #51 PASS。
+- 最新測試數：新版 29 tests PASS，原始物件互動 29 tests PASS，共 58 tests；25 JSON 檔驗證通過。
+- 這項補強降低了時鐘計算風險，但不改變 RT-A09-04：尚未具備完整移動路徑、NPC 決策、課表排程與世界事件模擬，因此開局仍 BLOCKED。
