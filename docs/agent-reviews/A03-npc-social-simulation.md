@@ -126,4 +126,6 @@ database/npcs.json、database/entity_templates.json 的 npc_entry、original/glo
 - 視覺需 attention、timing、line_of_sight_clear=true、visual_obstruction=false；聽覺需 attention、timing、audibility_confirmed=true、sound_obstruction=false。缺少任一條件都不授予知識。
 - 解析器不以 participants、location 相同或角色距離推定目擊；通過的輸出保留 direct_observation / direct_hearing，可交給知識事件引擎。
 - 新增測試覆蓋視聽通道、未知視線／可聽性、遮蔽、注意力、時間重疊、重複 observer 與無位置推論。
-- **待 CI 驗收。** 解析器目前只是保守 evidence gate，不是幾何／聲學模擬；沒有 location graph、座標與遮蔽物資料，不能聲稱 NPC 已能自行感知場景。
+- Agent Review Progress #367 PASS：37 JSON、91 tests、29 原始物件互動回歸；NPC 40/40、catalogue 83/83；dry-run PASS。Validate simulation data #175 PASS。
+- 新增整合測試確認通過的感知可寫入 NPC knowledge，遭拒的感知不會流入知識庫；confidence 與秘密揭露條件也先行驗證。
+- **A03 維持 PASS WITH NOTES。** 解析器目前只是保守 evidence gate，不是幾何／聲學模擬；沒有 location graph、座標與遮蔽物資料，不能聲稱 NPC 已能自行感知場景。
