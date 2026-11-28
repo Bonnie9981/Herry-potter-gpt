@@ -68,6 +68,14 @@
 - 分組不等於地圖：沒有推導樓層、相鄰、路徑、距離、門禁或耗時；connections 仍空，移動計算仍未達標。
 - 新增 validator/test 檢查分組 ID 與來源證據連結；最新 CI 待驗證。
 
+## 本輪新增工作（NPC 資料庫擴充）
+- 新增 `database/npc_reference_profiles.json`：40 筆 1991-1992 人物參考檔（17 位教職員、23 位學生），將已知身份／公開資訊與缺漏分開；不是完整全校名冊，也不是 active NPC state。
+- 新增 `scripts/build_npc_reference_index.py`：產生 40 人逐名原始文件行號索引；輸出 `build/npc-reference-index.json`，定位只證明專案索引中有對應行。
+- 新增 `database/npc_fact_records.json`：22 筆核心人物逐條事實，綁定官方 Wizarding World 補充來源與原始學年索引，並標示時間範圍與主持限制。
+- 新增 `database/npc_relationship_reference.json`：9 條公開關係／職務邊、2 個部分群組；不將公開職務當成動態好感或信任。
+- source_registry 新增 7 筆 official_supplement 外部來源，與 book_primary_source 明確分層。
+- 新增人物索引、人物事實來源、關係端點與 profile-roster 一致性測試；最新 CI 尚待驗收。
+
 ## 仍未解決的主要缺口
 1. npc_records 仍為空；1991-1992 參考 roster 不是活躍 NPC 狀態。選定 SIM 年代後，仍須建立核心角色狀態及來源支持的日程／知識。
 2. 地點索引已達 29 個名稱，但連接關係、樓層、門禁與耗時仍未知，資料結構補齊不等於地圖完成。
