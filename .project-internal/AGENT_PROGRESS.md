@@ -304,3 +304,12 @@
 - 新增 7 項 route evidence 測試並納入 CI；新增文件說明導航邊與空間證據的雙重驗證。
 - **CI 驗收完成：** Agent Review Progress #592 PASS、Validate simulation data #291 PASS；40 JSON、157 tests、29 原始物件互動回歸通過；locator 9/9（8/9 直接文本檢視）、spatial relations 8/8、navigation route evidence 2/2；dry-run PASS。
 - 一般圖稽核 42 nodes、2 edges、0 usable；指定 1991-09-01 時 2 usable edges、route_graph_ready=true；入口至大廳路線總估時 2 分鐘，明確為 simulation_rule，不是 canon time。
+
+ 
+## 第二十三輪：PS7 葛來分多塔肖像入口與場景授權（2026-11-28）
+- 直接回查 PS7 排序晚宴後的移動段落：新生跟隨 Percy 離開 Great Hall、上大理石樓梯、經過多段走廊／樓梯與隱藏門，抵達胖女士肖像；Percy 提供密碼，肖像打開後進入葛來分多交誼廳。
+- 新增 gryffindor_portrait_entrance 節點與兩條空間關係：Great Hall → 肖像入口的場景路徑序列；肖像入口 → Gryffindor Tower 的密碼門入口。
+- 新增兩條 1991-09-01 日期限定 route edges。多段樓梯／走廊估時 10 分鐘；肖像通過估時 1 分鐘。兩者都是 simulation_rule estimate，非原著旅行時間。密碼授權只限 PS7 該場景 Percy 已提供密碼，不會對其他時間或角色自動授權。
+- 空間關係 validator 新增密碼入口規格；route validator 新增 access_granted 與 evidence relation access_controlled 的對齊測試。導航 edge 總數由 2 增至 4。
+- **CI 驗收完成：** Agent Review Progress #623 PASS、Validate simulation data #307 PASS；40 JSON、162 tests、29 原始物件互動回歸通過；位置證據 9/9、locator 9/9（8/9 直接文本檢視）、spatial relations 10/10、navigation routes 4/4；dry-run PASS。
+- 一般圖 43 nodes、4 edges、0 usable；指定 1991-09-01 時 4 usable edges。入口大廳至大廳 2 分鐘；大廳至葛來分多塔 11 分鐘。這仍是單一入校日局部路線，不是完整城堡地圖。
