@@ -906,6 +906,26 @@
       "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
       "url": "https://www.harrypotter.com/fact-file/characters-and-pets/angelina-johnson",
       "title": "Angelina Johnson official fact file"
+    },
+    {
+      "source_id": "SRC-WW-LEE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/lee-jordan",
+      "title": "Lee Jordan official fact file"
+    },
+    {
+      "source_id": "SRC-WW-CEDRIC-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/cedric-diggory",
+      "title": "Cedric Diggory official fact file"
     }
   ],
   "claim_record_template": {
