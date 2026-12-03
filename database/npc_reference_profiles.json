@@ -1912,7 +1912,7 @@
         {
           "source_id": "SRC-WW-LEE-FACTFILE",
           "scope": "Official character fact file; supplementary public overview only.",
-          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish exact 1991-1992 current location, private goals, secrets, or NPC knowledge"
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ],
       "supplemental_evidence": [
@@ -1966,7 +1966,7 @@
         {
           "source_id": "SRC-WW-CEDRIC-FACTFILE",
           "scope": "Official character fact file; supplementary public overview only.",
-          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish exact 1991-1992 current location, private goals, secrets, or NPC knowledge"
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ],
       "supplemental_evidence": [
