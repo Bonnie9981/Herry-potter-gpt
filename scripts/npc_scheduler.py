@@ -31,7 +31,7 @@ def _entry_applies(entry: dict, now: datetime) -> bool:
     return entry.get("day_pattern") == now.strftime("%A")
 
 
-def evaluate_npc_schedule(npc: dict, world_datetime: str) -> dict:
+def evaluate_npc_schedule(npc: dict, world_datetime: str, active_rule_ids: set[str] | None = None) -> dict:
     """Return a sourced schedule result for an NPC at one world timestamp.
 
     Empty or unverified schedules return unknown, not 'free'. If equally
@@ -44,6 +44,7 @@ def evaluate_npc_schedule(npc: dict, world_datetime: str) -> dict:
         raise ValueError("world_datetime must be ISO-8601")
 
     npc_id = npc.get("npc_id", "<unknown>")
+    active_rule_ids = active_rule_ids or set()
     applicable = []
     rejected = []
     for index, entry in enumerate(npc.get("schedule", [])):
@@ -57,6 +58,14 @@ def evaluate_npc_schedule(npc: dict, world_datetime: str) -> dict:
         if status in {"verified", "canon_confirmed"} and not entry.get("source_ids"):
             rejected.append({"index": index, "reason": "verified schedule entry has no source_ids"})
             continue
+        if status == "simulation_rule":
+            rule_id = entry.get("rule_id")
+            if not isinstance(rule_id, str) or not rule_id:
+                rejected.append({"index": index, "reason": "simulation_rule entry has no rule_id"})
+                continue
+            if rule_id not in active_rule_ids:
+                rejected.append({"index": index, "reason": "simulation_rule is not activated in this SIM"})
+                continue
         start, end = entry.get("start"), entry.get("end")
         if not isinstance(start, str) or not isinstance(end, str) or len(start) != 5 or len(end) != 5 or start >= end:
             rejected.append({"index": index, "reason": "invalid or unsupported start/end time"})
