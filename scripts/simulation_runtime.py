@@ -281,6 +281,14 @@ def advance_simulation(save: dict[str, Any], duration_minutes: int) -> dict[str,
     }
 
 
+def write_new_save(save: dict[str, Any], output_path: Path) -> None:
+    """Write a new save without ever replacing an existing file."""
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with output_path.open("x", encoding="utf-8") as handle:
+        json.dump(save, handle, ensure_ascii=False, indent=2)
+        handle.write("\\n")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--template", type=Path, default=Path("saves/SIM-TEMPLATE.json"))
