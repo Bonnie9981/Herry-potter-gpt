@@ -2,17 +2,17 @@
 
 > 本文件是主持者的工作追蹤，不是遊戲內世界狀態。Repo 目前為 public，因此此路徑不具私密性；不可放入私人資訊、金鑰或個資。
 
-最後更新：2026-11-28
+最後更新：2026-12-03
 基準分支：main
 工作分支：development/agent-review-system
 基準 commit：279a6ffba26b93b81c053828bc532ef4aca6a5e1
 
 ## 總狀態
-- 階段：Phase 1 — 核心資料結構與回歸測試修復
-- 開局狀態：BLOCKED（暫不開始遊戲）
+- 階段：Phase 1 — 核心資料結構與回歸測試修復；已建立 1991-09-01 開場場景主持資料包
+- 開局狀態：部分場景可主持（1991-09-01 PS7 八事件）；完整長期模擬仍 BLOCKED
 - Agent 審查：A01–A08 首輪已執行；A01/A02/A04/A05 FAIL，A03/A06/A07/A08 PASS WITH NOTES
 - 獨立 Critic：PASS WITH NOTES；A09 已完成獨立紅隊複查，仍有 4 項 P1 阻擋開局
-- 自動化：GitHub Actions 已實跑通過；新版 32 tests + 原始物件 29 tests，26 JSON 檔驗證通過
+- 自動化：最新 Agent Review Progress #762 PASS、Validate simulation data #377 PASS；41 JSON、193 新版測試、29 項原始物件回歸通過；開場場景主持資料包編譯與存檔隔離測試通過
 - 完成率：不以主觀百分比計算；依驗收項目證據更新
 
 ## Agent 工作佇列
@@ -30,9 +30,9 @@
 
 ## 目前仍需處理的風險
 1. npc_records 仍為空；1991-1992 參考 roster 是資料底稿，選定 SIM 年代後才建立 active NPC state。
-2. 29 個地點尚無已核實的 connections、樓層、門禁及移動耗時，不能聲稱已完成可計算地圖。
-3. world.json 的 classes/items/events 仍未填成世界事件資料；1991-1992 課程資料是課程參考，不是逐週鐘點表。
-4. 咒語與魔藥目錄仍為部分索引，未逐條連至原著章節；魔藥配方保持空白直到來源核實。
+2. 地點索引已擴充至 48 個節點，僅有 9 條 1991-09-01 入校場景日期限定路線；全年通行、樓層、門禁與移動耗時仍不完整，不能聲稱已完成可自由導航的城堡地圖。
+3. 已有 1991-1992 科目目錄與 15 個第一學年事件節點、PS7 八事件開場時間線；逐週鐘點表、逐堂課日期及大部分日常事件仍未知。
+4. 咒語 62 條、具名魔藥 21 條仍是部分索引；目前 6 條咒語與 2 條魔藥有原著章節定位，完整魔藥配方不得推造。
 5. CI 驗證資料結構及回歸樣本，不代表 NPC 自主決策、完整時間推進或主持敘事已被自動證明。
 6. 目前工作在 PR 分支，尚未合併 main；不會自行合併或改寫使用者的正式分支。
 ## 已完成的第一輪修正（GitHub Actions PASS）
@@ -366,3 +366,13 @@
 - 新增 8 條 source-backed spatial relations、空間關係驗證器與 7 項測試；locator audit validator 現在要求每一筆直接檢視聲明都有來源 URL、章節定位、檢視依據與檢視限制。
 - CI #747 發現既有魔藥 locator 測試門檻與資料庫實況不一致：測試要求至少 6 筆，但目前只有兩筆有原著定位（Cure for Boils、Draught of Living Death）。未降低資料標準或偽造定位；將測試改為精確要求這兩筆，並保留 19/21 未定位缺口。
 - **CI 驗收完成：** Agent Review Progress #753 PASS、Validate simulation data #373 PASS；41 JSON、184 tests、29 原始物件互動回歸通過；位置證據 10/10、原著 locator audit 10/10（9/10 直接檢視）、spatial relations 15/15、navigation edges 9/9；NPC source index 40/40、catalogue source index 83/83；PS7 完整入校路線 dry-run 23 分鐘 PASS，日期限定 1991-09-01。一般日期仍 0 usable edges，本輪未新增導航邊。\n- A05 仍未通過：魔藥目錄 21 筆僅 2 筆有原著定位，完整配方仍未知；A09 仍 BLOCKED：沒有 live active NPC 狀態與全年可用的完整城堡路線。
+
+
+## 第三十輪：開場場景主持資料包編譯器（2026-12-03）
+- 新增 `scripts/build_host_scene_context.py`：把 1991-09-01 的 PS7 八事件時間線、40 位 NPC 參考人物檔、48 個地點索引與既有知識橋接編譯成逐事件主持資料包。
+- 每個事件只列出原著場景明確點名的 NPC；人物位置只記為該事件結束時的場景位置，並綁定該 event_id，不建立持續性 current_location。
+- 知識快照只累積至當前事件，避免提前取得後續事件資訊；Percy 對 Harry 的一對一報告保留 hearsay，不向 Ron 或其他新生擴散。
+- 未知精確時間、事件耗時、個人課表、私人目標、私人秘密及未逐名列出的學生群體均維持 null／unknown／incomplete。
+- 新增 `engine/HOST_SCENE_CONTEXT.md`、`tests/test_host_scene_context.py`（9 項測試），並將編譯器與 JSON 產物納入 Agent Review Progress workflow。
+- CI #762 PASS、Validate simulation data #377 PASS：41 JSON files validated；新版 193 tests PASS；原始物件互動 29 tests PASS；位置證據 10/10、空間關係 15/15、導航邊 9/9、開場事件 8/8；host-context compiler step PASS；完整 PS7 route 與既有 mechanics dry-run PASS。
+- **範圍裁決：** 1991-09-01 入校場景已具備可供主持查詢的來源化資料包；此成果不等於建立 40 位 NPC 的持續性活躍狀態，也不解除全年日程、離屏自主決策、完整地圖、百科逐條核對與長時間存檔恢復等阻擋。完整長期模擬仍 BLOCKED。
