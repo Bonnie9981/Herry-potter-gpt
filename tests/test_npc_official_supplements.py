@@ -33,6 +33,14 @@ class NPCOfficialSupplementTests(unittest.TestCase):
             "rolanda_hooch": "SRC-WW-HOOCH-FACTFILE",
             "poppy_pomfrey": "SRC-WW-POMFREY-FACTFILE",
             "cuthbert_binns": "SRC-WW-BINNS-FACTFILE",
+
+            "seamus_finnigan": "SRC-WW-SEAMUS-FACTFILE",
+            "dean_thomas": "SRC-WW-DEAN-FACTFILE",
+            "ernie_macmillan": "SRC-WW-ERNIE-FACTFILE",
+            "hannah_abbott": "SRC-WW-HANNAH-FACTFILE",
+            "alicia_spinnet": "SRC-WW-ALICIA-FACTFILE",
+            "katie_bell": "SRC-WW-KATIE-FACTFILE",
+            "angelina_johnson": "SRC-WW-ANGELINA-FACTFILE",
         }
         by_id = {row["npc_id"]: row for row in profiles}
         self.assertEqual(len(profiles), 40)
