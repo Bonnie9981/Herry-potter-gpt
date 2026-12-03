@@ -35,7 +35,13 @@
       ],
       "group_type": "sports_team_partial_roster",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ANGELINA-FACTFILE",
+        "SRC-WW-ALICIA-FACTFILE",
+        "SRC-WW-KATIE-FACTFILE",
+        "SRC-WW-OLIVER-FACTFILE",
+        "SRC-WW-FRED-FACTFILE",
+        "SRC-WW-GEORGE-FACTFILE"
       ],
       "evidence": "原始學生索引確認 Oliver Wood 為隊長兼守門員，並列出 Angelina Johnson、Alicia Spinnet、Katie Bell 為隊員；官方人物資料補充 Fred 與 George 均為葛來分多擊球手。此處不是完整球隊名冊。"
     }
@@ -196,6 +202,54 @@
       ],
       "evidence": "官方人物資料確認 George 是葛來分多魁地奇隊擊球手。",
       "status": "official_supplement_public_role"
+    },
+    {
+      "edge_id": "REL-014",
+      "from_id": "seamus_finnigan",
+      "to_id": "dean_thomas",
+      "relation": "best_friend_of",
+      "time_scope": "undated_series_reference",
+      "source_ids": [
+        "SRC-WW-SEAMUS-FACTFILE"
+      ],
+      "evidence": "官方人物資料稱 Seamus 與 Dean 是好友；資料未指定兩人友誼開始的確切日期。",
+      "status": "official_supplement_public_relation"
+    },
+    {
+      "edge_id": "REL-015",
+      "from_id": "alicia_spinnet",
+      "to_id": "katie_bell",
+      "relation": "friend_of",
+      "time_scope": "undated_series_reference",
+      "source_ids": [
+        "SRC-WW-ALICIA-FACTFILE"
+      ],
+      "evidence": "Alicia 的官方人物資料將 Katie 列為她的朋友；未推定友誼開始日期。",
+      "status": "official_supplement_public_relation"
+    },
+    {
+      "edge_id": "REL-016",
+      "from_id": "alicia_spinnet",
+      "to_id": "angelina_johnson",
+      "relation": "friend_of",
+      "time_scope": "undated_series_reference",
+      "source_ids": [
+        "SRC-WW-ALICIA-FACTFILE"
+      ],
+      "evidence": "Alicia 的官方人物資料將 Angelina 列為她的朋友；未推定友誼開始日期。",
+      "status": "official_supplement_public_relation"
+    },
+    {
+      "edge_id": "REL-017",
+      "from_id": "alicia_spinnet",
+      "to_id": "oliver_wood",
+      "relation": "friend_of",
+      "time_scope": "undated_series_reference",
+      "source_ids": [
+        "SRC-WW-ALICIA-FACTFILE"
+      ],
+      "evidence": "Alicia 的官方人物資料將 Oliver Wood 列為她的朋友；未推定友誼開始日期。",
+      "status": "official_supplement_public_relation"
     }
   ],
   "limitations": [
