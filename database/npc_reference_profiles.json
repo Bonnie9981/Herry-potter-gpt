@@ -1890,7 +1890,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-LEE-FACTFILE"
       ],
       "source_aliases": [
         "李・喬丹"
@@ -1906,6 +1907,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-LEE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish exact 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認 Lee 為葛來分多學生，與 Fred、George 是好友，並以魁地奇賽事評論聞名。",
+          "source_ids": [
+            "SRC-WW-LEE-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 state"
+        }
       ]
     },
     {
@@ -1925,7 +1944,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-CEDRIC-FACTFILE"
       ],
       "source_aliases": [
         "卓克・塞德里克"
@@ -1941,6 +1961,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-CEDRIC-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish exact 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認 Cedric 為赫夫帕夫學生；魁地奇隊長與三巫鬥法代表等較晚年級職務不得回填為 1991-1992 狀態。",
+          "source_ids": [
+            "SRC-WW-CEDRIC-FACTFILE"
+          ],
+          "time_scope": "later_years_reference",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 state"
+        }
       ]
     }
   ]
