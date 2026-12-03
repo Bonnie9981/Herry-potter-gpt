@@ -319,3 +319,18 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 直接文本檢視宣告現在必須附 inspection URL、locator、inspection basis 與 limitations，避免只靠狀態字串宣稱已核對。
 - CI #747 發現魔藥 locator 測試期望至少 6 筆，但實際資料只有兩筆已直接定位。修正測試使其鎖定兩筆已核對條目，不虛構另外四筆。魔藥目錄其餘 19 筆仍是未定位／部分核實。
 - **CI #753／#373 PASS：** 41 JSON、184 tests、29 原始物件回歸；位置證據 10/10、locator 10/10（9/10 直接文本檢視）、spatial relations 15/15、route evidence 9/9；完整 PS7 入校路線 dry-run PASS。\n- A05 仍未通過：魔藥 21 筆僅 2 筆有原著定位，62 筆咒語僅 6 筆有定位；A09 仍未通過：沒有 live active NPC 狀態與全年可用的完整城堡路線。
+
+
+## 第三十輪後續獨立紅隊複查（2026-12-03）
+
+### 新增能力：1991-09-01 開場場景主持資料包
+- 檢查 `scripts/build_host_scene_context.py`、`engine/HOST_SCENE_CONTEXT.md`、`tests/test_host_scene_context.py` 及 Agent Review Progress workflow。
+- 資料包逐事件使用原著場景時間線與 NPC 參考人物檔；每位 NPC 的場景位置綁定單一 event_id，不轉成持續性 current location。
+- 知識快照只處理截至當前事件的資料；Percy → Harry 報告仍為一對一 hearsay，沒有向 Ron 或全體新生擴散。
+- 未知時間、耗時、私人目標、個人課表與秘密持有人保持 unknown；不把未逐名列出的群體擴寫為人物。
+- 9 項新回歸測試、完整 193 項新版測試、29 項原始物件回歸，以及 CI 中的 host-context compiler step 均通過；Agent Review Progress #762 PASS、Validate simulation data #377 PASS。
+
+### 獨立判定
+- **此功能範圍：PASS。** 1991-09-01 八事件的來源化場景資料包可供主持查詢，且沒有建立持續性玩家／NPC／世界存檔。
+- **完整長期模擬：仍 BLOCKED。** 本輪沒有解除 RT-A09-01（完整 live NPC state／個人目標／秘密知情者／長期日程／離屏自主行動）、RT-A09-02（全年可用地點路線）、RT-A09-03（完整咒語與魔藥百科）、RT-A09-04（真實情境長時間主持與存檔恢復）。
+- 不因開場場景資料包通過而宣稱整個霍格華茲模擬器已可不受限制地主持。
