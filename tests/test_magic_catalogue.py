@@ -91,4 +91,28 @@ class MagicCatalogueTests(unittest.TestCase):
             self.assertGreater(item["source_locator"]["chapter"], 0)
             self.assertEqual(item["source_locator"]["inspection_status"], "primary_text_inspected")
 
+
+    def test_official_spell_supplements_are_registered_without_becoming_primary_locators(self):
+        spells=json.loads((ROOT/"database/spell_catalogue.json").read_text(encoding="utf-8"))["spells"]
+        registry=json.loads((ROOT/"database/source_registry.json").read_text(encoding="utf-8"))
+        source_records={x["source_id"]:x for x in registry["records"]}
+        expected={
+            "accio", "riddikulus", "lumos", "nox",
+            "expecto-patronum", "protego", "wingardium-leviosa", "finite-incantatem"
+        }
+        indexed={x["spell_id"]:x for x in spells}
+        self.assertTrue(expected <= set(indexed))
+        for spell_id in expected:
+            item=indexed[spell_id]
+            self.assertTrue(item["official_supplement_evidence"])
+            for evidence in item["official_supplement_evidence"]:
+                source_id=evidence["source_id"]
+                self.assertIn(source_id, item["source_ids"])
+                self.assertEqual(source_records[source_id]["source_type"], "official_supplement")
+                self.assertTrue(source_records[source_id]["url"].startswith("https://www.harrypotter.com/"))
+                self.assertIn("not a primary novel chapter locator", evidence["use_limit"])
+        # Official book-appearance lists must not be mistaken for when a character learned a spell.
+        self.assertNotIn("learned_year", indexed["accio"])
+        self.assertNotIn("learned_year", indexed["riddikulus"])
+
 if __name__=="__main__": unittest.main()
