@@ -414,3 +414,12 @@
 - 存檔寫入使用 exclusive create；若目標檔已存在即拒絕，避免覆寫其他 SIM 或玩家存檔。
 - **CI 驗收：** Agent Review Progress #822 PASS；42 JSON、216 新版 tests PASS、29 原始物件回歸 PASS；SIM runtime 專項 12 tests PASS；有界自主政策 validator PASS。
 - **範圍裁決：** SIM-local NPC records 與可持續時鐘已建立；但沒有自動補出個人課表、目標、離屏位置或跨地點移動。長期 NPC 自主生活、來源化日程、事件執行器與完整存檔恢復壓力測試仍 BLOCKED。
+
+
+## 第三十五輪：SIM-local 模擬規則啟用閘門（2026-12-03）
+- 紅隊複查發現 NPC scheduler 雖將 `simulation_rule` 列為可接受來源，卻未驗證該規則是否已由當前 SIM 明確啟用；這會讓僅存放於 NPC schedule 的規則直接生效，違反 autonomy policy 的 `requires_sim_activation`。
+- 修正 `evaluate_npc_schedule`：模擬規則必須同時提供 `rule_id`，且該 ID 必須存在於當前存檔 `simulation_context.active_simulation_rules`；缺少 ID 或未啟用時回傳 unknown 並記錄 rejected reason。
+- `advance_simulation` 現在只把當前 SIM 的啟用規則 ID 傳入解析器；不會跨 SIM 共用啟用狀態。
+- 新增解析器測試：未啟用規則、缺少 rule_id、已啟用規則、衝突規則；新增 runtime 整合測試驗證存檔啟用閘門。
+- 此修正不新增任何正典課表或 NPC 私人行程；40 位 NPC 的未知日程仍維持 unknown。下一個 P1 仍是來源化個人日程資料、可計算移動路線與離屏行動執行器。
+- CI 結果待本輪提交後實際執行；在 workflow 通過前不標記驗收完成。
