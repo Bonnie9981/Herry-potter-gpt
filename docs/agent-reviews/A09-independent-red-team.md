@@ -351,3 +351,14 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - simulation_rule 必須在個別 SIM 明確啟用；玩家介入可使原著基準時間線分支。
 - CI Agent Review Progress #809 PASS、Validate simulation data #393 PASS：42 JSON、204 新版 tests、29 原始物件回歸；policy validator、host-context compiler、source indexes 與 mechanics dry-run 均 PASS。
 - **判定：PASS WITH NOTES。** 當前場景內 NPC 短期反應規則可供主持使用；完整 live NPC state、全年日程、離屏位置／行動與存檔恢復仍未完成，完整長期模擬繼續 BLOCKED。
+
+
+## 第三十四輪後續獨立紅隊複查：SIM runtime 初始化與時鐘（2026-12-03）
+- 檢查 `scripts/simulation_runtime.py`、`engine/SIM_RUNTIME.md`、`saves/SIM-TEMPLATE.json` 與 `tests/test_simulation_runtime.py`。
+- 初始化必須有 SIM ID、玩家名稱及玩家自訂的精確起始時間；時鐘限於 1991-09-01 至 1992-08-31，並明確標示精確時間不是原著正典時間。
+- 40 筆參考 NPC 現可實例化為 SIM-local records；所有未有證據的地點、活動、個人日程、目標、記憶及動態關係維持 unknown／空集合。
+- 時鐘推進只套用明確可信課表；未知課表不視為自由時間；課表地點與目前位置不一致時阻擋，不瞬移。
+- 初始化與時鐘推進寫入非劇情系統事件；JSON round-trip 後仍可繼續推進；exclusive-create 防止覆寫既有存檔。
+- CI Agent Review Progress #822 PASS：42 JSON、216 新版 tests、12 runtime 專項 tests、29 原始物件回歸均通過。
+- **判定：SIM runtime 基礎層 PASS WITH NOTES。** 40 筆 NPC active records 與世界時鐘已可初始化／推進；但這不等於 NPC 具備完整生活。個人課表、可信位置／路線、目標生成規則、行動執行器、長期記憶與跨日恢復壓力測試仍未完成。
+- **A09 RT-A09-01 仍 P1。** 本輪只解除「SIM 內沒有 NPC active records」這個基礎缺口；完整目標、秘密知情者、個人日程及離屏自主生活仍未達標。
