@@ -9,7 +9,8 @@
       "name": "Albus Dumbledore",
       "role": "校長",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-DUMBLEDORE-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -22,7 +23,8 @@
       "name": "Minerva McGonagall",
       "role": "副校長、變形學教授、葛來分多院長",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-MCGONAGALL-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -35,7 +37,8 @@
       "name": "Filius Flitwick",
       "role": "符咒學教授、雷文克勞院長",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-FLITWICK-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -48,7 +51,8 @@
       "name": "Severus Snape",
       "role": "魔藥學教授、史萊哲林院長",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-SNAPE-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -61,7 +65,8 @@
       "name": "Quirinus Quirrell",
       "role": "黑魔法防禦術教授",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-QUIRRELL-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -74,7 +79,8 @@
       "name": "Pomona Sprout",
       "role": "藥草學教授、赫夫帕夫院長",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-SPROUT-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -87,7 +93,8 @@
       "name": "Cuthbert Binns",
       "role": "魔法史教授",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-BINNS-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -113,7 +120,8 @@
       "name": "Rolanda Hooch",
       "role": "飛行課教師、魁地奇裁判",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-HOOCH-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -126,7 +134,8 @@
       "name": "Rubeus Hagrid",
       "role": "鑰匙管理員、獵場看守",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-HAGRID-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -139,7 +148,8 @@
       "name": "Argus Filch",
       "role": "管理員",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-FILCH-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -152,7 +162,8 @@
       "name": "Poppy Pomfrey",
       "role": "校醫",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-POMFREY-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -165,7 +176,8 @@
       "name": "Sybill Trelawney",
       "role": "算命學教師",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-TRELAWNEY-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -233,7 +245,8 @@
       "house": "葛來分多",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HARRY-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -247,7 +260,8 @@
       "house": "葛來分多",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-RON-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -261,7 +275,8 @@
       "house": "葛來分多",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HERMIONE-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -275,7 +290,8 @@
       "house": "葛來分多",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-NEVILLE-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -289,7 +305,8 @@
       "house": "葛來分多",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-SEAMUS-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -303,7 +320,8 @@
       "house": "葛來分多",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-DEAN-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -317,7 +335,8 @@
       "house": "史萊哲林",
       "year": "一年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-DRACO-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -359,7 +378,8 @@
       "house": "赫夫帕夫",
       "year": "同屆",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HANNAH-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -387,7 +407,8 @@
       "house": "赫夫帕夫",
       "year": "同屆",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ERNIE-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -429,7 +450,8 @@
       "house": "葛來分多",
       "year": "高年級；魁地奇隊長兼守門員",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-OLIVER-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -443,7 +465,8 @@
       "house": "葛來分多",
       "year": "五年級；級長",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-PERCY-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -457,7 +480,8 @@
       "house": "葛來分多",
       "year": "三年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-FRED-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -471,7 +495,8 @@
       "house": "葛來分多",
       "year": "三年級",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-GEORGE-FACTFILE"
       ],
       "source_status": "canon_confirmed",
       "active_state_created": false,
@@ -485,7 +510,8 @@
       "house": "葛來分多",
       "year": "魁地奇隊員；年級待核對",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ANGELINA-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -499,7 +525,8 @@
       "house": "葛來分多",
       "year": "魁地奇隊員；年級待核對",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ALICIA-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -513,7 +540,8 @@
       "house": "葛來分多",
       "year": "魁地奇隊員；年級待核對",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-KATIE-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -527,7 +555,8 @@
       "house": "葛來分多",
       "year": "年級待核對",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-LEE-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
@@ -541,7 +570,8 @@
       "house": "赫夫帕夫",
       "year": "高年級；具體年級待核對",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-CEDRIC-FACTFILE"
       ],
       "source_status": "canon_partial",
       "active_state_created": false,
