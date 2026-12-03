@@ -18,7 +18,7 @@ class NPCSchedulerTests(unittest.TestCase):
         self.assertEqual(evaluate_npc_schedule(self.make_npc([entry]), "1991-09-02T09:30:00")["status"], "unknown")
 
     def test_daily_explicit_schedule_is_resolved(self):
-        entry = {"schedule_id": "s1", "start": "09:00", "end": "10:00", "recurrence": "daily", "activity": "lesson", "location_id": "classroom", "source_status": "simulation_rule"}
+        entry = {"schedule_id": "s1", "start": "09:00", "end": "10:00", "recurrence": "daily", "activity": "lesson", "location_id": "classroom", "source_status": "simulation_rule", "rule_id": "RULE-LESSON-01"}
         result = evaluate_npc_schedule(self.make_npc([entry]), "1991-09-02T09:30:00", {"RULE-LESSON-01"})
         self.assertEqual(result["status"], "scheduled")
         self.assertEqual(result["location_id"], "classroom")
