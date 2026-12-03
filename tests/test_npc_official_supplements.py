@@ -41,6 +41,8 @@ class NPCOfficialSupplementTests(unittest.TestCase):
             "alicia_spinnet": "SRC-WW-ALICIA-FACTFILE",
             "katie_bell": "SRC-WW-KATIE-FACTFILE",
             "angelina_johnson": "SRC-WW-ANGELINA-FACTFILE",
+            "lee_jordan": "SRC-WW-LEE-FACTFILE",
+            "cedric_diggory": "SRC-WW-CEDRIC-FACTFILE",
         }
         by_id = {row["npc_id"]: row for row in profiles}
         self.assertEqual(len(profiles), 40)
