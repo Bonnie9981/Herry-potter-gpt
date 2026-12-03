@@ -25,7 +25,7 @@
 19. [NPC 個體知識矩陣](database/npc_knowledge_matrix_1991-1992.json)：只預置 self-only 知識，沒有跨 NPC 或劇情秘密授權。
 20. [NPC 日常節奏框架](database/npc_daily_routine_framework.json)：通用活動階段，不虛構鐘點或個人行程。
 21. [NPC 知識事件引擎](engine/NPC_KNOWLEDGE_ENGINE.md)：明確目擊、一對一轉述、秘密授權與敘事知識閘門。
-22. [NPC 日程解析器](engine/NPC_SCHEDULER.md)：解析已來源化的個別日程，處理例外與衝突；未知時不推測角色位置。
+22. [NPC 日程解析器](engine/NPC_SCHEDULER.md)：解析已來源化的個別日程，處理例外與衝突；模擬規則必須由當前 SIM 明確啟用，未知時不推測角色位置。
 23. [場景感知解析器](engine/SCENE_PERCEPTION.md)：僅根據逐 NPC 明確視聽證據授予觀察；未知視線、遮蔽、注意力或聲音條件一律 fail-closed。
 24. [NPC 行動規劃器](engine/NPC_ACTION_PLANNER.md)：持久行動只接受明確目標、已解析日程與有證據的前置條件；場景內短期反應另依有界自主協定。
 25. [地點導航與路線解析](engine/LOCATION_NAVIGATION.md)：以來源化有向邊查找最短時間路線；日期限定邊須提供日期，且每條邊必須對齊空間證據與估時來源。
