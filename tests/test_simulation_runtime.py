@@ -143,10 +143,13 @@ class SimulationRuntimeTests(unittest.TestCase):
         result = advance_simulation(save, 20)
         self.assertEqual(result["unknown_schedules"], 40)
         self.assertIsNone(npc["current_state"]["activity"])
-        save["simulation_context"]["clock"]["world_datetime"] = "1991-09-01T20:00:00"
-        save["simulation_context"]["active_simulation_rules"] = ["RULE-TEST-LESSON"]
-        result = advance_simulation(save, 20)
-        self.assertEqual(npc["current_state"]["activity"], "configured lesson")
+        active_save = self.create_save()
+        active_npc = next(x for x in active_save["npc_states"] if x["npc_id"] == "harry_potter")
+        active_npc["current_state"].update({"location_id": "great_hall", "status": "scene_observed"})
+        active_npc["schedule"] = copy.deepcopy(npc["schedule"])
+        active_save["simulation_context"]["active_simulation_rules"] = ["RULE-TEST-LESSON"]
+        result = advance_simulation(active_save, 20)
+        self.assertEqual(active_npc["current_state"]["activity"], "configured lesson")
         self.assertEqual(result["applied_scheduled_activities"], 1)
 
     def test_clock_advance_never_teleports_for_schedule_location(self):
