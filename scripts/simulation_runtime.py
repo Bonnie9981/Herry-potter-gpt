@@ -197,7 +197,7 @@ def advance_simulation(save: dict[str, Any], duration_minutes: int) -> dict[str,
         raise ValueError("simulation clock is missing world_datetime")
 
     clock = advance_clock(current, duration_minutes)
-    end = _parse_datetime(clock["ended_at"])
+    end = datetime.fromisoformat(clock["ended_at"])
     if end.date().isoformat() > TERM_RANGE_END:
         raise ValueError("clock advance would leave the 1991-1992 scenario boundary")
     new_timestamp = end.isoformat(timespec="seconds")
