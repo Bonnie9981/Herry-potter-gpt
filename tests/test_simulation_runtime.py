@@ -2,8 +2,9 @@ import copy
 import json
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from scripts.simulation_runtime import initialize_simulation, advance_simulation
+from scripts.simulation_runtime import initialize_simulation, advance_simulation, write_new_save
 from scripts.state_integrity import validate_npc_record, validate_event_log
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -149,6 +150,15 @@ class SimulationRuntimeTests(unittest.TestCase):
         save["simulation_context"]["clock"]["world_datetime"] = "1992-08-31T23:50:00"
         with self.assertRaisesRegex(ValueError, "scenario boundary"):
             advance_simulation(save, 20)
+
+    def test_save_writer_refuses_to_overwrite_existing_file(self):
+        save = self.create_save()
+        with TemporaryDirectory() as directory:
+            destination = Path(directory) / "SIM-101.json"
+            destination.write_text("keep-existing", encoding="utf-8")
+            with self.assertRaises(FileExistsError):
+                write_new_save(save, destination)
+            self.assertEqual(destination.read_text(encoding="utf-8"), "keep-existing")
 
     def test_round_trip_json_preserves_initialized_runtime(self):
         save = self.create_save()
