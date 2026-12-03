@@ -13,7 +13,7 @@
 - 局部主持狀態：1991-09-01 PS7 八事件已有來源化主持資料包，可供場景範圍測試；不代表正式 SIM 已開局
 - Agent 審查：A01–A08 首輪已執行；A01/A02/A04/A05 FAIL，A03/A06/A07/A08 PASS WITH NOTES
 - 獨立 Critic：PASS WITH NOTES；A09 已完成獨立紅隊複查，仍有 4 項 P1 阻擋開局
-- 自動化：最新 Agent Review Progress #762 PASS、Validate simulation data #377 PASS；41 JSON、193 新版測試、29 項原始物件回歸通過；開場場景主持資料包編譯與存檔隔離測試通過
+- 自動化：最新 Agent Review Progress #772 PASS、Validate simulation data #381 PASS；41 JSON、194 新版測試、29 項原始物件回歸通過；開場場景主持資料包編譯與存檔隔離測試通過
 - 完成率：不以主觀百分比計算；依驗收項目證據更新
 
 ## Agent 工作佇列
@@ -33,7 +33,7 @@
 1. npc_records 仍為空；1991-1992 參考 roster 是資料底稿，選定 SIM 年代後才建立 active NPC state。
 2. 地點索引已擴充至 48 個節點，僅有 9 條 1991-09-01 入校場景日期限定路線；全年通行、樓層、門禁與移動耗時仍不完整，不能聲稱已完成可自由導航的城堡地圖。
 3. 已有 1991-1992 科目目錄與 15 個第一學年事件節點、PS7 八事件開場時間線；逐週鐘點表、逐堂課日期及大部分日常事件仍未知。
-4. 咒語 62 條、具名魔藥 21 條仍是部分索引；目前 6 條咒語與 2 條魔藥有原著章節定位，完整魔藥配方不得推造。
+4. 咒語 62 條、具名魔藥 21 條仍是部分索引；目前 6 條咒語與 2 條魔藥有原著章節定位，另有 8 條咒語交叉引用官方補充資料；完整魔藥配方不得推造。
 5. CI 驗證資料結構及回歸樣本，不代表 NPC 自主決策、完整時間推進或主持敘事已被自動證明。
 6. 目前工作在 PR 分支，尚未合併 main；不會自行合併或改寫使用者的正式分支。
 ## 已完成的第一輪修正（GitHub Actions PASS）
@@ -377,3 +377,11 @@
 - 新增 `engine/HOST_SCENE_CONTEXT.md`、`tests/test_host_scene_context.py`（9 項測試），並將編譯器與 JSON 產物納入 Agent Review Progress workflow。
 - CI #762 PASS、Validate simulation data #377 PASS：41 JSON files validated；新版 193 tests PASS；原始物件互動 29 tests PASS；位置證據 10/10、空間關係 15/15、導航邊 9/9、開場事件 8/8；host-context compiler step PASS；完整 PS7 route 與既有 mechanics dry-run PASS。
 - **範圍裁決：** 1991-09-01 入校場景已具備可供主持查詢的來源化資料包；此成果不等於建立 40 位 NPC 的持續性活躍狀態，也不解除全年日程、離屏自主決策、完整地圖、百科逐條核對與長時間存檔恢復等阻擋。完整長期模擬仍 BLOCKED。
+
+
+## 第三十一輪：魔法目錄官方補充來源分層（2026-12-03）
+- 在 `database/source_registry.json` 登錄 8 筆 Wizarding World 官方魔法百科補充來源，並掛接到相應咒語目錄條目。
+- 新增 `official_supplement_evidence` 與官方書籍出現清單；明確限制為高層次效果／作品出現資訊，不等於原著章節定位，不代表角色已學會或具備熟練度。
+- 保持既有 6/62 咒語與 2/21 魔藥的 primary-text chapter locator 數量不變；不將官方補充資料升格成直接檢視原著。
+- 新增官方補充來源分層測試。CI Agent Review Progress #772 PASS、Validate simulation data #381 PASS：41 JSON、194 新版 tests、29 原始物件回歸；catalogue source index 83/83 matched。
+- **範圍裁決：** 魔法目錄的官方交叉來源更完整，但逐條原著章節定位仍未完成；不解除 A05 的完整百科阻擋。完整長期模擬仍 BLOCKED。
