@@ -9,7 +9,8 @@
 
 ## 總狀態
 - 階段：Phase 1 — 核心資料結構與回歸測試修復；已建立 1991-09-01 開場場景主持資料包
-- 開局狀態：部分場景可主持（1991-09-01 PS7 八事件）；完整長期模擬仍 BLOCKED
+- 開局狀態：BLOCKED（完整長期模擬尚未達開局門檻）
+- 局部主持狀態：1991-09-01 PS7 八事件已有來源化主持資料包，可供場景範圍測試；不代表正式 SIM 已開局
 - Agent 審查：A01–A08 首輪已執行；A01/A02/A04/A05 FAIL，A03/A06/A07/A08 PASS WITH NOTES
 - 獨立 Critic：PASS WITH NOTES；A09 已完成獨立紅隊複查，仍有 4 項 P1 阻擋開局
 - 自動化：最新 Agent Review Progress #762 PASS、Validate simulation data #377 PASS；41 JSON、193 新版測試、29 項原始物件回歸通過；開場場景主持資料包編譯與存檔隔離測試通過
