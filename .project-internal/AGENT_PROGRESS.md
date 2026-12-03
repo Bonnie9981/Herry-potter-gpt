@@ -13,7 +13,7 @@
 - 局部主持狀態：1991-09-01 PS7 八事件已有來源化主持資料包，可供場景範圍測試；不代表正式 SIM 已開局
 - Agent 審查：A01–A08 首輪已執行；A01/A02/A04/A05 FAIL，A03/A06/A07/A08 PASS WITH NOTES
 - 獨立 Critic：PASS WITH NOTES；A09 已完成獨立紅隊複查，仍有 4 項 P1 阻擋開局
-- 自動化：最新 Agent Review Progress #772 PASS、Validate simulation data #381 PASS；41 JSON、194 新版測試、29 項原始物件回歸通過；開場場景主持資料包編譯與存檔隔離測試通過
+- 自動化：最新 Agent Review Progress #809 PASS、Validate simulation data #393 PASS；42 JSON、204 新版測試、29 項原始物件回歸通過；開場場景主持資料包與有界 NPC 自主政策驗證通過
 - 完成率：不以主觀百分比計算；依驗收項目證據更新
 
 ## Agent 工作佇列
@@ -30,11 +30,11 @@
 | A09 獨立 Critic | PASS WITH NOTES | A01–A08 有可檢查報告及修正候選後執行 |
 
 ## 目前仍需處理的風險
-1. npc_records 仍為空；1991-1992 參考 roster 是資料底稿，選定 SIM 年代後才建立 active NPC state。
+1. npc_records 仍為空；40 位 NPC 參考檔已有 30 位連結官方人物資料、17 條公開關係邊，但仍不是 active NPC state。新協定只允許當前可觀察場景中的短期推論反應；完整個人目標、日程與離屏生活仍未建立。
 2. 地點索引已擴充至 48 個節點，僅有 9 條 1991-09-01 入校場景日期限定路線；全年通行、樓層、門禁與移動耗時仍不完整，不能聲稱已完成可自由導航的城堡地圖。
 3. 已有 1991-1992 科目目錄與 15 個第一學年事件節點、PS7 八事件開場時間線；逐週鐘點表、逐堂課日期及大部分日常事件仍未知。
 4. 咒語 62 條、具名魔藥 21 條仍是部分索引；目前 6 條咒語與 2 條魔藥有原著章節定位，另有 8 條咒語交叉引用官方補充資料；完整魔藥配方不得推造。
-5. CI 驗證資料結構及回歸樣本，不代表 NPC 自主決策、完整時間推進或主持敘事已被自動證明。
+5. CI 已驗證 42 JSON、204 新版測試與 29 項原始物件回歸；這些不代表完整 NPC 自主決策、全年時間推進或主持敘事已被自動證明。
 6. 目前工作在 PR 分支，尚未合併 main；不會自行合併或改寫使用者的正式分支。
 ## 已完成的第一輪修正（GitHub Actions PASS）
 - NPC template 新增 knowledge_item、memory_entry、schedule_entry、來源規則及結構化事件／行動欄位；另建 1991-1992 參考 roster（17 位教職員、23 位學生），不直接當作 active save。
@@ -385,3 +385,20 @@
 - 保持既有 6/62 咒語與 2/21 魔藥的 primary-text chapter locator 數量不變；不將官方補充資料升格成直接檢視原著。
 - 新增官方補充來源分層測試。CI Agent Review Progress #772 PASS、Validate simulation data #381 PASS：41 JSON、194 新版 tests、29 原始物件回歸；catalogue source index 83/83 matched。
 - **範圍裁決：** 魔法目錄的官方交叉來源更完整，但逐條原著章節定位仍未完成；不解除 A05 的完整百科阻擋。完整長期模擬仍 BLOCKED。
+
+
+## 第三十二輪：NPC 官方人物來源與社交關係補強（2026-12-03）
+- 40 位 1991-1992 參考 NPC 中，30 位已在 profile 與 roster 同步連結官方人物資料；其餘 10 位維持原始來源／未核實狀態，不以猜測補齊。
+- 官方補充資料只支援公開人物概況；較晚年級職務、後續事件、私人目標、秘密與 1991-1992 即時位置不得回填為當前狀態。
+- 公開關係網由 13 條增至 17 條，新增 Seamus–Dean 及 Alicia 與 Katie／Angelina／Oliver 的來源化友誼邊；未建立好感、信任或戀愛分數。
+- 1991-1992 roster 的 30 筆官方 source IDs 已同步至人物參考檔；測試檢查 profile／roster／source_registry 一致性。
+- CI #809 PASS、Validate simulation data #393 PASS：42 JSON、204 新版 tests、29 原始物件回歸；來源索引 83/83 matched。
+- **範圍裁決：** NPC 公開人物與社交參考更完整，但仍未建立 active state、完整私人關係、個人日程或離屏自主生活。
+
+## 第三十三輪：有界 NPC 自主行動協定（2026-12-03）
+- 新增 `database/npc_autonomy_policy.json`、`engine/NPC_AUTONOMY_PROTOCOL.md` 與 `scripts/validate_npc_autonomy_policy.py`。
+- 將行動來源分為 canon_confirmed、inference、simulation_rule、player_directed。場景內 inference 預設 ephemeral，不得建立私人秘密、長期私人目標、知識傳播或不可逆世界事件。
+- simulation_rule 必須在個別 SIM 明確啟用並具 rule_id；未知位置、未知課表、未知門禁維持 unknown／fail-closed。
+- 更新 NPC action planner 文件，明確區分「當前場景短期反應」與「需要來源及完整前置條件的持久行動」。
+- CI #809 PASS：有界自主政策 validator PASS、開場場景主持資料包編譯 PASS、42 JSON、204 新版 tests、29 原始物件回歸。
+- **範圍裁決：** 此協定讓主持者可在有證據的當前場景中呈現 NPC 短期自主反應；不會建立 live NPC states，也不會補造完整課表、秘密或離屏位置。完整長期模擬仍 BLOCKED。
