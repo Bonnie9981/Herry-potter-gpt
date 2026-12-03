@@ -328,9 +328,17 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 資料包逐事件使用原著場景時間線與 NPC 參考人物檔；每位 NPC 的場景位置綁定單一 event_id，不轉成持續性 current location。
 - 知識快照只處理截至當前事件的資料；Percy → Harry 報告仍為一對一 hearsay，沒有向 Ron 或全體新生擴散。
 - 未知時間、耗時、私人目標、個人課表與秘密持有人保持 unknown；不把未逐名列出的群體擴寫為人物。
-- 9 項新回歸測試、完整 193 項新版測試、29 項原始物件回歸，以及 CI 中的 host-context compiler step 均通過；Agent Review Progress #762 PASS、Validate simulation data #377 PASS。
+- 9 項新回歸測試、完整 194 項新版測試、29 項原始物件回歸，以及 CI 中的 host-context compiler step 均通過；Agent Review Progress #762 PASS、Validate simulation data #377 PASS。
 
 ### 獨立判定
 - **此功能範圍：PASS。** 1991-09-01 八事件的來源化場景資料包可供主持查詢，且沒有建立持續性玩家／NPC／世界存檔。
 - **完整長期模擬：仍 BLOCKED。** 本輪沒有解除 RT-A09-01（完整 live NPC state／個人目標／秘密知情者／長期日程／離屏自主行動）、RT-A09-02（全年可用地點路線）、RT-A09-03（完整咒語與魔藥百科）、RT-A09-04（真實情境長時間主持與存檔恢復）。
 - 不因開場場景資料包通過而宣稱整個霍格華茲模擬器已可不受限制地主持。
+
+
+## 第三十一輪後續獨立紅隊複查：官方魔法補充來源（2026-12-03）
+- 檢查 `database/source_registry.json`、`database/spell_catalogue.json` 與 `tests/test_magic_catalogue.py`。
+- 8 筆官方補充來源均登錄為 `official_supplement`，每條證據都明確標示不等於原著章節定位，也不會自動授予角色學習狀態或熟練度。
+- 原著直接檢視定位數量未被提升或偽造；既有 6/62 咒語與 2/21 魔藥章節定位維持不變。
+- Agent Review Progress #772 PASS、Validate simulation data #381 PASS；41 JSON、194 新版 tests、29 原始物件回歸、catalogue source index 83/83 matched。
+- **判定：PASS WITH NOTES。** 官方補充來源交叉驗證完成；逐條原著定位及完整魔法百科仍未完成，A05 不解除。
