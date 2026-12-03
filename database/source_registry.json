@@ -746,6 +746,96 @@
       "scope": "官方資料確認 Finite／Finite Incantatem 為一般反咒；不代表能解除所有高階魔法。",
       "url": "https://www.harrypotter.com/fact-file/spells/the-general-counter-spell",
       "title": "The General Counter-Spell (Finite / Finite Incantatem)"
+    },
+    {
+      "source_id": "SRC-WW-MCGONAGALL-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/minerva-mcgonagall",
+      "title": "Minerva McGonagall official fact file"
+    },
+    {
+      "source_id": "SRC-WW-FLITWICK-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/filius-flitwick",
+      "title": "Filius Flitwick official fact file"
+    },
+    {
+      "source_id": "SRC-WW-SPROUT-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/pomona-sprout",
+      "title": "Pomona Sprout official fact file"
+    },
+    {
+      "source_id": "SRC-WW-QUIRRELL-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/quirinus-quirrell",
+      "title": "Quirinus Quirrell official fact file"
+    },
+    {
+      "source_id": "SRC-WW-FILCH-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/argus-filch",
+      "title": "Argus Filch official fact file"
+    },
+    {
+      "source_id": "SRC-WW-TRELAWNEY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/sybill-trelawney",
+      "title": "Sybill Trelawney official fact file"
+    },
+    {
+      "source_id": "SRC-WW-HOOCH-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/rolanda-hooch",
+      "title": "Rolanda Hooch official fact file"
+    },
+    {
+      "source_id": "SRC-WW-POMFREY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/poppy-pomfrey",
+      "title": "Poppy Pomfrey official fact file"
+    },
+    {
+      "source_id": "SRC-WW-BINNS-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/pt/fact-file/characters-and-pets/cuthbert-binns",
+      "title": "Cuthbert Binns official fact file"
     }
   ],
   "claim_record_template": {
