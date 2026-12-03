@@ -362,3 +362,11 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - CI Agent Review Progress #822 PASS：42 JSON、216 新版 tests、12 runtime 專項 tests、29 原始物件回歸均通過。
 - **判定：SIM runtime 基礎層 PASS WITH NOTES。** 40 筆 NPC active records 與世界時鐘已可初始化／推進；但這不等於 NPC 具備完整生活。個人課表、可信位置／路線、目標生成規則、行動執行器、長期記憶與跨日恢復壓力測試仍未完成。
 - **A09 RT-A09-01 仍 P1。** 本輪只解除「SIM 內沒有 NPC active records」這個基礎缺口；完整目標、秘密知情者、個人日程及離屏自主生活仍未達標。
+
+
+## 第三十五輪補充：模擬規則啟用狀態審查（2026-12-03）
+- 發現 scheduler 對 `simulation_rule` 的信任檢查不完整：原本只確認來源類型，未要求 `rule_id`，也未查詢該規則是否在當前 SIM 啟用。
+- 風險：未啟用的模擬規則只要出現在 NPC schedule 即可執行，造成規則設定與世界狀態越權。
+- 修正：每筆模擬規則必須有 `rule_id`，且該 ID 必須列於當前存檔 `simulation_context.active_simulation_rules`；runtime 以該存檔的啟用集合解析。未啟用／缺 ID 均 fail-closed 為 unknown。
+- 新增 scheduler 與 runtime 整合測試；CI 尚待本輪提交後實際結果。
+- 判定：此單一缺陷修正後可進入 CI 驗證，但不解除 RT-A09-01（NPC 個人日程／離屏自主）、RT-A09-02（可計算路線）及端到端開局 BLOCKED。
