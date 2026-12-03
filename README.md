@@ -37,7 +37,7 @@
 31. [1991-09-01 開場場景時間線](database/scene_timeline_1991-09-01.json)：PS7 八個依序事件，記錄入校、分院、晚宴與葛來分多塔抵達；不建立 live state。
 32. [開場場景與知識橋接契約](engine/OPENING_SCENE_TIMELINE.md)：把 Percy 對 Harry 的一對一報告交給 NPC 知識引擎，並保留 hearsay 與非持久狀態邊界。
 33. [開場場景主持資料包](engine/HOST_SCENE_CONTEXT.md)：把原著場景、人物參考檔、事件位置與逐事件知識狀態編譯成主持可查詢資料；不建立持續性 NPC 狀態。
-34. [咒語部分目錄](database/spell_catalogue.json)：保留 62 條部分索引，已替 Alohomora、Wingardium Leviosa、Finite Incantatem、Tarantallegra、Expelliarmus、Lumos 補入原著章節定位。
+34. [咒語部分目錄](database/spell_catalogue.json)：保留 62 條部分索引，已有 6 條原著章節定位，另有 8 條官方補充來源交叉核對；官方補充不等於角色已學會。
 35. [魔藥部分目錄](database/potion_catalogue.json)：保留 21 條具名藥劑；PS8 的 Cure for Boils 與 Draught of Living Death 只填入原文明示材料／操作，不補完整配方。
 36. [魔藥部分配方契約](database/potion_system.json)：分開已知材料、觀察操作、順序限制與未知完整步驟。
 
@@ -81,7 +81,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最新已確認通過：Agent Review Progress #762 PASS、Validate simulation data #377 PASS；41 JSON、193 新版 tests、29 原始物件回歸。開場場景主持資料包編譯步驟及 9 項新回歸測試均通過。
+- 最新已確認通過：Agent Review Progress #772 PASS、Validate simulation data #381 PASS；41 JSON、194 新版 tests、29 原始物件回歸；catalogue source index 83/83 matched。開場場景主持資料包編譯步驟及 9 項新回歸測試均通過。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案保存、系統規則整合與開場場景資料包可執行，不等於全年 NPC 自主世界、完整百科或所有主持情境已完成。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
