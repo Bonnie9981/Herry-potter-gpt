@@ -18,7 +18,10 @@
       ],
       "group_type": "sibling_pair",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-LEE-FACTFILE",
+        "SRC-WW-FRED-FACTFILE",
+        "SRC-WW-GEORGE-FACTFILE"
       ],
       "evidence": "原始學生索引將弗雷與喬治列為「衛斯理雙胞胎」；兩人均為葛來分多三年級。"
     },
@@ -54,9 +57,10 @@
       "relation": "friend_of_group",
       "time_scope": "1991-1992 reference",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-LEE-FACTFILE"
       ],
-      "evidence": "原始學生索引稱 Lee Jordan 為衛斯理雙胞胎的朋友。",
+      "evidence": "原始學生索引稱 Lee Jordan 為衛斯理雙胞胎的朋友。 官方人物資料亦確認 Lee 與 Fred、George 是好友。",
       "status": "source_confirmed_public_relation"
     },
     {
