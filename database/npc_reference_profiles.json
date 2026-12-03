@@ -118,6 +118,17 @@
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其擔任副校長、變形學教授及葛來分多院長，並以嚴格而公平的教學形象著稱。",
+          "source_ids": [
+            "SRC-WW-MCGONAGALL-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
+        }
       ]
     },
     {
@@ -161,6 +172,17 @@
           "source_id": "SRC-WW-FLITWICK-FACTFILE",
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其擔任符咒學教授及雷文克勞院長；教學重視咒語發音與魔杖動作。",
+          "source_ids": [
+            "SRC-WW-FLITWICK-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
         }
       ]
     },
@@ -261,6 +283,17 @@
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其於第一學年擔任黑魔法防禦術教授；此來源僅用於職務與公開背景，不推測私人動機。",
+          "source_ids": [
+            "SRC-WW-QUIRRELL-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
+        }
       ]
     },
     {
@@ -305,6 +338,17 @@
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其擔任藥草學教授及赫夫帕夫院長，教學與溫室植物照料密切相關。",
+          "source_ids": [
+            "SRC-WW-SPROUT-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
+        }
       ]
     },
     {
@@ -348,6 +392,17 @@
           "source_id": "SRC-WW-BINNS-FACTFILE",
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其教授魔法史，並以幽靈身分持續任教。",
+          "source_ids": [
+            "SRC-WW-BINNS-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
         }
       ]
     },
@@ -425,6 +480,17 @@
           "source_id": "SRC-WW-HOOCH-FACTFILE",
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其負責飛行課並擔任魁地奇比賽裁判。",
+          "source_ids": [
+            "SRC-WW-HOOCH-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
         }
       ]
     },
@@ -523,6 +589,17 @@
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為霍格華茲管理員，常與 Mrs Norris 一同留意校園秩序。",
+          "source_ids": [
+            "SRC-WW-FILCH-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
+        }
       ]
     },
     {
@@ -565,6 +642,17 @@
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為霍格華茲校醫，負責照護生病或受傷的學生。",
+          "source_ids": [
+            "SRC-WW-POMFREY-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
+        }
       ]
     },
     {
@@ -606,6 +694,17 @@
           "source_id": "SRC-WW-TRELAWNEY-FACTFILE",
           "scope": "Official character fact file; supplementary public overview only.",
           "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其擔任算命學教授；占卜教學內容不代表每項預測都必然成真。",
+          "source_ids": [
+            "SRC-WW-TRELAWNEY-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public-role summary only; do not infer private motives, hidden knowledge, or exact present location"
         }
       ]
     },
