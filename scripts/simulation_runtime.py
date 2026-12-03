@@ -211,7 +211,7 @@ def advance_simulation(save: dict[str, Any], duration_minutes: int) -> dict[str,
 
     schedule_results = []
     for npc in save.get("npc_states", []):
-        result = evaluate_npc_schedule(npc, new_timestamp)
+        result = evaluate_npc_schedule(npc, new_timestamp, set(context.get("active_simulation_rules", [])))
         schedule_results.append(result)
         if result["status"] != "scheduled":
             continue
