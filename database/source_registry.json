@@ -1,0 +1,950 @@
+{
+  "version": "1.0.0",
+  "policy": "A source record identifies a source artifact, not proof that every claim in it is canon. Each claim must retain its own locator and verification status.",
+  "verification_statuses": [
+    "verified",
+    "partially_verified",
+    "unverified",
+    "conflict",
+    "not_applicable"
+  ],
+  "source_types": [
+    "original_project_instruction",
+    "original_project_database",
+    "book_primary_source",
+    "official_supplement",
+    "film_adaptation",
+    "game_adaptation",
+    "stage_adaptation",
+    "player_custom",
+    "simulation_rule",
+    "secondary_reference"
+  ],
+  "records": [
+    {
+      "source_id": "SRC-ORIG-INSTRUCTIONS",
+      "source_type": "original_project_instruction",
+      "path": "original/docs/霍格華茲模擬器完整指令.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "原始 GPT 主持指令逐字稿；不等同原著正典"
+    },
+    {
+      "source_id": "SRC-ORIG-CHECKLIST",
+      "source_type": "original_project_instruction",
+      "path": "original/docs/模擬回合檢查清單.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "原始回合 QA 規則"
+    },
+    {
+      "source_id": "SRC-ORIG-NPC-MODEL",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/npc-model.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "NPC 模擬規則；不是逐名 NPC 正典資料"
+    },
+    {
+      "source_id": "SRC-ORIG-ITEM-RULES",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/item-and-world-interaction.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "物件互動規則與示例；示例明示非新增正典事實"
+    },
+    {
+      "source_id": "SRC-ORIG-STATE-MODEL",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/state-model.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "模擬狀態欄位規格"
+    },
+    {
+      "source_id": "SRC-ORIG-ENGINE",
+      "source_type": "original_project_database",
+      "path": "original/global/systems/simulation-engine.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "高自由度主持引擎規則"
+    },
+    {
+      "source_id": "SRC-CURRICULUM-INDEX",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/curriculum.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "課程摘要；每週課表尚未恢復"
+    },
+    {
+      "source_id": "SRC-CANON-TIMELINE-INDEX",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/canon-school-timeline.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "事件索引；各事件細節仍須回查原著章節"
+    },
+    {
+      "source_id": "SRC-LOCATION-RECOVERY",
+      "source_type": "conversation_recovery",
+      "path": null,
+      "locator": "Recovered conversation dated 2026-11-25 15:01 UTC; original conversation content is not included in repository",
+      "verification_status": "partially_verified",
+      "scope": "八個地點名稱的對話摘要來源；非原始 GPT 匯出逐字稿"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-STAFF-1991",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/staff-1991.md",
+      "locator": "staff table and elective-teacher notes",
+      "verification_status": "partially_verified",
+      "scope": "1991-1992 教職員索引；個別職務仍須按原著章節或官方資料逐條回查"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/students-1991.md",
+      "locator": "1991 first-years and important students sections",
+      "verification_status": "partially_verified",
+      "scope": "1991-1992 重要學生索引；文件明示非完整全校名冊"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-TIMETABLE",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/timetable-and-lessons.md",
+      "locator": "whole_document",
+      "verification_status": "verified",
+      "scope": "課表缺乏完整正典資料的限制及課堂模擬原則"
+    },
+    {
+      "source_id": "SRC-SPELL-CHARMS",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/charms.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "符咒代表性索引；明示非完整清單"
+    },
+    {
+      "source_id": "SRC-SPELL-DARK",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/dark-magic.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "惡咒、咒罵、詛咒與黑魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-DEFENCE",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/defence-counter.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "防禦、反制與解除魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-HEALING",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/healing-repair.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "治療與修復魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-MOVEMENT",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/movement-summoning.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "召喚、移動與操控魔法索引"
+    },
+    {
+      "source_id": "SRC-SPELL-TECHNIQUES",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/techniques-special.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "特殊施法技巧及特殊魔法能力"
+    },
+    {
+      "source_id": "SRC-SPELL-TRANSFIGURATION",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/spells/transfiguration.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "變形術分支與實例"
+    },
+    {
+      "source_id": "SRC-POTION-HEALING",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/healing-antidotes.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "治療、解毒與恢復類魔藥索引；配方不完整"
+    },
+    {
+      "source_id": "SRC-POTION-MIND",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/mind-emotion.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "情緒、記憶與控制類魔藥索引"
+    },
+    {
+      "source_id": "SRC-POTION-OTHER",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/other-potions.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "其他特殊魔藥索引"
+    },
+    {
+      "source_id": "SRC-POTION-POISONS",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/poisons-dangerous.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "毒藥與危險魔藥類別說明；未提供完整配方"
+    },
+    {
+      "source_id": "SRC-POTION-SLEEP",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/sleep-awakening.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "睡眠、清醒與狀態調節類魔藥索引"
+    },
+    {
+      "source_id": "SRC-POTION-TRANSFORMATION",
+      "source_type": "original_project_database",
+      "path": "original/global/magic/potions/transformation-identity.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "變形、外貌與身分類魔藥索引"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-LOCATIONS",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/locations.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "霍格華茲城堡與校園地點部分索引"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-CURRICULUM",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/curriculum.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "年級課程與必修／選修規則"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-SCHOOL-YEAR",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/school-year.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "學年節點與校園生活摘要"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-EXAMS",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/exams-and-grading.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "年級考試、O.W.L.、N.E.W.T. 與成績等級"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-OVERVIEW",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/overview.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "學校總覽、位置、學年與寄宿制度"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-HOUSES",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/houses.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "四學院、創辦人、價值與分院原則"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-GHOSTS",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/ghosts-and-portraits.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "幽靈、肖像與城堡居民"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-RULES",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/rules-and-student-life.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "校規、學院積分、級長及處分"
+    },
+    {
+      "source_id": "SRC-HOGWARTS-QUIDDITCH",
+      "source_type": "original_project_database",
+      "path": "original/global/hogwarts/quidditch-and-events.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "魁地奇球隊、球具、計分及校園活動"
+    },
+    {
+      "source_id": "SRC-WW-TRIO-OVERVIEW",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Harry、Ron、Hermione 官方人物介紹摘要；全系列回顧，時間點須另行限制",
+      "url": "https://www.harrypotter.com/features/web-harry-potter-whos-who-harry-ron-hermione-hp-at-home"
+    },
+    {
+      "source_id": "SRC-WW-HARRY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Harry 官方人物資料；身份、背景、學院與能力，部分為全系列回顧",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/harry-potter"
+    },
+    {
+      "source_id": "SRC-WW-DRACO-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Draco 官方人物資料；學院、同伴、對立與行為摘要，部分為全系列回顧",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/draco-malfoy"
+    },
+    {
+      "source_id": "SRC-WW-NEVILLE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Neville 官方人物資料；外在評價、羞怯、草藥學興趣與全系列發展",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/neville-longbottom"
+    },
+    {
+      "source_id": "SRC-WW-DUMBLEDORE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Dumbledore 官方人物資料；校長身份、性格外觀與能力",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/albus-dumbledore"
+    },
+    {
+      "source_id": "SRC-WW-SNAPE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Snape 官方人物資料；魔藥教授、史萊哲林院長及公開行為摘要",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/severus-snape"
+    },
+    {
+      "source_id": "SRC-WW-HAGRID-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Hagrid 官方人物資料；鑰匙管理員、獵場看守、身世與對奇獸的態度",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/rubeus-hagrid"
+    },
+    {
+      "source_id": "SRC-WW-RON-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/ron-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Ron 官方人物資料；全系列回顧，需區分 1991-1992 當下狀態"
+    },
+    {
+      "source_id": "SRC-WW-HERMIONE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/hermione-granger",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Hermione 官方人物資料；學習、勇氣與友誼摘要"
+    },
+    {
+      "source_id": "SRC-WW-FRED-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/fred-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Fred 官方人物資料；雙胞胎、惡作劇與魁地奇摘要"
+    },
+    {
+      "source_id": "SRC-WW-GEORGE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/george-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "George 官方人物資料；雙胞胎、惡作劇與魁地奇摘要"
+    },
+    {
+      "source_id": "SRC-WW-PERCY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/percy-weasley",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Percy 官方人物資料；規則、抱負與級長職務摘要"
+    },
+    {
+      "source_id": "SRC-WW-OLIVER-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/oliver-wood",
+      "locator": "official character fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Oliver 官方人物資料；魁地奇隊長、守門員與競爭性格摘要"
+    },
+    {
+      "source_id": "SRC-SUBJECT-TRANSFIGURATION",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/transfiguration.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "變形學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-CHARMS",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/charms.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "符咒學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-POTIONS",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/potions.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "魔藥學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-HISTORY_OF_MAGIC",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/history-of-magic.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "魔法史 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-DEFENCE_AGAINST_DARK_ARTS",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/defence-against-dark-arts.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "黑魔法防禦術 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-ASTRONOMY",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/astronomy.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "天文學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-HERBOLOGY",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/herbology.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "藥草學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-FLYING",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/flying.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "飛行課 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-ARITHMANCY",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/arithmancy.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "算術占卜學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-MUGGLE_STUDIES",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/muggle-studies.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "麻瓜研究 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-DIVINATION",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/divination.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "算命學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-ANCIENT_RUNES",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/ancient-runes.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "古代神秘文字研究 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-SUBJECT-CARE_OF_MAGICAL_CREATURES",
+      "source_type": "original_project_database",
+      "path": "original/global/academics/subjects/care-of-magical-creatures.md",
+      "locator": "whole_document",
+      "verification_status": "partially_verified",
+      "scope": "奇獸飼育學 科目索引；不是原著完整課程表，教學細節與課程順序仍需逐章核對"
+    },
+    {
+      "source_id": "SRC-WW-WEASLEY-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World fact file; external source",
+      "verification_status": "partially_verified",
+      "scope": "Weasley family composition, Arthur/Molly and their seven children; retrospective facts must be time-gated",
+      "url": "https://www.harrypotter.com/fact-file/magical-miscellany/the-weasleys"
+    },
+    {
+      "source_id": "SRC-WW-SACRED-28",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World feature; external source",
+      "verification_status": "partially_verified",
+      "scope": "Sacred Twenty-Eight family background and selected Longbottom/Malfoy/Weasley/Prewett facts; retrospective facts must be time-gated",
+      "url": "https://www.harrypotter.com/features/who-are-the-sacred-twenty-eight"
+    },
+    {
+      "source_id": "SRC-WW-MALFOY-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World feature; external source",
+      "verification_status": "partially_verified",
+      "scope": "Malfoy family members, Draco as only child of Lucius and Narcissa, historical family details",
+      "url": "https://www.harrypotter.com/features/harry-potter-101-the-malfoy-family"
+    },
+    {
+      "source_id": "SRC-WW-POTTER-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "J.K. Rowling writing hosted by Wizarding World; external source",
+      "verification_status": "partially_verified",
+      "scope": "Potter lineage and James's parents Fleamont and Euphemia; later genealogy must be time-gated",
+      "url": "https://www.harrypotter.com/pt/writing-by-jk-rowling/the-potter-family"
+    },
+    {
+      "source_id": "SRC-WW-DURSLEY-FAMILY",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official Wizarding World feature; external source",
+      "verification_status": "partially_verified",
+      "scope": "Petunia as Lily's sister, Petunia/Vernon marriage and Dudley as their son; Harry's aunt/uncle/cousin relationships",
+      "url": "https://www.harrypotter.com/features/why-did-harry-potter-live-with-the-dursleys"
+    },
+    {
+      "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "J.K. Rowling, Harry Potter and the Philosopher's Stone (US title: Sorcerer's Stone), chapters 1–17; chapter-level locators are used, no page numbers inferred",
+      "verification_status": "partially_verified",
+      "scope": "1991–1992 first-year narrative sequence; exact calendar dates only when independently supported, otherwise relative order or broad period",
+      "title": "Harry Potter and the Philosopher's Stone"
+    },
+    {
+      "source_id": "SRC-SIM-LOCATION-ROUTE-RULES",
+      "source_type": "simulation_rule",
+      "path": "engine/LOCATION_NAVIGATION.md",
+      "locator": "whole_document",
+      "verification_status": "not_applicable",
+      "scope": "Simulator contract for directed route edges, travel-time routing, provenance gates and unknown-route handling; not a canon map source."
+    },
+    {
+      "source_id": "SRC-HPLEX-HOGWARTS-CASTLE",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Hogwarts Castle overview; moving spaces, staircases and non-static floor plan",
+      "url": "https://www.hp-lexicon.org/place/great-britain-united-kingdom/scotland/hogwarts-castle/"
+    },
+    {
+      "source_id": "SRC-HPLEX-GROUND-FLOOR",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Ground-floor spatial summary and Entrance Hall features",
+      "url": "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/"
+    },
+    {
+      "source_id": "SRC-HPLEX-DUNGEONS",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Dungeon passages and qualified access relationships",
+      "url": "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/dungeons/"
+    },
+    {
+      "source_id": "SRC-HPLEX-GREAT-HALL",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Great Hall, antechamber and Entrance Hall descriptive evidence",
+      "url": "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/great-hall/"
+    },
+    {
+      "source_id": "SRC-HPLEX-ATLAS-INTRO",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Atlas methodology; fan reconstructions explicitly not canon",
+      "url": "https://www.hp-lexicon.org/place/atlas-wizarding-world/atlas-of-hogwarts/"
+    },
+    {
+      "source_id": "SRC-HPLEX-SECRET-PASSAGES",
+      "source_type": "secondary_reference",
+      "path": null,
+      "locator": "external research page; use only as secondary lead and verify against primary novel locator",
+      "verification_status": "partially_verified",
+      "scope": "Book-referenced secret passages; year and knowledge gating required",
+      "url": "https://www.hp-lexicon.org/thing/secret-passages/"
+    },
+    {
+      "source_id": "SRC-BOOK-CHAMBER-SECRETS",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "Chapters 12–13: The Polyjuice Potion; The Very Secret Diary",
+      "verification_status": "partially_verified",
+      "scope": "1992–1993 second-year narrative; later than the target simulation year",
+      "title": "Harry Potter and the Chamber of Secrets"
+    },
+    {
+      "source_id": "SRC-BOOK-GOBLET-OF-FIRE",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "Chapters 17 and 21: The Four Champions; The House-Elf Liberation Front",
+      "verification_status": "partially_verified",
+      "scope": "1994–1995 fourth-year narrative; use only as later corroboration of persistent architecture, not as direct proof of 1991–1992 state",
+      "title": "Harry Potter and the Goblet of Fire"
+    },
+    {
+      "source_id": "SRC-BOOK-ORDER-OF-PHOENIX",
+      "source_type": "book_primary_source",
+      "path": null,
+      "locator": "Chapter 32: Out of the Fire",
+      "verification_status": "partially_verified",
+      "scope": "1995–1996 fifth-year narrative; not direct evidence for 1991–1992 floor placement",
+      "title": "Harry Potter and the Order of the Phoenix"
+    },
+    {
+      "source_id": "SRC-WW-HUFFLEPUFF-COMMON-ROOM",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "Official Rowling writing hosted by Wizarding World; external source",
+      "verification_status": "partially_verified",
+      "scope": "Authorial supplementary description of the corridor shared by the kitchens and Hufflepuff common-room entrance",
+      "title": "J.K. Rowling, Hufflepuff Common Room",
+      "url": "https://www.harrypotter.com/writing-by-jk-rowling/hufflepuff-common-room"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-ACCIO",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Accio 為召喚咒，主要用途為召喚物件；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-summoning-charm",
+      "title": "The Summoning Charm (Accio)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-RIDDIKULUS",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Riddikulus 用於使波巴洞呈現滑稽形態並以笑聲驅退；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-boggart-banishing-charm",
+      "title": "The Boggart-Banishing Charm (Riddikulus)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-LUMOS",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Lumos 使魔杖尖端發光；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-wand-lighting-charm",
+      "title": "The Wand-lighting Charm (Lumos)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-NOX",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Nox 可熄滅 Lumos 產生的魔杖光；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-wand-extinguishing-charm",
+      "title": "The Wand-extinguishing Charm (Nox)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-PATRONUS",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認守護神咒的防護用途與守護神形態；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-patronus-charm",
+      "title": "The Patronus Charm (Expecto Patronum)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-PROTEGO",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Protego 為個人防護咒；不推導其可抵擋所有魔法。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-shield-charm",
+      "title": "The Shield Charm (Protego)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-WINGARDIUM",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Wingardium Leviosa 可使物件懸浮，並提及揮杖動作與發音要求；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-levitation-charm",
+      "title": "The Levitation Charm (Wingardium Leviosa)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-FINITE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Finite／Finite Incantatem 為一般反咒；不代表能解除所有高階魔法。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-general-counter-spell",
+      "title": "The General Counter-Spell (Finite / Finite Incantatem)"
+    },
+    {
+      "source_id": "SRC-WW-MCGONAGALL-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/minerva-mcgonagall",
+      "title": "Minerva McGonagall official fact file"
+    },
+    {
+      "source_id": "SRC-WW-FLITWICK-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/filius-flitwick",
+      "title": "Filius Flitwick official fact file"
+    },
+    {
+      "source_id": "SRC-WW-SPROUT-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/pomona-sprout",
+      "title": "Pomona Sprout official fact file"
+    },
+    {
+      "source_id": "SRC-WW-QUIRRELL-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/quirinus-quirrell",
+      "title": "Quirinus Quirrell official fact file"
+    },
+    {
+      "source_id": "SRC-WW-FILCH-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/argus-filch",
+      "title": "Argus Filch official fact file"
+    },
+    {
+      "source_id": "SRC-WW-TRELAWNEY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/sybill-trelawney",
+      "title": "Sybill Trelawney official fact file"
+    },
+    {
+      "source_id": "SRC-WW-HOOCH-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/rolanda-hooch",
+      "title": "Rolanda Hooch official fact file"
+    },
+    {
+      "source_id": "SRC-WW-POMFREY-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/poppy-pomfrey",
+      "title": "Poppy Pomfrey official fact file"
+    },
+    {
+      "source_id": "SRC-WW-BINNS-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
+      "url": "https://www.harrypotter.com/pt/fact-file/characters-and-pets/cuthbert-binns",
+      "title": "Cuthbert Binns official fact file"
+    },
+    {
+      "source_id": "SRC-WW-SEAMUS-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/seamus-finnigan",
+      "title": "Seamus Finnigan official fact file"
+    },
+    {
+      "source_id": "SRC-WW-DEAN-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/dean-thomas",
+      "title": "Dean Thomas official fact file"
+    },
+    {
+      "source_id": "SRC-WW-ERNIE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/ernie-macmillan-fact-file",
+      "title": "Ernie Macmillan official fact file"
+    },
+    {
+      "source_id": "SRC-WW-HANNAH-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/hannah-abbott-fact-file",
+      "title": "Hannah Abbott official fact file"
+    },
+    {
+      "source_id": "SRC-WW-ALICIA-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/alicia-spinnet",
+      "title": "Alicia Spinnet official fact file"
+    },
+    {
+      "source_id": "SRC-WW-KATIE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/katie-bell",
+      "title": "Katie Bell official fact file"
+    },
+    {
+      "source_id": "SRC-WW-ANGELINA-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/angelina-johnson",
+      "title": "Angelina Johnson official fact file"
+    },
+    {
+      "source_id": "SRC-WW-LEE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/lee-jordan",
+      "title": "Lee Jordan official fact file"
+    },
+    {
+      "source_id": "SRC-WW-CEDRIC-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/cedric-diggory",
+      "title": "Cedric Diggory official fact file"
+    }
+  ],
+  "claim_record_template": {
+    "claim_id": null,
+    "entity_id": null,
+    "claim": null,
+    "source_ids": [],
+    "source_locator": null,
+    "source_type": null,
+    "verification_status": "unverified",
+    "confidence": null,
+    "checked_at": null,
+    "notes": null
+  },
+  "rules": [
+    "A source file may contain simulation rules, user-authored content or summaries; do not label all its content as canon.",
+    "A canon claim must cite a primary book locator or an explicitly identified official source.",
+    "If only a whole-document locator is available, keep the claim partially verified or unverified.",
+    "Conflicting editions/adaptations remain separate records; never silently merge them.",
+    "Do not fabricate chapter numbers, page numbers, URLs, dates or quotations."
+  ]
+}

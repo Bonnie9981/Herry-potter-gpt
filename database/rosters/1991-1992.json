@@ -1,0 +1,590 @@
+{
+  "roster_id": "ROSTER-HOGWARTS-1991-1992",
+  "setting_period": "1991-1992",
+  "status": "reference_roster_not_active_save_state",
+  "source_policy": "人物名單依 repo 原始 1991-1992 學年索引整理；原始文件明示非完整全校名冊。僅有身份／年級資訊不代表已建立完整性格、秘密、日程或即時狀態。",
+  "staff": [
+    {
+      "npc_id": "albus_dumbledore",
+      "name": "Albus Dumbledore",
+      "role": "校長",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-DUMBLEDORE-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "阿不思・鄧不利多"
+      ]
+    },
+    {
+      "npc_id": "minerva_mcgonagall",
+      "name": "Minerva McGonagall",
+      "role": "副校長、變形學教授、葛來分多院長",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-MCGONAGALL-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "米奈娃・麥"
+      ]
+    },
+    {
+      "npc_id": "filius_flitwick",
+      "name": "Filius Flitwick",
+      "role": "符咒學教授、雷文克勞院長",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-FLITWICK-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "菲力・孚立維"
+      ]
+    },
+    {
+      "npc_id": "severus_snape",
+      "name": "Severus Snape",
+      "role": "魔藥學教授、史萊哲林院長",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-SNAPE-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "賽佛勒斯・石內卜"
+      ]
+    },
+    {
+      "npc_id": "quirinus_quirrell",
+      "name": "Quirinus Quirrell",
+      "role": "黑魔法防禦術教授",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-QUIRRELL-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "奎里納斯・奎若"
+      ]
+    },
+    {
+      "npc_id": "pomona_sprout",
+      "name": "Pomona Sprout",
+      "role": "藥草學教授、赫夫帕夫院長",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-SPROUT-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "波莫娜・芽菜"
+      ]
+    },
+    {
+      "npc_id": "cuthbert_binns",
+      "name": "Cuthbert Binns",
+      "role": "魔法史教授",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-BINNS-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "卡斯伯特・賓斯"
+      ]
+    },
+    {
+      "npc_id": "aurora_sinistra",
+      "name": "Aurora Sinistra",
+      "role": "天文學教授",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "奧羅拉・辛尼斯塔"
+      ]
+    },
+    {
+      "npc_id": "rolanda_hooch",
+      "name": "Rolanda Hooch",
+      "role": "飛行課教師、魁地奇裁判",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-HOOCH-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "羅蘭達・胡奇夫人"
+      ]
+    },
+    {
+      "npc_id": "rubeus_hagrid",
+      "name": "Rubeus Hagrid",
+      "role": "鑰匙管理員、獵場看守",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-HAGRID-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "魯霸・海格"
+      ]
+    },
+    {
+      "npc_id": "argus_filch",
+      "name": "Argus Filch",
+      "role": "管理員",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-FILCH-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "阿各・飛七"
+      ]
+    },
+    {
+      "npc_id": "poppy_pomfrey",
+      "name": "Poppy Pomfrey",
+      "role": "校醫",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-POMFREY-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "波比・龐芮夫人"
+      ]
+    },
+    {
+      "npc_id": "sybill_trelawney",
+      "name": "Sybill Trelawney",
+      "role": "算命學教師",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-TRELAWNEY-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "西碧・崔老妮"
+      ]
+    },
+    {
+      "npc_id": "bathsheda_babbling",
+      "name": "Bathsheda Babbling",
+      "role": "古代神秘文字研究教師；拼法待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "unverified",
+      "active_state_created": false,
+      "source_aliases": [
+        "芭絲妲・芭布玲"
+      ]
+    },
+    {
+      "npc_id": "septima_vector",
+      "name": "Septima Vector",
+      "role": "算術占卜學教師",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "薛提瑪・維克多"
+      ]
+    },
+    {
+      "npc_id": "charity_burbage",
+      "name": "Charity Burbage",
+      "role": "麻瓜研究教師",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "凱瑞蒂・布巴吉"
+      ]
+    },
+    {
+      "npc_id": "silvanus_kettleburn",
+      "name": "Silvanus Kettleburn",
+      "role": "奇獸飼育學前任教師，已退休",
+      "source_ids": [
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "席爾瓦努斯・凱特伯教授"
+      ]
+    }
+  ],
+  "students": [
+    {
+      "npc_id": "harry_potter",
+      "name": "Harry Potter",
+      "house": "葛來分多",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HARRY-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "哈利・波特"
+      ]
+    },
+    {
+      "npc_id": "ron_weasley",
+      "name": "Ron Weasley",
+      "house": "葛來分多",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-RON-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "榮恩・衛斯理"
+      ]
+    },
+    {
+      "npc_id": "hermione_granger",
+      "name": "Hermione Granger",
+      "house": "葛來分多",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HERMIONE-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "妙麗・格蘭傑"
+      ]
+    },
+    {
+      "npc_id": "neville_longbottom",
+      "name": "Neville Longbottom",
+      "house": "葛來分多",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-NEVILLE-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "奈威・隆巴頓"
+      ]
+    },
+    {
+      "npc_id": "seamus_finnigan",
+      "name": "Seamus Finnigan",
+      "house": "葛來分多",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-SEAMUS-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "西莫・斐尼干"
+      ]
+    },
+    {
+      "npc_id": "dean_thomas",
+      "name": "Dean Thomas",
+      "house": "葛來分多",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-DEAN-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "丁・湯瑪斯"
+      ]
+    },
+    {
+      "npc_id": "draco_malfoy",
+      "name": "Draco Malfoy",
+      "house": "史萊哲林",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-DRACO-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "馬份・跩哥"
+      ]
+    },
+    {
+      "npc_id": "vincent_crabbe",
+      "name": "Vincent Crabbe",
+      "house": "史萊哲林",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "文森・克拉"
+      ]
+    },
+    {
+      "npc_id": "gregory_goyle",
+      "name": "Gregory Goyle",
+      "house": "史萊哲林",
+      "year": "一年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "葛果・高爾"
+      ]
+    },
+    {
+      "npc_id": "hannah_abbott",
+      "name": "Hannah Abbott",
+      "house": "赫夫帕夫",
+      "year": "同屆",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HANNAH-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "漢娜・艾寶"
+      ]
+    },
+    {
+      "npc_id": "susan_bones",
+      "name": "Susan Bones",
+      "house": "赫夫帕夫",
+      "year": "同屆",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "蘇珊・波恩"
+      ]
+    },
+    {
+      "npc_id": "ernie_macmillan",
+      "name": "Ernie Macmillan",
+      "house": "赫夫帕夫",
+      "year": "同屆",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ERNIE-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "厄尼・麥米蘭"
+      ]
+    },
+    {
+      "npc_id": "justin_finch_fletchley",
+      "name": "Justin Finch-Fletchley",
+      "house": "赫夫帕夫",
+      "year": "同屆",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "賈斯汀・方列"
+      ]
+    },
+    {
+      "npc_id": "patil_name_unresolved",
+      "name": "帕蒂・巴提",
+      "house": null,
+      "year": "同屆；英文姓名／學院待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "unverified",
+      "active_state_created": false,
+      "source_aliases": [
+        "帕蒂・巴提"
+      ]
+    },
+    {
+      "npc_id": "oliver_wood",
+      "name": "Oliver Wood",
+      "house": "葛來分多",
+      "year": "高年級；魁地奇隊長兼守門員",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-OLIVER-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "奧利佛・木透"
+      ]
+    },
+    {
+      "npc_id": "percy_weasley",
+      "name": "Percy Weasley",
+      "house": "葛來分多",
+      "year": "五年級；級長",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-PERCY-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "派西・衛斯理"
+      ]
+    },
+    {
+      "npc_id": "fred_weasley",
+      "name": "Fred Weasley",
+      "house": "葛來分多",
+      "year": "三年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "弗雷與喬治・衛斯理"
+      ]
+    },
+    {
+      "npc_id": "george_weasley",
+      "name": "George Weasley",
+      "house": "葛來分多",
+      "year": "三年級",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "source_status": "canon_confirmed",
+      "active_state_created": false,
+      "source_aliases": [
+        "喬治・衛斯理"
+      ]
+    },
+    {
+      "npc_id": "angelina_johnson",
+      "name": "Angelina Johnson",
+      "house": "葛來分多",
+      "year": "魁地奇隊員；年級待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ANGELINA-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "安潔莉娜・強生"
+      ]
+    },
+    {
+      "npc_id": "alicia_spinnet",
+      "name": "Alicia Spinnet",
+      "house": "葛來分多",
+      "year": "魁地奇隊員；年級待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ALICIA-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "艾莉西亞・史賓尼"
+      ]
+    },
+    {
+      "npc_id": "katie_bell",
+      "name": "Katie Bell",
+      "house": "葛來分多",
+      "year": "魁地奇隊員；年級待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-KATIE-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "凱蒂・貝爾"
+      ]
+    },
+    {
+      "npc_id": "lee_jordan",
+      "name": "Lee Jordan",
+      "house": "葛來分多",
+      "year": "年級待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-LEE-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "李・喬丹"
+      ]
+    },
+    {
+      "npc_id": "cedric_diggory",
+      "name": "Cedric Diggory",
+      "house": "赫夫帕夫",
+      "year": "高年級；具體年級待核對",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-CEDRIC-FACTFILE"
+      ],
+      "source_status": "canon_partial",
+      "active_state_created": false,
+      "source_aliases": [
+        "卓克・塞德里克"
+      ]
+    }
+  ],
+  "activation_rules": [
+    "此檔是 1991-1992 參考 roster，不是完整全校名冊，也不是任何 SIM 的即時 NPC state。",
+    "只有選定 1991-1992 或明確採用此年代的模擬，才可將適用角色複製到該 SIM 的 npc_states。",
+    "每個角色的性格、秘密、記憶、日程與關係須另有來源或明確標記 inference；不可由名單自動生成。",
+    "其他年代須重新依年份建立或選取 roster；教授職務及學生年級不可跨年份沿用。",
+    "來源標記 canon_partial/unverified 的欄位不得在敘事中當成確定事實。"
+  ]
+}

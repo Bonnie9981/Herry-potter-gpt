@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "claim_level_reference_not_active_simulation_state",
+  "policy": [
+    "每筆事實獨立保存來源、時間範圍與主持限制；官方人物介紹屬補充資料，不自動等同小說逐章原文。",
+    "全系列回顧資料若無法確認在1991-1992的具體狀態，標記 retrospective_only，不可提前讓角色或旁人知道後續事件。",
+    "角色知道的事與讀者／主持人知道的事分開；角色知識仍須建立獨立 NPC knowledge entry 及取得途徑。",
+    "此資料不得用來自動建立秘密、私人關係、即時行程或活躍 NPC 狀態。"
+  ],
+  "records": [
+    {
+      "fact_id": "FACT-HARRY-001",
+      "npc_id": "harry_potter",
+      "field": "family",
+      "claim": "James Potter 與 Lily Potter 的獨生子。",
+      "source_ids": [
+        "SRC-WW-HARRY-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "background_before_1991",
+      "narrative_use": "可用於人物背景；不得假設所有學生都知道其家庭細節。"
+    },
+    {
+      "fact_id": "FACT-HARRY-002",
+      "npc_id": "harry_potter",
+      "field": "public_reputation",
+      "claim": "嬰兒時期在佛地魔施展索命咒後成為唯一已知倖存者，巫師界稱他為「活下來的男孩」。",
+      "source_ids": [
+        "SRC-WW-HARRY-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "before_1991",
+      "narrative_use": "這是巫師界流傳的公共名聲；不代表每位 NPC 知道所有事件細節。"
+    },
+    {
+      "fact_id": "FACT-HARRY-003",
+      "npc_id": "harry_potter",
+      "field": "personal_knowledge",
+      "claim": "在十一歲生日之前，Harry 不知道自己是巫師；收到邀請並進入魔法世界後才得知。",
+      "source_ids": [
+        "SRC-WW-HARRY-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "before_hogwarts_invitation",
+      "narrative_use": "主持前期童年場景時不得讓 Harry 先驗知道魔法世界。"
+    },
+    {
+      "fact_id": "FACT-HARRY-004",
+      "npc_id": "harry_potter",
+      "field": "house",
+      "claim": "葛來分多。",
+      "source_ids": [
+        "SRC-WW-HARRY-FACTFILE",
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "分院後使用；分院前不得提前套用。"
+    },
+    {
+      "fact_id": "FACT-RON-001",
+      "npc_id": "ron_weasley",
+      "field": "family",
+      "claim": "Ron 是七名手足中的第六個孩子，有五位哥哥及一位妹妹 Ginny。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "background_before_1991",
+      "narrative_use": "可用於家庭背景；家庭成員不因此自動出現在場景。"
+    },
+    {
+      "fact_id": "FACT-RON-002",
+      "npc_id": "ron_weasley",
+      "field": "relationship",
+      "claim": "Ron 在霍格華茲與 Harry 成為最好的朋友之一。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "develops_during_1991-1992",
+      "narrative_use": "不得在兩人尚未相識的時間點把深厚友誼當成既成狀態。"
+    },
+    {
+      "fact_id": "FACT-RON-003",
+      "npc_id": "ron_weasley",
+      "field": "house",
+      "claim": "葛來分多。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW",
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "分院後使用。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-001",
+      "npc_id": "hermione_granger",
+      "field": "family",
+      "claim": "麻瓜出身，父母都是牙醫。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "background_before_1991",
+      "narrative_use": "可作背景資料；不能假設同學都已知她的家庭。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-002",
+      "npc_id": "hermione_granger",
+      "field": "learning",
+      "claim": "勤奮且學業表現優異，入學前已閱讀課本。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "before_and_during_1991-1992",
+      "narrative_use": "可影響學習行為；不能把她寫成所有領域都無所不知。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-003",
+      "npc_id": "hermione_granger",
+      "field": "relationship",
+      "claim": "在霍格華茲與 Harry、Ron 成為親密朋友。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "develops_during_1991-1992",
+      "narrative_use": "關係應透過場景與事件逐步建立，不在開學第一刻直接套用終局親密程度。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-004",
+      "npc_id": "hermione_granger",
+      "field": "house",
+      "claim": "葛來分多。",
+      "source_ids": [
+        "SRC-WW-TRIO-OVERVIEW",
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "分院後使用。"
+    },
+    {
+      "fact_id": "FACT-DRACO-001",
+      "npc_id": "draco_malfoy",
+      "field": "house",
+      "claim": "史萊哲林學生。",
+      "source_ids": [
+        "SRC-WW-DRACO-FACTFILE",
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "分院後使用。"
+    },
+    {
+      "fact_id": "FACT-DRACO-002",
+      "npc_id": "draco_malfoy",
+      "field": "social_behavior",
+      "claim": "常與同院的 Crabbe、Goyle 一同行動，並喜歡對其他學生施展權勢。",
+      "source_ids": [
+        "SRC-WW-DRACO-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "可作行為傾向參考；不可把後續年份的權力或職務提前套用。"
+    },
+    {
+      "fact_id": "FACT-DRACO-003",
+      "npc_id": "draco_malfoy",
+      "field": "relationship",
+      "claim": "與 Harry 的對立始於兩人在摩金夫人長袍店相遇、Harry 拒絕其友誼提議。",
+      "source_ids": [
+        "SRC-WW-DRACO-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "before_1991-09-01",
+      "narrative_use": "可作關係起點；雙方的具體信任、敵意數值仍須由事件建立。"
+    },
+    {
+      "fact_id": "FACT-NEVILLE-001",
+      "npc_id": "neville_longbottom",
+      "field": "public_reputation",
+      "claim": "常被認為笨拙、害羞，且容易遺失或弄壞個人物品。",
+      "source_ids": [
+        "SRC-WW-NEVILLE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "全系列回顧摘要；場景中須依當時情境呈現，不可把旁人刻板印象當作客觀能力。"
+    },
+    {
+      "fact_id": "FACT-NEVILLE-002",
+      "npc_id": "neville_longbottom",
+      "field": "interest",
+      "claim": "對草藥學有明顯興趣與天分。",
+      "source_ids": [
+        "SRC-WW-NEVILLE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "develops_across_school_years",
+      "narrative_use": "興趣可作角色發展方向；熟練程度須按年份與練習累積。"
+    },
+    {
+      "fact_id": "FACT-DUMBLEDORE-001",
+      "npc_id": "albus_dumbledore",
+      "field": "role",
+      "claim": "1991-1992 學年擔任霍格華茲校長。",
+      "source_ids": [
+        "SRC-WW-DUMBLEDORE-FACTFILE",
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "可作公開身份。"
+    },
+    {
+      "fact_id": "FACT-DUMBLEDORE-002",
+      "npc_id": "albus_dumbledore",
+      "field": "public_profile",
+      "claim": "外表帶有古怪幽默感，但實際上極具洞察力，不能低估其判斷能力。",
+      "source_ids": [
+        "SRC-WW-DUMBLEDORE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "general_characterization",
+      "narrative_use": "不可將洞察力寫成全知；他仍須透過合理途徑取得資訊。"
+    },
+    {
+      "fact_id": "FACT-SNAPE-001",
+      "npc_id": "severus_snape",
+      "field": "role",
+      "claim": "1991-1992 學年為魔藥學教授及史萊哲林院長。",
+      "source_ids": [
+        "SRC-WW-SNAPE-FACTFILE",
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "可作公開身份。"
+    },
+    {
+      "fact_id": "FACT-SNAPE-002",
+      "npc_id": "severus_snape",
+      "field": "public_behavior",
+      "claim": "對非史萊哲林學生常表現出居高臨下或刻薄的態度。",
+      "source_ids": [
+        "SRC-WW-SNAPE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "這是公開行為摘要；不得據此揭露其私人動機或秘密。"
+    },
+    {
+      "fact_id": "FACT-HAGRID-001",
+      "npc_id": "rubeus_hagrid",
+      "field": "role",
+      "claim": "1991-1992 學年為霍格華茲獵場看守及鑰匙管理員。",
+      "source_ids": [
+        "SRC-WW-HAGRID-FACTFILE",
+        "SRC-HOGWARTS-STAFF-1991"
+      ],
+      "source_status": "cross_referenced",
+      "time_scope": "1991-1992",
+      "narrative_use": "不要把1993年才開始的奇獸飼育學教師職務提前套用。"
+    },
+    {
+      "fact_id": "FACT-HAGRID-002",
+      "npc_id": "rubeus_hagrid",
+      "field": "background",
+      "claim": "具有巨人血統，外表魁梧，但對奇獸與生物十分溫柔。",
+      "source_ids": [
+        "SRC-WW-HAGRID-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "general_characterization",
+      "narrative_use": "不得把喜愛奇獸推成不顧安全或對所有生物都無條件信任。"
+    },
+    {
+      "fact_id": "FACT-RON-004",
+      "npc_id": "ron_weasley",
+      "field": "personality",
+      "claim": "Ron 被官方人物資料描述為忠誠、勇敢且無私。",
+      "source_ids": [
+        "SRC-WW-RON-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "作為整體人物傾向，不可把他寫成不會嫉妒、害怕或犯錯。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-005",
+      "npc_id": "hermione_granger",
+      "field": "learning_style",
+      "claim": "Hermione 喜愛閱讀，常以書本與知識解決問題。",
+      "source_ids": [
+        "SRC-WW-HERMIONE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "可以影響她查資料與準備課業的方式；不代表她一開始就知道所有答案。"
+    },
+    {
+      "fact_id": "FACT-HERMIONE-006",
+      "npc_id": "hermione_granger",
+      "field": "personality",
+      "claim": "Hermione 兼具聰明、勇氣與問題解決能力。",
+      "source_ids": [
+        "SRC-WW-HERMIONE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "全系列總結；具體能力仍依當年學習與實際場景呈現。"
+    },
+    {
+      "fact_id": "FACT-FRED-001",
+      "npc_id": "fred_weasley",
+      "field": "identity",
+      "claim": "Fred 是衛斯理雙胞胎之一，George 是他的雙胞胎兄弟。",
+      "source_ids": [
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "1991-1992",
+      "narrative_use": "可作公開家庭關係。"
+    },
+    {
+      "fact_id": "FACT-FRED-002",
+      "npc_id": "fred_weasley",
+      "field": "behavior",
+      "claim": "Fred 常參與霍格華茲惡作劇，並擔任葛來分多魁地奇隊擊球手。",
+      "source_ids": [
+        "SRC-WW-FRED-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "惡作劇是行為傾向，不代表每次違規都由 Fred 發起；球隊職務按該學年資料核對。"
+    },
+    {
+      "fact_id": "FACT-GEORGE-001",
+      "npc_id": "george_weasley",
+      "field": "identity",
+      "claim": "George 是 Fred 的雙胞胎兄弟。",
+      "source_ids": [
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "1991-1992",
+      "narrative_use": "可作公開家庭關係。"
+    },
+    {
+      "fact_id": "FACT-GEORGE-002",
+      "npc_id": "george_weasley",
+      "field": "behavior",
+      "claim": "George 常與 Fred 惡作劇、逗弄哥哥 Percy，並擔任葛來分多魁地奇隊擊球手。",
+      "source_ids": [
+        "SRC-WW-GEORGE-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "行為傾向不是每個場景的固定腳本；球隊職務按該學年資料核對。"
+    },
+    {
+      "fact_id": "FACT-PERCY-001",
+      "npc_id": "percy_weasley",
+      "field": "personality",
+      "claim": "Percy 有抱負、較嚴肅，十分重視規則與職責。",
+      "source_ids": [
+        "SRC-WW-PERCY-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "school_years_retrospective",
+      "narrative_use": "可作人物傾向；不可把他簡化成只會守規矩。"
+    },
+    {
+      "fact_id": "FACT-PERCY-002",
+      "npc_id": "percy_weasley",
+      "field": "role",
+      "claim": "Percy 在 1991-1992 學年是葛來分多五年級級長。",
+      "source_ids": [
+        "SRC-HOGWARTS-STUDENTS-1991"
+      ],
+      "source_status": "original_project_index",
+      "time_scope": "1991-1992",
+      "narrative_use": "這是當年角色職務；Head Boy 是後續年份，不能提前使用。"
+    },
+    {
+      "fact_id": "FACT-OLIVER-001",
+      "npc_id": "oliver_wood",
+      "field": "personality",
+      "claim": "Oliver 對魁地奇極具競爭心，會以長篇賽前談話帶領球隊。",
+      "source_ids": [
+        "SRC-WW-OLIVER-FACTFILE"
+      ],
+      "source_status": "official_supplement",
+      "time_scope": "1991-1992",
+      "narrative_use": "只在魁地奇相關情境使用，不要把他所有對話都寫成戰術演講。"
+    }
+  ]
+}

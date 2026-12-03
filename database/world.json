@@ -20,9 +20,22 @@
     "magic": "magic_system.json",
     "talents": "talent_catalogue.json",
     "casting": "casting_profiles.json",
-    "potions": "potion_system.json",
+    "potions": "potion_catalogue.json",
     "modules": "simulation_modules.json",
-    "schema": "schema.json"
+    "schema": "schema.json",
+    "source_registry": "source_registry.json",
+    "spells": "spell_catalogue.json",
+    "curriculum": "curriculum/1991-1992.json",
+    "hogwarts_reference": "hogwarts_reference.json",
+    "lesson_catalogue": "lesson_catalogue_1991-1992.json",
+    "event_timeline": "world_event_timeline_1991-1992.json",
+    "npc_state_bootstrap": "npc_state_bootstrap_1991-1992.json",
+    "npc_knowledge_matrix": "npc_knowledge_matrix_1991-1992.json",
+    "npc_daily_routines": "npc_daily_routine_framework.json",
+    "location_evidence": "location_evidence_records.json",
+    "location_primary_locator_audit": "location_primary_locator_audit.json",
+    "location_spatial_relations": "location_spatial_relations.json",
+    "scene_timeline_1991_09_01": "scene_timeline_1991-09-01.json"
   },
   "classes": [],
   "items": [],
@@ -78,5 +91,28 @@
     "完整 NPC 自主行程與逐人秘密資料尚未全部建立；需按模擬年份及角色重要性建立。",
     "完整課表、天氣、經濟價格及所有事件觸發條件仍需逐項核實或標記為模擬推定。",
     "舊版 scripts/tests 尚需調整路徑並整合新版 CI 後執行。"
+  ],
+  "clock_model": {
+    "timezone": "Europe/London",
+    "calendar_source_status": "simulation_framework_only",
+    "date_precision": "unknown_until_simulation_initialized",
+    "school_week_definition": "unconfigured",
+    "day_start": null,
+    "day_end": null,
+    "time_step_policy": "Advance only by action duration or explicit scene transition; record estimated duration as simulation_rule.",
+    "no_canon_claim": true
+  },
+  "location_movement_policy": {
+    "route_source": "database/locations.json",
+    "unknown_route": "Do not invent a verified shortcut; narrate uncertainty or ask only if the route materially affects the choice.",
+    "time_accounting": "Every movement consumes a plausible duration and updates current location once."
+  },
+  "npc_reference_refs": [
+    "npc_reference_profiles.json",
+    "npc_fact_records.json",
+    "npc_relationship_reference.json",
+    "npc_family_network.json",
+    "npc_behavior_reference.json",
+    "npc_knowledge_policy.json"
   ]
 }

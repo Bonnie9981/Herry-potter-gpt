@@ -1,0 +1,618 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "year_scoped_subject_reference_not_weekly_timetable",
+  "source_policy": [
+    "每科內容承接原始專案科目索引，來源狀態為 partially_verified；不是原著完整課程表。",
+    "known_units 只列來源明示的代表性課程或學科範圍，不代表已知教學次序。",
+    "first_year_required=true 僅代表專案索引所列的一年級必修；weekly timetable 與具體上課日期仍未知。",
+    "選修科目從三年級起；不得讓一年級學生提前修習。",
+    "未確認教師、場地、課次或評量方式保留 null／空陣列，不臆造。"
+  ],
+  "summary": {
+    "subjects": 13,
+    "first_year_core": 8,
+    "electives": 5,
+    "weekly_timetable_available": false
+  },
+  "subjects": [
+    {
+      "subject_id": "transfiguration",
+      "name": "變形學",
+      "english_name": "Transfiguration",
+      "teacher_id": "minerva_mcgonagall",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": null,
+      "core_scope": "改變物體或生物的形態、本質與狀態。",
+      "skills": [
+        "精確意圖",
+        "魔杖動作控制",
+        "形態理解",
+        "變形穩定性"
+      ],
+      "known_units": [
+        {
+          "name": "火柴變針",
+          "scope": "first_year_representative",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "筆試",
+        "實作"
+      ],
+      "safety": [
+        "不完整或失控的變形可能造成危險。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-TRANSFIGURATION"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "嚴格",
+          "公正",
+          "重視規矩與學生"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
+    },
+    {
+      "subject_id": "charms",
+      "name": "符咒學",
+      "english_name": "Charms",
+      "teacher_id": "filius_flitwick",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": null,
+      "core_scope": "為物體或生物增添、改變或賦予特定性質與功能。",
+      "skills": [
+        "魔杖動作",
+        "咒語發音",
+        "效果控制",
+        "精準施法"
+      ],
+      "known_units": [
+        {
+          "name": "漂浮咒（Wingardium Leviosa）",
+          "scope": "first_year_representative",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "筆試",
+        "實作"
+      ],
+      "safety": [
+        "每個咒語的效果與限制獨立記錄；符咒學不等於所有魔法的總稱。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-CHARMS"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "教學細緻"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      },
+      "primary_text_lesson_evidence": [
+        {
+          "evidence_id": "LESSON-EV-CHARMS-PS10",
+          "entity_type": "spell",
+          "entity_id": "wingardium-leviosa",
+          "event_type": "first_year_practical_lesson",
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "chapter": 10,
+          "chapter_title": "Hallowe'en",
+          "date_scope": "1991-10-31",
+          "teacher_id": "filius_flitwick",
+          "location_id": null,
+          "exact_clock_time": null,
+          "notes": "Flitwick teaches first-years the levitation charm; the lesson directly demonstrates wrist movement, pronunciation and feather levitation."
+        }
+      ]
+    },
+    {
+      "subject_id": "potions",
+      "name": "魔藥學",
+      "english_name": "Potions",
+      "teacher_id": "severus_snape",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": "potions_classroom",
+      "core_scope": "辨識及處理魔法材料，依配方熬製魔藥。",
+      "skills": [
+        "材料辨識",
+        "精確秤量",
+        "切割與搗碎",
+        "加熱",
+        "攪拌方向與次數",
+        "溫度與時間控制",
+        "成品判斷"
+      ],
+      "known_units": [
+        {
+          "name": "疔瘡藥水",
+          "scope": "first_year_representative",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "理論",
+        "材料辨識",
+        "實際熬製"
+      ],
+      "safety": [
+        "沒有來源的配方、材料順序、火候或步驟不得自行補成正典。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-POTIONS"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "嚴厲",
+          "偏袒史萊哲林",
+          "與部分學生關係緊張"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      },
+      "primary_text_lesson_evidence": [
+        {
+          "evidence_id": "LESSON-EV-POTIONS-PS8",
+          "entity_type": "potion",
+          "entity_id": "cure-for-boils",
+          "event_type": "first_year_practical_lesson",
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "chapter": 8,
+          "chapter_title": "The Potions Master",
+          "date_scope": "first week of 1991-1992; exact date unknown",
+          "teacher_id": "severus_snape",
+          "location_id": "potions_classroom",
+          "exact_clock_time": null,
+          "notes": "Students are set to mix a simple Cure for Boils; only named materials and observed operations are recovered, not a complete recipe."
+        },
+        {
+          "evidence_id": "LESSON-EV-POTIONS-PS8-THEORY",
+          "entity_type": "potion",
+          "entity_id": "draught-of-living-death",
+          "event_type": "teacher_theoretical_explanation",
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "chapter": 8,
+          "chapter_title": "The Potions Master",
+          "date_scope": "first week of 1991-1992; exact date unknown",
+          "teacher_id": "severus_snape",
+          "location_id": "potions_classroom",
+          "exact_clock_time": null,
+          "notes": "Snape identifies the combination of asphodel and wormwood as the Draught of Living Death; this is a classroom explanation, not a student brewing event."
+        }
+      ]
+    },
+    {
+      "subject_id": "history_of_magic",
+      "name": "魔法史",
+      "english_name": "History of Magic",
+      "teacher_id": "cuthbert_binns",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": null,
+      "core_scope": "巫師社會歷史、制度、戰爭、人物、國際關係與重大事件。",
+      "skills": [
+        "記憶",
+        "年代脈絡",
+        "史料判讀",
+        "因果分析"
+      ],
+      "known_units": [
+        {
+          "name": "魔法世界歷史與重大事件",
+          "scope": "course_domain",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "理論知識",
+        "書面考試"
+      ],
+      "safety": [
+        "歷史天賦不等於自動知道所有年代、機密或未學習史料。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-HISTORY_OF_MAGIC"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "幽靈教授",
+          "授課方式枯燥",
+          "對學生反應不敏感"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
+    },
+    {
+      "subject_id": "defence_against_dark_arts",
+      "name": "黑魔法防禦術",
+      "english_name": "Defence Against the Dark Arts",
+      "teacher_id": "quirinus_quirrell",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": null,
+      "core_scope": "辨識、抵禦與處理黑魔法、危險生物、詛咒及其他威脅。",
+      "skills": [
+        "防禦",
+        "反制",
+        "危險辨識",
+        "臨場判斷",
+        "保護他人"
+      ],
+      "known_units": [],
+      "assessment": [
+        "依當年教師與課程安排；細節未知"
+      ],
+      "safety": [
+        "不得把防禦術等同於學習施展黑魔法。",
+        "教師與教學內容按年份核對。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-DEFENCE_AGAINST_DARK_ARTS"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "外表緊張",
+          "說話結巴"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
+    },
+    {
+      "subject_id": "astronomy",
+      "name": "天文學",
+      "english_name": "Astronomy",
+      "teacher_id": "aurora_sinistra",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": "astronomy_tower",
+      "core_scope": "星體、星座、行星位置與天象觀測。",
+      "skills": [
+        "夜間觀測",
+        "紀錄",
+        "星圖辨識",
+        "週期與位置判讀"
+      ],
+      "known_units": [
+        {
+          "name": "夜間天體觀測",
+          "scope": "course_domain",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "理論知識",
+        "觀測作業"
+      ],
+      "safety": [
+        "天文學是觀測學科，不可與占星或算命混為一談。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-ASTRONOMY"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "負責天文課與夜間觀測"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
+    },
+    {
+      "subject_id": "herbology",
+      "name": "藥草學",
+      "english_name": "Herbology",
+      "teacher_id": "pomona_sprout",
+      "required_years": "year_1_plus",
+      "first_year_required": true,
+      "course_type": "core",
+      "location_id": "greenhouse",
+      "core_scope": "魔法植物、真菌與材料的辨識、栽培、採收及安全處理。",
+      "skills": [
+        "土壤與環境控制",
+        "澆水與修剪",
+        "繁殖",
+        "毒性辨識",
+        "防護"
+      ],
+      "known_units": [
+        {
+          "name": "溫室植物辨識與照護",
+          "scope": "course_domain",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "理論",
+        "植物辨識",
+        "實作"
+      ],
+      "safety": [
+        "部分植物會攻擊、尖叫、釋放毒素或造成傷害。",
+        "藥草學與魔藥學相關但不是同一科目。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-HERBOLOGY"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "務實",
+          "照料植物",
+          "重視學生安全"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
+    },
+    {
+      "subject_id": "flying",
+      "name": "飛行課",
+      "english_name": "Flying",
+      "teacher_id": "rolanda_hooch",
+      "required_years": "year_1_basic_course",
+      "first_year_required": true,
+      "course_type": "basic_practical",
+      "location_id": "flying_grounds",
+      "core_scope": "飛天掃帚基本操作、起飛、停止、轉向、平衡與安全。",
+      "skills": [
+        "掃帚控制",
+        "起飛與降落",
+        "停止",
+        "轉向",
+        "平衡",
+        "飛行安全"
+      ],
+      "known_units": [
+        {
+          "name": "基礎掃帚操控",
+          "scope": "first_year_course",
+          "sequence_known": false
+        }
+      ],
+      "assessment": [
+        "實際操控",
+        "安全表現"
+      ],
+      "safety": [
+        "飛行課不等於魁地奇訓練；高飛行天賦不會自動取得球隊位置。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-FLYING"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false,
+      "teacher_pedagogy_evidence": {
+        "notes": [
+          "對飛行安全嚴格"
+        ],
+        "source_ids": [
+          "SRC-HOGWARTS-STAFF-1991"
+        ],
+        "source_status": "original_project_index_partially_verified",
+        "scope_note": "僅為原始教職員索引中的教師摘要，不是完整教學風格；不能把摘要寫成每堂課的固定表演。"
+      }
+    },
+    {
+      "subject_id": "arithmancy",
+      "name": "算術占卜學",
+      "english_name": "Arithmancy",
+      "teacher_id": "septima_vector",
+      "required_years": "elective_year_3_plus",
+      "first_year_required": false,
+      "course_type": "elective",
+      "location_id": null,
+      "core_scope": "數字及其魔法性質、數值關係與推算。",
+      "skills": [
+        "數學推理",
+        "符號",
+        "計算"
+      ],
+      "known_units": [],
+      "assessment": [
+        "理論與計算；詳細評量方式未核實"
+      ],
+      "safety": [
+        "原著對課程細節著墨有限，不補造正典課程。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-ARITHMANCY"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false
+    },
+    {
+      "subject_id": "muggle_studies",
+      "name": "麻瓜研究",
+      "english_name": "Muggle Studies",
+      "teacher_id": "charity_burbage",
+      "required_years": "elective_year_3_plus",
+      "first_year_required": false,
+      "course_type": "elective",
+      "location_id": null,
+      "core_scope": "麻瓜生活、社會、文化、科技、制度與麻瓜如何在沒有魔法的情況下生活。",
+      "skills": [
+        "跨文化理解",
+        "社會制度認識",
+        "科技與生活比較"
+      ],
+      "known_units": [],
+      "assessment": [
+        "詳細方式未核實"
+      ],
+      "safety": [
+        "課程內容不得以血統偏見當作客觀事實。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-MUGGLE_STUDIES"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false
+    },
+    {
+      "subject_id": "divination",
+      "name": "算命學",
+      "english_name": "Divination",
+      "teacher_id": "sybill_trelawney",
+      "required_years": "elective_year_3_plus",
+      "first_year_required": false,
+      "course_type": "elective",
+      "location_id": null,
+      "core_scope": "透過茶葉、手相、水晶球、占星等方法解讀徵兆與預兆。",
+      "skills": [
+        "象徵解讀",
+        "觀察",
+        "預兆詮釋"
+      ],
+      "known_units": [],
+      "assessment": [
+        "詳細方式未核實"
+      ],
+      "safety": [
+        "課程技巧、直覺、先天預言能力與真正預言事件分開記錄。",
+        "天賦高不等於每次預測準確或能無限制預知未來。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-DIVINATION"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false
+    },
+    {
+      "subject_id": "ancient_runes",
+      "name": "古代神秘文字研究",
+      "english_name": "Study of Ancient Runes",
+      "teacher_id": "bathsheda_babbling",
+      "required_years": "elective_year_3_plus",
+      "first_year_required": false,
+      "course_type": "elective",
+      "location_id": null,
+      "core_scope": "古代魔法文字、符文、語言與文本解讀。",
+      "skills": [
+        "文字辨識",
+        "語言結構",
+        "翻譯",
+        "語境判讀",
+        "古代文獻研究"
+      ],
+      "known_units": [],
+      "assessment": [
+        "詳細方式未核實"
+      ],
+      "safety": [
+        "讀懂符文不等於理解文本描述的儀式或能施展該魔法。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-ANCIENT_RUNES"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false
+    },
+    {
+      "subject_id": "care_of_magical_creatures",
+      "name": "奇獸飼育學",
+      "english_name": "Care of Magical Creatures",
+      "teacher_id": null,
+      "required_years": "elective_year_3_plus",
+      "first_year_required": false,
+      "course_type": "elective",
+      "location_id": null,
+      "core_scope": "魔法生物的辨識、習性、棲地、飲食、繁殖、照護與安全接觸。",
+      "skills": [
+        "生物辨識",
+        "棲地與飲食理解",
+        "照護",
+        "危險評估"
+      ],
+      "known_units": [],
+      "assessment": [
+        "詳細方式未核實"
+      ],
+      "safety": [
+        "1991-1992 任課教師未確認；海格於1993年接任，不可提前套用。",
+        "危險生物須遵守校方與法律規範。"
+      ],
+      "source_ids": [
+        "SRC-SUBJECT-CARE_OF_MAGICAL_CREATURES"
+      ],
+      "source_status": "original_project_index_partially_verified",
+      "weekly_slots": null,
+      "lesson_order": null,
+      "weekly_schedule_created": false
+    }
+  ]
+}

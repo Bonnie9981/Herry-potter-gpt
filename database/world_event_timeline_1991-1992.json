@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "chapter_ordered_timeline_partial",
+  "policy": [
+    "本表只建立第一集可確認的事件順序與有限日期，不把章節順序誤當成精確日期。",
+    "date_precision 只可為 exact_date、holiday_date、month_or_season、relative_order、unknown。",
+    "未有明確日期時 date 保持 null；不得以一般校曆推算事件日。",
+    "本表是主持者時間線參考，不代表所有 NPC 都知道事件；知識必須由目擊、告知或文件來源另行取得。",
+    "玩家介入可能改變事件結果；canon_event 是基準世界線，不是強制玩家必須照走的劇情。",
+    "後續系列才揭露的秘密不可從 timeline 自動寫入任何 NPC 的 active knowledge。"
+  ],
+  "source_ids": [
+    "SRC-BOOK-PHILOSOPHERS-STONE",
+    "SRC-HOGWARTS-SCHOOL-YEAR",
+    "SRC-WW-HARRY-FACTFILE"
+  ],
+  "events": [
+    {
+      "event_id": "EVT-1991-001",
+      "title": "Harry Potter 的十一歲生日",
+      "date": "1991-07-31",
+      "date_precision": "exact_date",
+      "order": 1,
+      "period": "summer_before_first_year",
+      "chapter_locator": "Chapter 1–4; birthday is independently documented by official character reference",
+      "participants": [
+        "harry_potter",
+        "rubeus_hagrid"
+      ],
+      "location_ids": [
+        "privet_drive"
+      ],
+      "summary": "Harry 度過十一歲生日，Hagrid 隨後向他揭露魔法世界與入學身分。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE",
+        "SRC-WW-HARRY-FACTFILE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "不要預設 Harry 在生日當下已知魔法世界；Hagrid 到來前的知識邊界必須保留。"
+    },
+    {
+      "event_id": "EVT-1991-002",
+      "title": "Hagrid 向 Harry 揭露魔法世界",
+      "date": "1991-07-31",
+      "date_precision": "exact_date",
+      "order": 2,
+      "period": "summer_before_first_year",
+      "chapter_locator": "Chapters 4–5",
+      "participants": [
+        "harry_potter",
+        "rubeus_hagrid"
+      ],
+      "location_ids": [
+        "hut_on_rock"
+      ],
+      "summary": "Hagrid 將入學信交給 Harry，說明其巫師身分並帶他接觸魔法世界。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "知情者首先限於現場角色；不得讓 Hogwarts NPC 自動知道兩人對話細節。"
+    },
+    {
+      "event_id": "EVT-1991-003",
+      "title": "斜角巷採買與古靈閣行程",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 3,
+      "period": "summer_before_first_year",
+      "chapter_locator": "Chapter 5",
+      "participants": [
+        "harry_potter",
+        "rubeus_hagrid"
+      ],
+      "location_ids": [
+        "diagon_alley",
+        "gringotts"
+      ],
+      "summary": "Harry 在 Hagrid 陪同下採買入學用品，並前往古靈閣。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "日期與每項採買的精確時間未知；古靈閣保管物的秘密不得擴散。"
+    },
+    {
+      "event_id": "EVT-1991-004",
+      "title": "霍格華茲特快車啟程",
+      "date": "1991-09-01",
+      "date_precision": "exact_date",
+      "order": 4,
+      "period": "start_of_school_year",
+      "chapter_locator": "Chapter 6",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "draco_malfoy"
+      ],
+      "location_ids": [
+        "kings_cross_platform_9_3_4"
+      ],
+      "summary": "新生與返校學生搭乘霍格華茲特快車前往學校。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE",
+        "SRC-HOGWARTS-SCHOOL-YEAR"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "列車上的相遇與談話必須依角色實際同車／在場情況記錄。"
+    },
+    {
+      "event_id": "EVT-1991-005",
+      "title": "新生分院與開學宴會",
+      "date": "1991-09-01",
+      "date_precision": "exact_date",
+      "order": 5,
+      "period": "start_of_school_year",
+      "chapter_locator": "Chapter 7",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "draco_malfoy",
+        "albus_dumbledore",
+        "minerva_mcgonagall"
+      ],
+      "location_ids": [
+        "great_hall"
+      ],
+      "summary": "一年級新生接受分院，霍格華茲開始 1991–1992 學年。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE",
+        "SRC-HOGWARTS-SCHOOL-YEAR"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "玩家若採用不同角色或分院結果，需以玩家確認設定覆蓋，不強制套用 Harry 的原著結果。"
+    },
+    {
+      "event_id": "EVT-1991-006",
+      "title": "第一學期課程與校園生活",
+      "date": null,
+      "date_precision": "month_or_season",
+      "order": 6,
+      "period": "autumn_term",
+      "chapter_locator": "Chapters 8–10",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "draco_malfoy"
+      ],
+      "location_ids": [],
+      "summary": "學生開始上課、完成作業並逐漸熟悉城堡與彼此。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "這是時段範圍，不是單一事件；不可把未明示的每日課表當作原著事實。"
+    },
+    {
+      "event_id": "EVT-1991-007",
+      "title": "萬聖節巨怪事件",
+      "date": "1991-10-31",
+      "date_precision": "holiday_date",
+      "order": 7,
+      "period": "autumn_term",
+      "chapter_locator": "Chapter 10",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger"
+      ],
+      "location_ids": [
+        "girls_bathroom"
+      ],
+      "summary": "萬聖節當晚，巨怪進入城堡，Harry、Ron 與 Hermione 遭遇危險並建立重要友誼。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "事件中各角色的知情細節依位置、視線與聽覺分開記錄；不可全校同步知道。"
+    },
+    {
+      "event_id": "EVT-1991-008",
+      "title": "聖誕假期與隱形斗篷",
+      "date": "1991-12-25",
+      "date_precision": "holiday_date",
+      "order": 8,
+      "period": "christmas_holiday",
+      "chapter_locator": "Chapter 12",
+      "participants": [
+        "harry_potter"
+      ],
+      "location_ids": [
+        "gryffindor_tower"
+      ],
+      "summary": "Harry 收到一件來歷未明的隱形斗篷。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "贈送者身份與斗篷來歷不可向未取得線索的 NPC 洩漏。"
+    },
+    {
+      "event_id": "EVT-1991-009",
+      "title": "厄里斯魔鏡的發現",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 9,
+      "period": "christmas_holiday",
+      "chapter_locator": "Chapter 12",
+      "participants": [
+        "harry_potter"
+      ],
+      "location_ids": [
+        "mirror_room"
+      ],
+      "summary": "Harry 在夜間探索時發現厄里斯魔鏡，並看見自己最深切的渴望。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "精確日期與其他學生是否知情均未指定；鏡中影像是個人視角資訊。"
+    },
+    {
+      "event_id": "EVT-1992-010",
+      "title": "尼樂・勒梅線索與魔法石調查",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 10,
+      "period": "second_half_of_school_year",
+      "chapter_locator": "Chapter 13",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger"
+      ],
+      "location_ids": [
+        "library"
+      ],
+      "summary": "三人逐步調查尼樂・勒梅與被保護的神秘物品。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "三人掌握的線索不代表全校師生都知道調查內容。"
+    },
+    {
+      "event_id": "EVT-1992-011",
+      "title": "Norbert 龍蛋與幼龍",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 11,
+      "period": "second_half_of_school_year",
+      "chapter_locator": "Chapter 14",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "rubeus_hagrid"
+      ],
+      "location_ids": [
+        "hagrid_hut"
+      ],
+      "summary": "Hagrid 私下孵育挪威脊背龍 Norbert，學生協助處理後續問題。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "龍蛋與幼龍的存在屬於有限知情資訊；不得讓全校 NPC 自動知道。"
+    },
+    {
+      "event_id": "EVT-1992-012",
+      "title": "禁忌森林留校勞動",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 12,
+      "period": "second_half_of_school_year",
+      "chapter_locator": "Chapter 15",
+      "participants": [
+        "harry_potter",
+        "hermione_granger",
+        "neville_longbottom",
+        "draco_malfoy",
+        "rubeus_hagrid"
+      ],
+      "location_ids": [
+        "forbidden_forest"
+      ],
+      "summary": "學生因夜間違規受罰，在 Hagrid 帶領下進入禁忌森林。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "懲罰日期、分組與各自目擊內容需按場景記錄；森林遭遇不可自動共享。"
+    },
+    {
+      "event_id": "EVT-1992-013",
+      "title": "活板門下方的防護關卡與最後對峙",
+      "date": null,
+      "date_precision": "unknown",
+      "order": 13,
+      "period": "late_school_year",
+      "chapter_locator": "Chapters 16–17",
+      "participants": [
+        "harry_potter",
+        "hermione_granger",
+        "ron_weasley",
+        "quirinus_quirrell"
+      ],
+      "location_ids": [
+        "trapdoor_chambers"
+      ],
+      "summary": "Harry、Ron、Hermione 追查魔法石並闖過地下防護關卡；Harry 最後獨自面對 Quirrell。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "三人會在不同關卡分開；Ron、Hermione 不可被寫成全程陪同 Harry 進入最後一間房。Dumbledore 不在地下對峙現場。"
+    },
+    {
+      "event_id": "EVT-1992-014",
+      "title": "學年結束與返家",
+      "date": null,
+      "date_precision": "month_or_season",
+      "order": 14,
+      "period": "end_of_school_year",
+      "chapter_locator": "Chapter 17",
+      "participants": [
+        "harry_potter",
+        "ron_weasley",
+        "hermione_granger",
+        "albus_dumbledore"
+      ],
+      "location_ids": [
+        "great_hall",
+        "hogwarts_express"
+      ],
+      "summary": "學年結束，學校舉行期末宴會，學生準備離校返家。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE",
+        "SRC-HOGWARTS-SCHOOL-YEAR"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "精確宴會日期、各院分數與玩家世界線變動須由實際事件紀錄處理。"
+    },
+    {
+      "event_id": "EVT-1992-015",
+      "title": "Harry 在醫療翼醒來並與 Dumbledore 談話",
+      "date": null,
+      "date_precision": "relative_order",
+      "order": 15,
+      "period": "after_final_confrontation",
+      "chapter_locator": "Chapter 17",
+      "participants": [
+        "harry_potter",
+        "albus_dumbledore"
+      ],
+      "location_ids": [
+        "infirmary"
+      ],
+      "summary": "Harry 在醫療翼醒來後，與 Dumbledore 討論魔法石事件及部分真相。",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "event_status": "canon_baseline",
+      "host_notes": "Dumbledore 只在此後續場景與 Harry 對話；談話中各項秘密的揭露對象與時間必須逐項限制，不得回填成全校 NPC 早已知情。"
+    }
+  ],
+  "limitations": [
+    "此時間線只有第一集主線事件骨架，不是所有課堂、魁地奇比賽、作業、生日與 NPC 私人事件的完整年表。",
+    "未提供精確日期的事件一律保持 null；order 只表示敘事先後，不表示事件間隔。",
+    "location_ids 是事件場景參考，不代表地點連通或路線已驗證。",
+    "事件參與者清單不等於所有目擊者、知情者或可在場 NPC。",
+    "原著劇情基準事件可因玩家行動改變；模擬器必須保存分歧，而非強制回滾到原著。"
+  ]
+}

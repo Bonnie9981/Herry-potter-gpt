@@ -1,0 +1,123 @@
+name: Agent Review Progress
+
+on:
+  push:
+    branches: [main, "development/**"]
+    paths:
+      - ".project-internal/**"
+      - "docs/AGENT_TEAM.md"
+      - "docs/agent-reviews/**"
+      - "docs/NARRATIVE_QA_CHECKLIST.md"
+      - "tests/agent_review_matrix.json"
+      - "scripts/check_agent_progress.py"
+      - "scripts/validate_data.py"
+      - "scripts/build_source_index.py"
+      - "scripts/build_npc_reference_index.py"
+      - "scripts/build_host_scene_context.py"
+      - "scripts/simulation_dry_run.py"
+      - "scripts/scene_perception.py"
+      - "scripts/npc_action_planner.py"
+      - "scripts/validate_npc_autonomy_policy.py"
+      - "scripts/simulation_runtime.py"
+      - "scripts/location_navigation.py"
+      - "scripts/audit_location_graph.py"
+      - "scripts/validate_location_evidence.py"
+      - "scripts/validate_location_primary_locator_audit.py"
+      - "engine/LOCATION_NAVIGATION.md"
+      - "tests/**"
+      - ".github/workflows/agent-progress.yml"
+      - "database/**"
+      - "engine/**"
+      - "saves/**"
+      - "original/**"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-progress-and-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate simulation data
+        run: python scripts/validate_data.py
+      - name: Audit location graph
+        run: python scripts/audit_location_graph.py
+      - name: Audit PS7 opening route on its evidenced date
+        run: python scripts/audit_location_graph.py --date 1991-09-01
+      - name: Validate location evidence
+        run: python scripts/validate_location_evidence.py
+      - name: Validate primary chapter locator audit
+        run: python scripts/validate_location_primary_locator_audit.py
+      - name: Validate spatial relations
+        run: python scripts/validate_location_spatial_relations.py
+      - name: Validate navigation route evidence
+        run: python scripts/validate_location_routes.py
+      - name: Validate 1991 opening scene timeline
+        run: python scripts/validate_scene_timeline.py
+      - name: Validate bounded NPC autonomy policy
+        run: python scripts/validate_npc_autonomy_policy.py
+      - name: Run isolated SIM runtime tests
+        run: python -m unittest discover -s tests -p 'test_simulation_runtime.py' -v
+      - name: Compile source-backed opening scene host context
+        run: python scripts/build_host_scene_context.py > build-host-scene-context.json
+      - name: Build catalogue source-line index
+        run: python scripts/build_source_index.py
+      - name: Build NPC roster source-line index
+        run: python scripts/build_npc_reference_index.py
+      - name: Run isolated end-to-end mechanics dry-run
+        run: python scripts/simulation_dry_run.py
+      - name: Validate agent registry and progress board
+        run: python scripts/check_agent_progress.py
+      - name: Run migration and world integrity tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Run original object-interaction regression suite
+        run: python -m unittest discover -s original/tests -p 'test_item_scenarios.py' -v
+      - name: Create progress snapshot
+        run: |
+          mkdir -p build
+          {
+            echo "# Agent Progress Snapshot"
+            echo
+            date -u +"Generated: %Y-%m-%d %H:%M UTC"
+            echo
+            echo "## Agent registry"
+            python scripts/check_agent_progress.py
+            echo
+            echo "## Current gate"
+            grep -E "開局狀態|Agent 審查|獨立 Critic|自動化" .project-internal/AGENT_PROGRESS.md
+            echo
+            echo "## Catalogue source index"
+            python -c 'import json; from pathlib import Path; print(json.loads(Path("build/catalogue-source-index.json").read_text(encoding="utf-8"))["summary"])'
+            echo
+            echo "## Bounded NPC autonomy policy"
+            python scripts/validate_npc_autonomy_policy.py
+            echo
+            echo "## Opening scene host context"
+            python -c 'import json; from pathlib import Path; data=json.loads(Path("build-host-scene-context.json").read_text(encoding="utf-8")); print({"status": data["status"], "events_included": data["events_included"], "persistent_npc_states_created": data["persistent_npc_states_created"]})'
+          } > build/agent-progress.txt
+      - name: Upload progress and source-index artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-progress-${{ github.run_number }}
+          path: |
+            build/agent-progress.txt
+            build/catalogue-source-index.json
+            build/npc-reference-index.json
+            build-host-scene-context.json
+            database/location_primary_locator_audit.json
+            database/location_spatial_relations.json
+            database/scene_timeline_1991-09-01.json
+            database/npc_autonomy_policy.json
+          if-no-files-found: error
+          retention-days: 30

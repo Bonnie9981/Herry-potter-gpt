@@ -1,0 +1,185 @@
+{
+  "version": "1.0.0",
+  "policy": "Location evidence is claim-level. Secondary reconstructions never become canon edges automatically. This file records spatial clues for later primary-text verification; route_usable remains false until separately validated.",
+  "records": [
+    {
+      "claim_id": "LOC-EV-001",
+      "entity_ids": [
+        "entrance_hall",
+        "great_hall"
+      ],
+      "claim": "In the 1 September 1991 arrival scene, the Entrance Hall contains the marble staircase; first-years are led into a small chamber off the hall and then walk across the hall through double doors into the Great Hall. The right-side doorway is described from the entering first-years' viewpoint, not as a measured map coordinate.",
+      "relation": "relative_position",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "route_usable": false,
+      "notes": "Primary scene supports the described sequence and viewpoint only; no geometric coordinates, distance or travel time."
+    },
+    {
+      "claim_id": "LOC-EV-002",
+      "entity_ids": [
+        "entrance_hall"
+      ],
+      "claim": "On the first-years' arrival in 1991, the Entrance Hall has a magnificent marble staircase facing the entrance, described as leading to the upper floors.",
+      "relation": "internal_feature",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "route_usable": false,
+      "notes": "Staircase direction is described generally; individual upper-floor endpoints, route branches and travel times remain unknown."
+    },
+    {
+      "claim_id": "LOC-EV-003",
+      "entity_ids": [
+        "potions_classroom",
+        "dungeon_area"
+      ],
+      "claim": "In the first-year narrative, Potions lessons take place down in one of Hogwarts' dungeons. The novel does not identify a specific Entrance Hall door or a direct route from the Entrance Hall to the Potions classroom in this passage.",
+      "relation": "location_context",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "time_scope": "1991–1992; Philosopher's Stone Chapter 8",
+      "route_usable": false,
+      "notes": "Confirms the dungeon setting of Potions lessons only. Do not infer an Entrance Hall-to-Potions route or exact dungeon coordinates."
+    },
+    {
+      "claim_id": "LOC-EV-004",
+      "entity_ids": [
+        "entrance_hall",
+        "kitchen_corridor",
+        "kitchens",
+        "hufflepuff_basement"
+      ],
+      "claim": "In Goblet of Fire Chapters 17 and 21, a door to the right of the Entrance Hall marble staircase leads down stone steps to a broad corridor; Chapter 21 follows that corridor to the kitchens' fruit-painting entrance. Rowling's authorial supplement separately places the Hufflepuff common-room entrance in the same corridor as the kitchens. This is later-year scene evidence plus an undated authorial supplement, not proof of a 1991–1992 traversable route.",
+      "relation": "time_scoped_described_access",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-GOBLET-OF-FIRE",
+        "SRC-WW-HUFFLEPUFF-COMMON-ROOM"
+      ],
+      "time_scope": "Goblet of Fire 1994–1995 scenes; Hufflepuff corridor relation from undated authorial supplement",
+      "route_usable": false,
+      "notes": "Separate the fourth-year Entrance Hall descent, the kitchen entrance, and the authorially stated shared corridor. No travel duration; not active as a 1991–1992 route."
+    },
+    {
+      "claim_id": "LOC-EV-005",
+      "entity_ids": [
+        "slytherin_dungeons",
+        "dungeon_area"
+      ],
+      "claim": "In Chamber of Secrets Chapter 12, the Slytherin common room is reached through a concealed stone door in the underground dungeon passages and is itself described as a low underground room. This later-year scene supports its dungeon setting, but does not establish a direct route from the Entrance Hall or a 1991–1992 access state.",
+      "relation": "location_context",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-CHAMBER-SECRETS"
+      ],
+      "time_scope": "1992–1993; Chamber of Secrets Chapter 12",
+      "route_usable": false,
+      "notes": "The concealed wall entrance and underground room are described; do not invent an Entrance Hall connection, coordinates, floor number or travel time."
+    },
+    {
+      "claim_id": "LOC-EV-006",
+      "entity_ids": [
+        "great_hall"
+      ],
+      "claim": "In Goblet of Fire Chapter 17, a small room is reached through a door out of the Great Hall behind the teachers' table. This is a later-year scene; it is not established as the same chamber used for first-year Sorting in Philosopher's Stone Chapter 7.",
+      "relation": "adjacent_room",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "time_scope": "1994–1995; Goblet of Fire Chapter 17",
+      "route_usable": false,
+      "notes": "A distinct node is retained. Do not merge it with the first-year waiting chamber without identity evidence."
+    },
+    {
+      "claim_id": "LOC-EV-007",
+      "entity_ids": [
+        "moving_staircase_corridor"
+      ],
+      "claim": "Philosopher's Stone Chapter 8 explicitly describes 142 Hogwarts staircases, including staircases whose destinations vary by day and a staircase with a vanishing step. This establishes a dynamic-navigation constraint, not the identity or endpoints of every moving staircase.",
+      "relation": "dynamic_spatial_constraint",
+      "verification_status": "partially_verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "time_scope": "1991–1992; Philosopher's Stone Chapter 8",
+      "route_usable": false,
+      "notes": "Only individually evidenced stairs may be represented as dynamic connections; do not infer that every staircase moves."
+    },
+    {
+      "claim_id": "LOC-EV-008",
+      "entity_ids": [
+        "infirmary"
+      ],
+      "claim": "The Hospital Wing's described floor location changes between different school years in the series.",
+      "relation": "time_variant_location",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-HOGWARTS-CASTLE"
+      ],
+      "time_scope": "1992 versus 1996 per Lexicon summary",
+      "route_usable": false,
+      "notes": "Do not apply later-year placement to the 1991-1992 simulation."
+    },
+    {
+      "claim_id": "LOC-EV-009",
+      "entity_ids": [
+        "entrance_hall",
+        "great_hall",
+        "library",
+        "hufflepuff_basement",
+        "slytherin_dungeons",
+        "gryffindor_tower",
+        "ravenclaw_tower"
+      ],
+      "claim": "The Lexicon floor plans are research reconstructions based on book details and conventional architecture, explicitly not canonical maps.",
+      "relation": "map_reliability_constraint",
+      "verification_status": "partially_verified",
+      "source_type": "secondary_reference",
+      "source_ids": [
+        "SRC-HPLEX-ATLAS-INTRO",
+        "SRC-HPLEX-HOGWARTS-CASTLE"
+      ],
+      "time_scope": "methodological note",
+      "route_usable": false,
+      "notes": "Use as leads for research only; never ingest its proposed adjacency graph as canon."
+    },
+    {
+      "claim_id": "LOC-EV-010",
+      "entity_ids": [
+        "black_lake_boat_shore",
+        "underground_harbour",
+        "castle_shadow_grass",
+        "castle_front_steps",
+        "castle_oak_front_door",
+        "entrance_hall"
+      ],
+      "claim": "On 1 September 1991, the first-years travel by boat from the Black Lake shore through an ivy-hidden opening in the cliff and a dark tunnel to an underground harbour; they climb a rock passage to grass in the castle's shadow, walk up stone steps to the oak front door, and enter the Entrance Hall.",
+      "relation": "observed_arrival_sequence",
+      "verification_status": "verified",
+      "source_type": "book_primary_source",
+      "source_ids": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "time_scope": "1991-09-01; Philosopher's Stone Chapter 7",
+      "route_usable": false,
+      "notes": "The ordered scene locations are explicit in PS7. The novel does not provide travel durations, coordinates, exact geometry, or a general route outside this arrival scene; any route duration is a separate simulation_rule estimate."
+    }
+  ]
+}

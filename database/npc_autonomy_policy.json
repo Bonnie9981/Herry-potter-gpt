@@ -1,0 +1,95 @@
+{
+  "policy_id": "NPC-AUTONOMY-BOUNDED-1991-1992",
+  "schema_version": "1.0",
+  "status": "host_policy_not_active_sim_state",
+  "provenance_types": [
+    "canon_confirmed",
+    "inference",
+    "simulation_rule",
+    "player_directed"
+  ],
+  "candidate_required_fields": [
+    "npc_id",
+    "action_id",
+    "intent",
+    "provenance",
+    "preconditions",
+    "effects",
+    "persistence_scope"
+  ],
+  "provenance_policy": {
+    "canon_confirmed": {
+      "requires_source_ids": true,
+      "requires_preconditions": true,
+      "default_persistence_scope": "persistent_if_validated"
+    },
+    "inference": {
+      "requires_observed_scene_basis": true,
+      "default_persistence_scope": "ephemeral",
+      "may_create_private_goal": false,
+      "may_create_secret": false,
+      "may_transfer_knowledge": false,
+      "may_create_irreversible_event": false
+    },
+    "simulation_rule": {
+      "requires_rule_id": true,
+      "requires_sim_activation": true,
+      "requires_preconditions": true,
+      "default_persistence_scope": "persistent_if_validated"
+    },
+    "player_directed": {
+      "requires_player_action_id": true,
+      "requires_preconditions": true,
+      "default_persistence_scope": "persistent_if_validated"
+    }
+  },
+  "unknown_state_policy": {
+    "location": {
+      "policy": "remain_unknown",
+      "forbid": [
+        "invent_exact_position",
+        "teleport_without_route",
+        "claim_presence_without_scene_or_schedule_evidence"
+      ]
+    },
+    "schedule": {
+      "policy": "remain_unknown",
+      "forbid": [
+        "time_based_movement_without_source_or_activated_simulation_rule"
+      ]
+    },
+    "private_goal": {
+      "policy": "do_not_infer_persistent_private_goal",
+      "allow": [
+        "ephemeral_immediate_response_to_observed_scene"
+      ]
+    },
+    "knowledge": {
+      "policy": "no_transfer_without_explicit_observation_or_report"
+    },
+    "access": {
+      "policy": "fail_closed"
+    }
+  },
+  "action_pipeline": [
+    "load_sim_clock_and_active_scene",
+    "load_npc_public_reference_and_active_state",
+    "resolve_schedule_only_if_source_backed_or_sim_rule_enabled",
+    "generate_ephemeral_candidates_from_observed_scene_and_public_role",
+    "validate_location_access_knowledge_and_capability",
+    "select_noncontradictory_action",
+    "apply_persistent_effects_only_when_provenance_and_preconditions_allow",
+    "append_event_and_audit_log"
+  ],
+  "player_branching": {
+    "canon_timeline_is_baseline": true,
+    "player_intervention_may_branch": true,
+    "do_not_force_canon_outcome": true
+  },
+  "scope_limits": [
+    "Enables bounded NPC reactions and choices inside an active, evidenced scene.",
+    "Does not invent complete private biographies, secrets, or exact personal timetables.",
+    "Off-screen NPC state remains unchanged unless a valid schedule or event provides evidence.",
+    "This policy does not create live NPC states or initialize a player save."
+  ]
+}

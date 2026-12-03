@@ -1,0 +1,1317 @@
+{
+  "schema_version": "1.0.0",
+  "setting_period": "1991-1992",
+  "status": "self_knowledge_only_baseline_matrix",
+  "purpose": "明確列出每位登錄 NPC 可安全預置的自我認知，防止把主持者資料庫當作角色全知資料庫。",
+  "policy": [
+    "矩陣只包含自我身分與本人可直接知道的職務／學院／年級；不含其他人物私事。",
+    "每條 seed 均為 self_only，不能因同一資料在資料庫出現就擴散到其他 NPC。",
+    "acquired_at 為 null 表示未指定模擬開局時間；載入時不得偽造時間戳。",
+    "其餘所有知識必須在 SIM 執行期間由可追溯的目擊、聽聞、閱讀或推論事件生成。",
+    "秘密持有人清單目前未建立；本檔沒有任何劇情秘密的知情授權。"
+  ],
+  "coverage": {
+    "npc_count": 40,
+    "knowledge_seed_count": 102,
+    "cross_npc_grants": 0,
+    "plot_secret_grants": 0
+  },
+  "matrix": [
+    {
+      "npc_id": "albus_dumbledore",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-ALBUS_DUMBLEDORE",
+          "claim": "本人身分為 Albus Dumbledore",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-ALBUS_DUMBLEDORE",
+          "claim": "本人職務為：校長",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "minerva_mcgonagall",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-MINERVA_MCGONAGALL",
+          "claim": "本人身分為 Minerva McGonagall",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-MINERVA_MCGONAGALL",
+          "claim": "本人職務為：副校長、變形學教授、葛來分多院長",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "filius_flitwick",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-FILIUS_FLITWICK",
+          "claim": "本人身分為 Filius Flitwick",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-FILIUS_FLITWICK",
+          "claim": "本人職務為：符咒學教授、雷文克勞院長",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "severus_snape",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-SEVERUS_SNAPE",
+          "claim": "本人身分為 Severus Snape",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-SEVERUS_SNAPE",
+          "claim": "本人職務為：魔藥學教授、史萊哲林院長",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "quirinus_quirrell",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-QUIRINUS_QUIRRELL",
+          "claim": "本人身分為 Quirinus Quirrell",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-QUIRINUS_QUIRRELL",
+          "claim": "本人職務為：黑魔法防禦術教授",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "pomona_sprout",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-POMONA_SPROUT",
+          "claim": "本人身分為 Pomona Sprout",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-POMONA_SPROUT",
+          "claim": "本人職務為：藥草學教授、赫夫帕夫院長",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "cuthbert_binns",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-CUTHBERT_BINNS",
+          "claim": "本人身分為 Cuthbert Binns",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-CUTHBERT_BINNS",
+          "claim": "本人職務為：魔法史教授",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "aurora_sinistra",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-AURORA_SINISTRA",
+          "claim": "本人身分為 Aurora Sinistra",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-AURORA_SINISTRA",
+          "claim": "本人職務為：天文學教授",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "rolanda_hooch",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-ROLANDA_HOOCH",
+          "claim": "本人身分為 Rolanda Hooch",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-ROLANDA_HOOCH",
+          "claim": "本人職務為：飛行課教師、魁地奇裁判",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "rubeus_hagrid",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-RUBEUS_HAGRID",
+          "claim": "本人身分為 Rubeus Hagrid",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-RUBEUS_HAGRID",
+          "claim": "本人職務為：鑰匙管理員、獵場看守",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "argus_filch",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-ARGUS_FILCH",
+          "claim": "本人身分為 Argus Filch",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-ARGUS_FILCH",
+          "claim": "本人職務為：管理員",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "poppy_pomfrey",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-POPPY_POMFREY",
+          "claim": "本人身分為 Poppy Pomfrey",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-POPPY_POMFREY",
+          "claim": "本人職務為：校醫",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "sybill_trelawney",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-SYBILL_TRELAWNEY",
+          "claim": "本人身分為 Sybill Trelawney",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-SYBILL_TRELAWNEY",
+          "claim": "本人職務為：算命學教師",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "bathsheda_babbling",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-BATHSHEDA_BABBLING",
+          "claim": "本人身分為 Bathsheda Babbling",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-BATHSHEDA_BABBLING",
+          "claim": "本人職務為：古代神秘文字研究教師；拼法待核對",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "septima_vector",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-SEPTIMA_VECTOR",
+          "claim": "本人身分為 Septima Vector",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-SEPTIMA_VECTOR",
+          "claim": "本人職務為：算術占卜學教師",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "charity_burbage",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-CHARITY_BURBAGE",
+          "claim": "本人身分為 Charity Burbage",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-CHARITY_BURBAGE",
+          "claim": "本人職務為：麻瓜研究教師",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "silvanus_kettleburn",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-SILVANUS_KETTLEBURN",
+          "claim": "本人身分為 Silvanus Kettleburn",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "ROLE-SILVANUS_KETTLEBURN",
+          "claim": "本人職務為：奇獸飼育學前任教師，已退休",
+          "source_id": "SRC-HOGWARTS-STAFF-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "harry_potter",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-HARRY_POTTER",
+          "claim": "本人身分為 Harry Potter",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-HARRY_POTTER",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-HARRY_POTTER",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "ron_weasley",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-RON_WEASLEY",
+          "claim": "本人身分為 Ron Weasley",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-RON_WEASLEY",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-RON_WEASLEY",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "hermione_granger",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-HERMIONE_GRANGER",
+          "claim": "本人身分為 Hermione Granger",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-HERMIONE_GRANGER",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-HERMIONE_GRANGER",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "neville_longbottom",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-NEVILLE_LONGBOTTOM",
+          "claim": "本人身分為 Neville Longbottom",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-NEVILLE_LONGBOTTOM",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-NEVILLE_LONGBOTTOM",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "seamus_finnigan",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-SEAMUS_FINNIGAN",
+          "claim": "本人身分為 Seamus Finnigan",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-SEAMUS_FINNIGAN",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-SEAMUS_FINNIGAN",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "dean_thomas",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-DEAN_THOMAS",
+          "claim": "本人身分為 Dean Thomas",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-DEAN_THOMAS",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-DEAN_THOMAS",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "draco_malfoy",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-DRACO_MALFOY",
+          "claim": "本人身分為 Draco Malfoy",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-DRACO_MALFOY",
+          "claim": "本人所屬學院為：史萊哲林",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-DRACO_MALFOY",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "vincent_crabbe",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-VINCENT_CRABBE",
+          "claim": "本人身分為 Vincent Crabbe",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-VINCENT_CRABBE",
+          "claim": "本人所屬學院為：史萊哲林",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-VINCENT_CRABBE",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "gregory_goyle",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-GREGORY_GOYLE",
+          "claim": "本人身分為 Gregory Goyle",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-GREGORY_GOYLE",
+          "claim": "本人所屬學院為：史萊哲林",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-GREGORY_GOYLE",
+          "claim": "本人年級為：一年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "hannah_abbott",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-HANNAH_ABBOTT",
+          "claim": "本人身分為 Hannah Abbott",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-HANNAH_ABBOTT",
+          "claim": "本人所屬學院為：赫夫帕夫",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-HANNAH_ABBOTT",
+          "claim": "本人年級為：同屆",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "susan_bones",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-SUSAN_BONES",
+          "claim": "本人身分為 Susan Bones",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-SUSAN_BONES",
+          "claim": "本人所屬學院為：赫夫帕夫",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-SUSAN_BONES",
+          "claim": "本人年級為：同屆",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "ernie_macmillan",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-ERNIE_MACMILLAN",
+          "claim": "本人身分為 Ernie Macmillan",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-ERNIE_MACMILLAN",
+          "claim": "本人所屬學院為：赫夫帕夫",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-ERNIE_MACMILLAN",
+          "claim": "本人年級為：同屆",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "justin_finch_fletchley",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-JUSTIN_FINCH_FLETCHLEY",
+          "claim": "本人身分為 Justin Finch-Fletchley",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-JUSTIN_FINCH_FLETCHLEY",
+          "claim": "本人所屬學院為：赫夫帕夫",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-JUSTIN_FINCH_FLETCHLEY",
+          "claim": "本人年級為：同屆",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "patil_name_unresolved",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-PATIL_NAME_UNRESOLVED",
+          "claim": "本人身分為 帕蒂・巴提",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-PATIL_NAME_UNRESOLVED",
+          "claim": "本人年級為：同屆；英文姓名／學院待核對",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "oliver_wood",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-OLIVER_WOOD",
+          "claim": "本人身分為 Oliver Wood",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-OLIVER_WOOD",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-OLIVER_WOOD",
+          "claim": "本人年級為：高年級；魁地奇隊長兼守門員",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "percy_weasley",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-PERCY_WEASLEY",
+          "claim": "本人身分為 Percy Weasley",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-PERCY_WEASLEY",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-PERCY_WEASLEY",
+          "claim": "本人年級為：五年級；級長",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "fred_weasley",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-FRED_WEASLEY",
+          "claim": "本人身分為 Fred Weasley",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-FRED_WEASLEY",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-FRED_WEASLEY",
+          "claim": "本人年級為：三年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "george_weasley",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-GEORGE_WEASLEY",
+          "claim": "本人身分為 George Weasley",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-GEORGE_WEASLEY",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-GEORGE_WEASLEY",
+          "claim": "本人年級為：三年級",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "angelina_johnson",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-ANGELINA_JOHNSON",
+          "claim": "本人身分為 Angelina Johnson",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-ANGELINA_JOHNSON",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-ANGELINA_JOHNSON",
+          "claim": "本人年級為：魁地奇隊員；年級待核對",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "alicia_spinnet",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-ALICIA_SPINNET",
+          "claim": "本人身分為 Alicia Spinnet",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-ALICIA_SPINNET",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-ALICIA_SPINNET",
+          "claim": "本人年級為：魁地奇隊員；年級待核對",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "katie_bell",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-KATIE_BELL",
+          "claim": "本人身分為 Katie Bell",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-KATIE_BELL",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-KATIE_BELL",
+          "claim": "本人年級為：魁地奇隊員；年級待核對",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "lee_jordan",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-LEE_JORDAN",
+          "claim": "本人身分為 Lee Jordan",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-LEE_JORDAN",
+          "claim": "本人所屬學院為：葛來分多",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-LEE_JORDAN",
+          "claim": "本人年級為：年級待核對",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    },
+    {
+      "npc_id": "cedric_diggory",
+      "seed_knowledge": [
+        {
+          "knowledge_id": "SELF-CEDRIC_DIGGORY",
+          "claim": "本人身分為 Cedric Diggory",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "HOUSE-CEDRIC_DIGGORY",
+          "claim": "本人所屬學院為：赫夫帕夫",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        },
+        {
+          "knowledge_id": "YEAR-CEDRIC_DIGGORY",
+          "claim": "本人年級為：高年級；具體年級待核對",
+          "source_id": "SRC-HOGWARTS-STUDENTS-1991",
+          "acquisition_channel": "self_awareness",
+          "acquired_at": null,
+          "disclosure_scope": "self_only"
+        }
+      ],
+      "blocked_by_default": [
+        "other_npc_private_information",
+        "plot_secrets",
+        "future_events",
+        "unwitnessed_player_actions",
+        "unread_documents"
+      ]
+    }
+  ]
+}

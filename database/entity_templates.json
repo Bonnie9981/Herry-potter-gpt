@@ -84,7 +84,10 @@
     "learned": false,
     "proficiency_0_100": 0,
     "performance_history": [],
-    "source_status": "unverified"
+    "source_status": "unverified",
+    "tags": [],
+    "source_locator": null,
+    "verification_status": "unverified"
   },
   "potion_entry": {
     "potion_id": null,
@@ -95,7 +98,10 @@
     "method_steps": [],
     "known_limits": [],
     "batches": [],
-    "source_status": "unverified"
+    "source_status": "unverified",
+    "tags": [],
+    "source_locator": null,
+    "verification_status": "unverified"
   },
   "item_entry": {
     "item_id": null,
@@ -148,7 +154,67 @@
       "updated_at": null
     },
     "memory": [],
-    "relationships": []
+    "relationships": [],
+    "knowledge_item_template": {
+      "knowledge_id": null,
+      "claim": null,
+      "knowledge_type": "unknown",
+      "source_type": "unknown",
+      "source_id": null,
+      "source_person_id": null,
+      "acquired_at": null,
+      "reliability": "unknown",
+      "confidence": null,
+      "inference_basis": null,
+      "is_secret": false,
+      "disclosure_conditions": [],
+      "status": "unverified",
+      "acquisition_channel": null,
+      "source_document_id": null,
+      "disclosure_scope": "unknown",
+      "expires_at": null,
+      "correction_of": null
+    },
+    "memory_entry_template": {
+      "memory_id": null,
+      "event_id": null,
+      "recorded_at": null,
+      "source_kind": "unknown",
+      "perceived_details": null,
+      "interpretation": null,
+      "confidence": null,
+      "emotional_salience": null,
+      "decay_policy": "none",
+      "corrections": []
+    },
+    "schedule_entry_template": {
+      "schedule_id": null,
+      "day_pattern": "unknown",
+      "start": null,
+      "end": null,
+      "recurrence": "unknown",
+      "location_id": null,
+      "activity": null,
+      "priority": 0,
+      "exceptions": [],
+      "source_status": "unverified",
+      "source_ids": []
+    },
+    "rules": [
+      "知識必須逐筆記錄來源；沒有來源的內容不得視為 confirmed knowledge。",
+      "親眼目擊、親耳聽聞、可信轉述、推論與錯誤信念必須分型。",
+      "秘密知識必須列出知情者及揭露條件；不可跨 NPC 自動同步。",
+      "記憶必須連結事件或明確標記為傳聞，並保留角色當時的解讀。",
+      "行程時間使用 HH:MM，結束時間必須晚於開始時間；未知時間不虛構。",
+      "行程與實際位置衝突時，先處理移動時間與例外，不允許瞬間移動。"
+    ],
+    "knowledge_provenance_policy": [
+      "每筆非 unknown 知識必須有 source_id、source_person_id、source_event_id 或 source_document_id。",
+      "每筆非 unknown 知識必須標記 acquisition_channel 或 source_type。",
+      "inferred 必須有 inference_basis；confidence 若填寫須介於 0 與 1。",
+      "秘密必須 is_secret=true 並具備 disclosure_conditions。",
+      "來源不完整的資料只能保留 unverified，不得用於 NPC 對話中的 confirmed knowledge。"
+    ]
   },
   "relationship_entry": {
     "target_id": null,
@@ -188,7 +254,10 @@
     "delayed_consequences": [],
     "player_knows": false,
     "npc_knowledge_sources": {},
-    "source_status": "simulation_rule"
+    "source_status": "simulation_rule",
+    "source_ids": [],
+    "date_precision": "unknown",
+    "duration_minutes": null
   },
   "pending_change": {
     "entity_id": null,
@@ -199,5 +268,27 @@
     "event_id": null,
     "confidence": null,
     "requires_player_approval": true
-  }
+  },
+  "action_entry": {
+    "action_id": null,
+    "actor_id": null,
+    "action_type": null,
+    "started_at": null,
+    "ended_at": null,
+    "duration_minutes": null,
+    "location_before": null,
+    "location_after": null,
+    "costs": [],
+    "preconditions": [],
+    "outcome": null,
+    "event_id": null,
+    "cost_reason": null,
+    "duration_source_status": "unverified"
+  },
+  "knowledge_provenance_policy": [
+    "confirmed knowledge must reference source_id, source_event_id or source_person_id.",
+    "inference requires inference_basis and confidence; it must not be stored as observed fact.",
+    "secrets require is_secret=true and explicit disclosure_conditions.",
+    "source-free entries must remain unverified and cannot drive NPC dialogue as known facts."
+  ]
 }

@@ -1,0 +1,352 @@
+{
+  "version": "1.0.0",
+  "purpose": "Trace the nine existing Hogwarts location claims to primary-novel chapters and authorial supplements. Direct inspection records identify which source text was actually checked; an inspection copy is not an authorized publisher edition, and neither inspection nor a chapter locator authorizes a navigation edge.",
+  "policy": [
+    "Do not infer page numbers; editions differ.",
+    "A locator discovered through a secondary index is recorded as a locator lead until the primary text is independently checked.",
+    "Later-book scenes may corroborate a spatial description but cannot silently establish that the same access state existed in 1991–1992.",
+    "Do not convert relative position, same-corridor descriptions, or dungeon classification into route edges or travel times.",
+    "No record in this audit authorizes a route edge."
+  ],
+  "records": [
+    {
+      "claim_id": "LOC-EV-001",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 7,
+          "title": "The Sorting Hat",
+          "supports": "Entrance Hall / first-year waiting chamber / entry into the Great Hall; supports the basic relationship of these spaces.",
+          "time_scope": "1991-09-01",
+          "locator_basis": "HP Lexicon Entrance Hall locator points to PS7; exact wording and left/right orientation still require edition-level primary-text check."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "direct_1991_1992",
+      "route_authorized": false,
+      "disposition": "Keep relative-position claim qualified; no coordinates or adjacency edge.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "source_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+          "locator": "Philosopher's Stone Chapter 7, Entrance Hall arrival scene",
+          "inspection_basis": "Inspected the novel text for the Entrance Hall, marble staircase, doorway to the right, chamber off the hall and subsequent movement into the Great Hall.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; wording and pagination may vary by edition."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-002",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 7,
+          "title": "The Sorting Hat",
+          "supports": "Entrance Hall and the chamber-to-Great-Hall movement.",
+          "time_scope": "1991-09-01",
+          "locator_basis": "Secondary locator to PS7; precise staircase feature is not established by this locator alone."
+        },
+        {
+          "book": "Goblet of Fire",
+          "chapter": 17,
+          "title": "The Four Champions",
+          "supports": "Marble staircase and a separate descending stone stairway reached from a door in the Entrance Hall.",
+          "time_scope": "1994–1995",
+          "locator_basis": "HP Lexicon Entrance Hall page maps the quoted scene to GF17; later-year corroboration only."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "later_corroboration_only_for_staircase_detail",
+      "route_authorized": false,
+      "disposition": "Retain the entrance-hall feature claim as partially verified; do not assert floor endpoints or route duration.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "source_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+          "locator": "Philosopher's Stone Chapter 7, Entrance Hall description",
+          "inspection_basis": "Inspected the novel text directly describing the marble staircase facing the arriving first-years and leading to upper floors.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; wording and pagination may vary by edition."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-003",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 8,
+          "title": "The Potions Master",
+          "supports": "Hogwarts staircases are variable; Potions instruction takes place in a dungeon classroom context.",
+          "time_scope": "1991–1992",
+          "locator_basis": "Chapter identified by Lexicon's 142-staircases source note and book-1 chapter index; exact Entrance Hall door-to-classroom route is not established."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "direct_1991_1992_for_dungeon_context_only",
+      "route_authorized": false,
+      "disposition": "Separate 'Potions classroom is in the dungeon' from 'a specific Entrance Hall door leads there'; the latter remains secondary-only and cannot become a route edge.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "source_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+          "locator": "Philosopher's Stone Chapter 8, first Potions lesson setting",
+          "inspection_basis": "Inspected the novel text directly stating that Potions lessons take place down in one of the dungeons; no Entrance Hall access route is described in that passage.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; wording and pagination may vary by edition."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-004",
+      "candidate_primary_sources": [
+        "SRC-BOOK-GOBLET-OF-FIRE",
+        "SRC-WW-HUFFLEPUFF-COMMON-ROOM"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Goblet of Fire",
+          "chapter": 21,
+          "title": "The House-Elf Liberation Front",
+          "supports": "Entrance Hall descent / stone steps toward the kitchen corridor in the described scene.",
+          "time_scope": "1994–1995",
+          "locator_basis": "HP Lexicon Entrance Hall page maps the descending-stairs scene to GF21; later-year corroboration."
+        },
+        {
+          "book": "J.K. Rowling official supplementary writing",
+          "chapter": null,
+          "title": "Hufflepuff Common Room",
+          "supports": "The Hufflepuff common-room entrance is in the same corridor as the kitchens; describes the barrel entrance.",
+          "time_scope": "Authorial supplementary description; no explicit 1991–1992 date",
+          "locator_basis": "Official Wizarding World / Rowling writing page."
+        }
+      ],
+      "locator_status": "primary_and_supplement_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "later_book_plus_authorial_supplement",
+      "route_authorized": false,
+      "disposition": "The shared corridor is supported by authorial supplementary writing; preserve the Entrance Hall descent as later-book evidence, not a verified 1991–1992 route.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-GOBLET-OF-FIRE",
+          "source_url": "https://hp.subhamram.in/J.K.%20Rowling%20-%20HP%204%20-%20Harry%20Potter%20and%20the%20Goblet%20of%20Fire.pdf",
+          "locator": "Goblet of Fire Chapter 17, The Four Champions",
+          "inspection_basis": "Inspected the scene in which Cedric chooses a door to the right of the marble staircase and descends stone steps from the Entrance Hall.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; the scene is fourth-year, not 1991–1992."
+        },
+        {
+          "source_id": "SRC-BOOK-GOBLET-OF-FIRE",
+          "source_url": "https://hp.subhamram.in/J.K.%20Rowling%20-%20HP%204%20-%20Harry%20Potter%20and%20the%20Goblet%20of%20Fire.pdf",
+          "locator": "Goblet of Fire Chapter 21, The House-Elf Liberation Front",
+          "inspection_basis": "Inspected the scene revisiting Cedric's door, descending to a broad corridor, and entering the kitchens through the fruit painting.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; the scene is fourth-year, not 1991–1992."
+        }
+      ],
+      "supplement_text_inspections": [
+        {
+          "source_id": "SRC-WW-HUFFLEPUFF-COMMON-ROOM",
+          "source_url": "https://www.harrypotter.com/writing-by-jk-rowling/hufflepuff-common-room",
+          "locator": "J.K. Rowling, Hufflepuff Common Room, corridor and barrel entrance description",
+          "inspection_basis": "Inspected the author's supplementary text stating that the Hufflepuff common-room entrance is in the same corridor as the kitchens.",
+          "limitations": "Authorial supplement has no explicit 1991–1992 date; do not infer a time-specific open route."
+        }
+      ]
+    },
+    {
+      "claim_id": "LOC-EV-005",
+      "candidate_primary_sources": [
+        "SRC-BOOK-CHAMBER-SECRETS"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Chamber of Secrets",
+          "chapter": 12,
+          "title": "The Polyjuice Potion",
+          "supports": "Harry and Ron follow a Slytherin through the underground dungeon passages to a concealed stone door; the Slytherin common room beyond is described as a low underground room.",
+          "time_scope": "1992–1993",
+          "locator_basis": "Directly inspected primary text in the publisher-marked Scholastic scan; no direct Entrance Hall-to-common-room route is asserted."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "later_year_only_1992_1993",
+      "route_authorized": false,
+      "disposition": "Confirm only that the Slytherin common room is an underground room behind a concealed stone entrance in the dungeon passages. No Entrance Hall direct connection or 1991–1992 route is established.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-CHAMBER-SECRETS",
+          "source_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+          "locator": "Chamber of Secrets Chapter 12, scene from the dungeon entrance through the concealed wall door into Slytherin common room",
+          "inspection_basis": "Inspected the novel text directly: Slytherins emerge from the dungeon entrance, Malfoy opens a concealed stone door, and the common room is described as underground.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; this event occurs in 1992–1993, not 1991–1992."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-006",
+      "candidate_primary_sources": [
+        "SRC-BOOK-GOBLET-OF-FIRE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Goblet of Fire",
+          "chapter": 17,
+          "title": "The Four Champions",
+          "supports": "A smaller room / antechamber is reached through a door from the Great Hall behind the staff table.",
+          "time_scope": "1994–1995",
+          "locator_basis": "HP Lexicon Great Hall page maps the described scene to GF17; exact identity and continuity with the first-year waiting chamber in PS7 are not established."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "later_corroboration_only",
+      "route_authorized": false,
+      "disposition": "Do not merge this antechamber with the PS7 first-year waiting chamber without primary-text identity evidence; create no node or edge yet.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-GOBLET-OF-FIRE",
+          "source_url": "https://hp.subhamram.in/J.K.%20Rowling%20-%20HP%204%20-%20Harry%20Potter%20and%20the%20Goblet%20of%20Fire.pdf",
+          "locator": "Goblet of Fire Chapter 17, The Four Champions",
+          "inspection_basis": "Inspected the novel scene where Harry exits the Great Hall through a door into a smaller room with paintings and a fireplace.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; the scene is fourth-year, not 1991–1992."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-007",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 8,
+          "title": "The Potions Master",
+          "supports": "The novel states Hogwarts has 142 staircases and describes variable destinations and vanishing steps.",
+          "time_scope": "1991–1992",
+          "locator_basis": "HP Lexicon trivia page explicitly cites PS8; the chapter is also indexed in the repository's existing Philosopher's Stone source record."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "direct_1991_1992",
+      "route_authorized": false,
+      "disposition": "Use as a dynamic-navigation constraint only; it does not identify which individual staircases move or their endpoints.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "source_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+          "locator": "Philosopher's Stone Chapter 8, first-day navigation description",
+          "inspection_basis": "Inspected the novel text directly describing 142 staircases, varying destinations and a vanishing step.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; wording and pagination may vary by edition."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-008",
+      "candidate_primary_sources": [
+        "SRC-BOOK-CHAMBER-SECRETS",
+        "SRC-BOOK-ORDER-OF-PHOENIX"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Chamber of Secrets",
+          "chapter": 13,
+          "title": "The Very Secret Diary",
+          "supports": "The 1992–1993 Hospital Wing route/floor inference discussed by the secondary locator.",
+          "time_scope": "1992–1993",
+          "locator_basis": "HP Lexicon Hospital Wing commentary maps the first-floor inference to CS13."
+        },
+        {
+          "book": "Order of the Phoenix",
+          "chapter": 32,
+          "title": "Out of the Fire",
+          "supports": "The 1995–1996 scene describes climbing additional flights before entering the Hospital Wing.",
+          "time_scope": "1995–1996",
+          "locator_basis": "HP Lexicon Hospital Wing commentary maps the later scene to OP32; whether this is relocation or narrative inconsistency is unresolved."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "target_year_applicability": "not_applicable_to_1991_1992_without_first_year_evidence",
+      "route_authorized": false,
+      "disposition": "Primary scenes in CS13 and OP32 were inspected. The 1992–1993 first-floor placement remains a secondary inference rather than an explicit novel floor statement; the 1995–1996 ascent includes additional flights. Preserve the discrepancy and do not apply either inference to 1991–1992.",
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-CHAMBER-SECRETS",
+          "source_url": "https://netboardme-cf1.s3.amazonaws.com/published/323981/files/9320f8a782da275282242c553c53060e.pdf",
+          "locator": "Chamber of Secrets Chapter 13, scene in which Harry and Ron leave the infirmary and start up the stairs toward Gryffindor Tower",
+          "inspection_basis": "Inspected the primary text passage describing the characters leaving the hospital wing and ascending the stairs; this is the scene used by the secondary source in its floor-placement inference.",
+          "limitations": "The novel does not explicitly state the Hospital Wing floor in this passage. The first-floor conclusion remains an inference from scene sequence and other floor references, not an explicit floor label."
+        },
+        {
+          "source_id": "SRC-BOOK-ORDER-OF-PHOENIX",
+          "source_url": "https://afgjilibrary.wordpress.com/wp-content/uploads/2020/05/hp5-harry-potter-and-the-order-of-the-phoenix.pdf",
+          "locator": "Order of the Phoenix Chapter 32, Out of the Fire",
+          "inspection_basis": "Inspected the primary text passage where Harry leaves the Great Hall into the Entrance Hall, ascends the marble staircase, continues up additional flights and enters the Hospital Wing.",
+          "limitations": "This is a 1995–1996 scene. It does not prove that the Hospital Wing moved; the different ascent may reflect magical relocation, indirect corridors, or narrative inconsistency."
+        }
+      ],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-009",
+      "candidate_primary_sources": [],
+      "chapter_locators": [],
+      "locator_status": "methodological_not_a_novel_claim",
+      "primary_text_checked": false,
+      "target_year_applicability": "not_applicable",
+      "route_authorized": false,
+      "disposition": "Keep the warning that reconstructed floor plans are secondary research products; this is a source-quality rule, not a spatial fact to encode in the world graph.",
+      "primary_text_inspections": [],
+      "supplement_text_inspections": []
+    },
+    {
+      "claim_id": "LOC-EV-010",
+      "candidate_primary_sources": [
+        "SRC-BOOK-PHILOSOPHERS-STONE"
+      ],
+      "chapter_locators": [
+        {
+          "book": "Philosopher's Stone",
+          "chapter": 7,
+          "title": "The Sorting Hat",
+          "supports": "The first-year arrival sequence moves from the Black Lake shore by boat through an ivy-hidden cliff opening and tunnel to an underground harbour, then through a rock passage to grass, stone steps and the oak front door into the Entrance Hall.",
+          "time_scope": "1991-09-01",
+          "locator_basis": "Directly inspected primary text in the publisher-marked Scholastic scan; this is a scene-specific arrival sequence, not a measured floor plan."
+        }
+      ],
+      "locator_status": "primary_text_inspected",
+      "primary_text_checked": true,
+      "primary_text_inspections": [
+        {
+          "source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+          "source_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+          "locator": "Philosopher's Stone Chapter 7, arrival by boat from the Black Lake to the underground harbour, passage to castle shadow grass and oak front door",
+          "inspection_basis": "Inspected the primary novel text directly describing the boats crossing the lake, entering the ivy-hidden cliff opening, reaching the underground harbour, climbing the rock passage, emerging on grass, and walking up stone steps to the oak front door.",
+          "limitations": "Online scan/transcription is an inspection copy, not an authorized publisher-hosted edition; the novel does not give durations, coordinates or exact intermediate geometry."
+        }
+      ],
+      "supplement_text_inspections": [],
+      "target_year_applicability": "direct_1991_09_01_scene_only",
+      "route_authorized": false,
+      "disposition": "Add the five intermediate spatial entities and scene-ordered relations; any travel times remain simulation_rule estimates and routes are valid only for the 1991-09-01 arrival scene."
+    }
+  ]
+}

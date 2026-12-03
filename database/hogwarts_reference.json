@@ -1,0 +1,274 @@
+{
+  "version": "1.0.0",
+  "setting": "Hogwarts School of Witchcraft and Wizardry",
+  "source_status": "structured_reference_from_project_original_indexes",
+  "source_ids": [
+    "SRC-HOGWARTS-OVERVIEW",
+    "SRC-HOGWARTS-HOUSES",
+    "SRC-HOGWARTS-GHOSTS",
+    "SRC-HOGWARTS-RULES",
+    "SRC-HOGWARTS-SCHOOL-YEAR",
+    "SRC-HOGWARTS-EXAMS",
+    "SRC-HOGWARTS-QUIDDITCH"
+  ],
+  "school": {
+    "location": "蘇格蘭高地，鄰近活米村",
+    "boarding_school": true,
+    "usual_entry_age": 11,
+    "years": 7,
+    "founding_period": "約十世紀末",
+    "exact_founding_year": null,
+    "term_start": "09-01",
+    "term_start_precision": "month-day",
+    "castle_is_dynamic": true,
+    "complete_static_map_available": false,
+    "source_status": "partially_verified"
+  },
+  "houses": [
+    {
+      "house_id": "gryffindor",
+      "name": "葛來分多",
+      "founder": "戈德里克・葛來分多",
+      "values": [
+        "勇氣",
+        "膽識",
+        "騎士精神"
+      ],
+      "mascot": "獅子",
+      "colours": [
+        "紅",
+        "金"
+      ],
+      "common_room_id": "gryffindor_tower",
+      "ghost_id": "nearly_headless_nick"
+    },
+    {
+      "house_id": "hufflepuff",
+      "name": "赫夫帕夫",
+      "founder": "赫爾加・赫夫帕夫",
+      "values": [
+        "忠誠",
+        "勤奮",
+        "公平",
+        "耐心"
+      ],
+      "mascot": "獾",
+      "colours": [
+        "黃",
+        "黑"
+      ],
+      "common_room_id": "hufflepuff_basement",
+      "ghost_id": "fat_friar"
+    },
+    {
+      "house_id": "ravenclaw",
+      "name": "雷文克勞",
+      "founder": "羅威娜・雷文克勞",
+      "values": [
+        "智慧",
+        "學習",
+        "機智"
+      ],
+      "mascot": "鷹",
+      "colours": [
+        "藍",
+        "青銅"
+      ],
+      "common_room_id": "ravenclaw_tower",
+      "ghost_id": "grey_lady",
+      "adaptation_note": "電影版本呈現渡鴉；本資料以小說設定的鷹為準。"
+    },
+    {
+      "house_id": "slytherin",
+      "name": "史萊哲林",
+      "founder": "薩拉札・史萊哲林",
+      "values": [
+        "抱負",
+        "精明",
+        "資源運用",
+        "領導"
+      ],
+      "mascot": "蛇",
+      "colours": [
+        "綠",
+        "銀"
+      ],
+      "common_room_id": "slytherin_dungeons",
+      "ghost_id": "bloody_baron"
+    }
+  ],
+  "sorting_rules": [
+    "分類帽考慮學生特質與價值取向，也可能聽取學生意願。",
+    "學院不是人格定型；不可依單一特質自動分院。",
+    "玩家分院應依角色設定、價值觀、行為及玩家意願共同決定。"
+  ],
+  "ghosts": [
+    {
+      "ghost_id": "nearly_headless_nick",
+      "name": "差點沒頭的尼克",
+      "house": "gryffindor"
+    },
+    {
+      "ghost_id": "bloody_baron",
+      "name": "血腥男爵",
+      "house": "slytherin"
+    },
+    {
+      "ghost_id": "grey_lady",
+      "name": "灰衣貴婦",
+      "house": "ravenclaw",
+      "notes": "與學院創辦人及失落冠冕歷史有關。"
+    },
+    {
+      "ghost_id": "fat_friar",
+      "name": "胖修士",
+      "house": "hufflepuff"
+    },
+    {
+      "ghost_id": "moaning_myrtle",
+      "name": "哭泣的桃金娘",
+      "location_id": null,
+      "notes": "女廁幽靈；與 1943 年密室事件相關。"
+    },
+    {
+      "ghost_id": "cuthbert_binns",
+      "name": "賓斯教授",
+      "role": "魔法史教授"
+    }
+  ],
+  "other_residents": [
+    {
+      "id": "peeves",
+      "name": "皮皮鬼",
+      "kind": "poltergeist",
+      "is_ghost": false
+    },
+    {
+      "id": "house_elves",
+      "name": "家養小精靈",
+      "kind": "magical_beings",
+      "role": "廚房與服務工作"
+    },
+    {
+      "id": "giant_squid",
+      "name": "巨烏賊",
+      "kind": "magical_creature",
+      "habitat": "黑湖"
+    },
+    {
+      "id": "sorting_hat",
+      "name": "分院帽",
+      "kind": "magical_object",
+      "abilities": [
+        "說話",
+        "唱歌",
+        "新生分院"
+      ]
+    }
+  ],
+  "portraits_policy": [
+    "肖像依畫中人物性格與記憶互動。",
+    "能力及活動範圍依個別肖像而異。",
+    "部分肖像可在同系列肖像間移動；不得假設每幅畫都知道所有事情。"
+  ],
+  "student_rules": [
+    "夜間有宵禁與巡邏。",
+    "部分走廊、房間及禁忌森林屬限制區域。",
+    "離校或前往活米村須依年級與許可制度。",
+    "禁止在走廊及公共區域施展危險魔法。",
+    "限制區書籍須符合借閱規則。",
+    "魁地奇訓練、球隊選拔及掃帚使用依校方安排。"
+  ],
+  "discipline_consequences": [
+    "扣除學院分",
+    "留校勞動",
+    "禁閉",
+    "沒收物品",
+    "通知家長"
+  ],
+  "student_leadership": {
+    "prefects": {
+      "usual_year": 5,
+      "positions_per_house": [
+        "男級長",
+        "女級長"
+      ],
+      "selection": "依校方決定，不自動按成績排名"
+    },
+    "head_boy_girl": {
+      "usual_year": 7,
+      "selection": "依校方決定"
+    }
+  },
+  "quidditch": {
+    "team_size": 7,
+    "positions": {
+      "chasers": 3,
+      "beaters": 2,
+      "keeper": 1,
+      "seeker": 1
+    },
+    "equipment": [
+      {
+        "name": "快浮球",
+        "english": "Quaffle",
+        "score": 10
+      },
+      {
+        "name": "搏格",
+        "english": "Bludger",
+        "quantity": 2
+      },
+      {
+        "name": "金探子",
+        "english": "Golden Snitch",
+        "score": 150,
+        "end_condition": "抓到後比賽結束"
+      }
+    ],
+    "rule": "抓到金探子不保證該隊總分獲勝。",
+    "skill_dimensions": [
+      "飛行操控",
+      "反應",
+      "球感",
+      "戰術",
+      "體能",
+      "位置專項"
+    ],
+    "schedule_policy": "四院校內賽季依年份變動；賽程、球員名單與結果不可跨年份沿用。",
+    "flying_lesson_is_not_quidditch": "一年級飛行課教基本操控；魁地奇另需專項訓練、團隊合作、戰術及比賽經驗。"
+  },
+  "school_year": [
+    {
+      "event": "開學列車與分院宴會",
+      "date": "09-01",
+      "precision": "month-day"
+    },
+    {
+      "event": "萬聖節晚宴",
+      "date": null,
+      "precision": "seasonal_event"
+    },
+    {
+      "event": "聖誕假期",
+      "date": null,
+      "precision": "seasonal_period"
+    },
+    {
+      "event": "復活節假期",
+      "date": null,
+      "precision": "seasonal_period"
+    },
+    {
+      "event": "期末考試、學院盃與離校",
+      "date": null,
+      "precision": "end_of_year"
+    }
+  ],
+  "calendar_policy": "除明示的 9 月 1 日等日期外，其他節慶日期不補造；精確校曆依選定年份及原著資料。",
+  "source_policy": [
+    "此檔整理專案原始索引，不代表每項資料均已逐章核對原著。",
+    "電影、小說及其他改編資料分開記錄；預設採小說設定。",
+    "教職員、學生、活動、校規及賽程須依模擬年份調整。"
+  ]
+}

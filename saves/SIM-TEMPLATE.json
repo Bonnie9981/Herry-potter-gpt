@@ -78,5 +78,24 @@
   "continuity_notes": [],
   "pending_action": null,
   "snapshot_policy": "重要場景結束、跨日、長途移動、重大決策、受傷、關係重大變化或任務完成後建立快照。",
-  "isolation_policy": "此存檔只屬於本 SIM-NNN，不得自動複製至其他模擬。"
+  "isolation_policy": "此存檔只屬於本 SIM-NNN，不得自動複製至其他模擬。",
+  "simulation_context": {
+    "simulation_id": null,
+    "setting_period": "1991-1992",
+    "runtime_status": "not_started",
+    "clock": {
+      "world_datetime": null,
+      "provenance": "unknown",
+      "exact_time_is_canon": false
+    },
+    "npc_population": {
+      "initialized_records": 0,
+      "reference_roster_is_complete": false,
+      "known_exact_locations": 0,
+      "known_personal_schedules": 0
+    },
+    "unknown_state_policy": "unknown_is_not_free; no location, activity, schedule, goal or relationship is inferred",
+    "active_simulation_rules": [],
+    "event_sequence": 0
+  }
 }

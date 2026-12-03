@@ -1,0 +1,187 @@
+{
+  "version": "1.0.0",
+  "policy": "Agent definitions are review roles, not autonomous GitHub accounts. Only evidence-backed completed reports may change status from NOT_RUN.",
+  "required_agents": [
+    {
+      "id": "A01",
+      "name": "Source and Canon Researcher",
+      "scope": [
+        "original/docs",
+        "original/global/world",
+        "original/global/hogwarts",
+        "engine/MASTER_GAMEPLAY_CONTRACT.md"
+      ],
+      "deliverables": [
+        "source_traceability",
+        "canon_layer_audit",
+        "unverified_and_conflict_register"
+      ],
+      "acceptance": [
+        "Every factual claim has a source or explicit unverified label",
+        "Original instructions and new contract conflicts are recorded"
+      ]
+    },
+    {
+      "id": "A02",
+      "name": "World Database Architect",
+      "scope": [
+        "database/world.json",
+        "database/locations.json",
+        "original/global/hogwarts",
+        "original/global/world"
+      ],
+      "deliverables": [
+        "world_schema_gap_report",
+        "location_graph_review",
+        "calendar_and_timetable_gap_report"
+      ],
+      "acceptance": [
+        "Locations can represent adjacency and access constraints",
+        "Calendar and timetable uncertainty is explicit"
+      ]
+    },
+    {
+      "id": "A03",
+      "name": "NPC Social Simulation Researcher",
+      "scope": [
+        "database/npcs.json",
+        "database/entity_templates.json",
+        "original/global/systems/npc-model.md"
+      ],
+      "deliverables": [
+        "npc_roster_audit",
+        "knowledge_boundary_cases",
+        "offscreen_schedule_cases"
+      ],
+      "acceptance": [
+        "NPC knowledge records have provenance",
+        "NPC autonomy can be tested without player presence"
+      ]
+    },
+    {
+      "id": "A04",
+      "name": "Rules and State Engineer",
+      "scope": [
+        "engine",
+        "database/simulation_modules.json",
+        "database/schema.json"
+      ],
+      "deliverables": [
+        "state_transition_audit",
+        "time_and_movement_cases",
+        "relationship_and_progression_cases"
+      ],
+      "acceptance": [
+        "Time, movement, status and event updates are causally traceable",
+        "No unsupported universal formula is introduced"
+      ]
+    },
+    {
+      "id": "A05",
+      "name": "Magic and Potions Specialist",
+      "scope": [
+        "database/magic_system.json",
+        "database/casting_profiles.json",
+        "database/potion_system.json",
+        "original/global/systems"
+      ],
+      "deliverables": [
+        "spell_source_audit",
+        "casting_boundary_cases",
+        "potion_process_cases"
+      ],
+      "acceptance": [
+        "Spell effects and limits are individual",
+        "Potion results require known recipe and traceable process"
+      ]
+    },
+    {
+      "id": "A06",
+      "name": "Object and Environment Interaction Engineer",
+      "scope": [
+        "original/global/systems/item-and-world-interaction.md",
+        "original/global/systems/scenarios/items",
+        "original/scripts/item_scenarios.py",
+        "database/entity_templates.json"
+      ],
+      "deliverables": [
+        "interaction_state_machine_review",
+        "legacy_scenario_migration_report",
+        "object_consistency_cases"
+      ],
+      "acceptance": [
+        "Object ownership, location, quantity and condition remain consistent",
+        "Legacy scenarios have reproducible outcomes"
+      ]
+    },
+    {
+      "id": "A07",
+      "name": "Save and Data Integrity Engineer",
+      "scope": [
+        "database/schema.json",
+        "saves",
+        "scripts/validate_data.py"
+      ],
+      "deliverables": [
+        "save_migration_plan",
+        "simulation_isolation_cases",
+        "unknown_field_roundtrip_cases"
+      ],
+      "acceptance": [
+        "Independent simulations cannot leak state",
+        "Migration preserves unknown fields and event history"
+      ]
+    },
+    {
+      "id": "A08",
+      "name": "Narrative and Player Experience Editor",
+      "scope": [
+        "engine/MASTER_GAMEPLAY_CONTRACT.md",
+        "engine/SIMULATION_RULES.md",
+        "original/docs/霍格華茲模擬器完整指令.md",
+        "original/docs/模擬回合檢查清單.md"
+      ],
+      "deliverables": [
+        "player_agency_audit",
+        "narrative_style_checklist",
+        "turn_quality_scenarios"
+      ],
+      "acceptance": [
+        "Player major choices and inner state are not authored by host",
+        "Second-person player reference and language constraints are preserved"
+      ]
+    },
+    {
+      "id": "A09",
+      "name": "Independent Red-Team Critic",
+      "scope": [
+        "all agent reports",
+        "all modified files",
+        "tests",
+        "CI results"
+      ],
+      "deliverables": [
+        "ranked_defect_report",
+        "independent_regression_verdict",
+        "release_gate_decision"
+      ],
+      "acceptance": [
+        "Critic independently reproduces material defects",
+        "No P0 remains open before game start"
+      ]
+    }
+  ],
+  "statuses": [
+    "NOT_RUN",
+    "IN_PROGRESS",
+    "BLOCKED",
+    "PASS",
+    "PASS_WITH_NOTES",
+    "FAIL"
+  ],
+  "severity": [
+    "P0",
+    "P1",
+    "P2"
+  ]
+}

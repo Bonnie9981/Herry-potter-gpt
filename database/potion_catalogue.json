@@ -1,0 +1,539 @@
+{
+  "version": "1.0.0",
+  "status": "partial_index_migration",
+  "total_entries": 21,
+  "source_policy": "Entries are migrated from original project partial indexes. No full recipe is invented. Ingredients and observed operations are populated only when primary text explicitly names them; partial components, sequence constraints and unknown quantities remain separately marked.",
+  "potions": [
+    {
+      "potion_id": "cure-for-boils",
+      "name": "Cure for Boils",
+      "effect": "治療疔瘡",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [
+        "dried nettles",
+        "snake fangs",
+        "horned slugs",
+        "porcupine quills"
+      ],
+      "method_steps": [],
+      "known_limits": [
+        "PS8只列出部分材料與觀察到的操作，沒有完整配方。",
+        "沒有材料份量、完整投料順序、加熱時間、攪拌方式或成品規格；不得自行補齊。"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": {
+        "book": "Philosopher's Stone",
+        "chapter": 8,
+        "chapter_title": "The Potions Master",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+        "inspection_note": "PS8 describes weighing dried nettles, crushing snake fangs, stewing horned slugs, and Snape's warning that porcupine quills must be added only after removing the cauldron from the fire.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locators are recorded; no edition-specific page number is inferred."
+      },
+      "verification_status": "partially_verified",
+      "recipe_status": "partial_materials_and_operations_only",
+      "observed_operations": [
+        "weigh dried nettles",
+        "crush snake fangs",
+        "stew horned slugs"
+      ],
+      "sequence_constraints": [
+        "Take the cauldron off the fire before adding porcupine quills."
+      ],
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_context": {
+        "context_type": "first_year_potions_lesson",
+        "teacher_npc_id": "severus_snape",
+        "school_year": "1991-1992",
+        "source_scene": "Philosopher's Stone Chapter 8",
+        "instructional_status": "first-year students are set to mix a simple potion to cure boils"
+      }
+    },
+    {
+      "potion_id": "strengthening-solution",
+      "name": "Strengthening Solution",
+      "effect": "恢復或增強體力",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "原著提及；細節待核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING",
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "skele-gro",
+      "name": "Skele-Gro",
+      "effect": "促進骨骼再生",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "效果強烈且疼痛；非一般小傷藥水"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "wolfsbane-potion",
+      "name": "Wolfsbane Potion",
+      "effect": "使狼人變身期間保留理智",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不能治癒狼人症；複雜且昂貴"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "mandrake-restorative-draught",
+      "name": "Mandrake Restorative Draught",
+      "effect": "解除石化狀態",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需成熟曼德拉草；完整步驟未確認"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "essence-of-dittany",
+      "name": "Essence of Dittany",
+      "effect": "促進傷口癒合",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "草藥製劑；應與一般魔藥配方區分"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer",
+      "preparation_type": "herbal_essence_not_standard_potion"
+    },
+    {
+      "potion_id": "pepperup-potion",
+      "name": "Pepperup Potion",
+      "effect": "緩解感冒症狀",
+      "category": "healing",
+      "tags": [
+        "healing"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "可能冒出蒸氣；配方未詳"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-HEALING",
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "amortentia",
+      "name": "Amortentia",
+      "effect": "造成強烈迷戀或迷醉效果",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不會創造真正愛情；涉及操控倫理"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "felix-felicis",
+      "name": "Felix Felicis",
+      "effect": "在有限時間內帶來幸運",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不能保證所有願望實現；過量有危險"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND",
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "veritaserum",
+      "name": "Veritaserum",
+      "effect": "使飲用者難以抗拒說出真相",
+      "category": "mind-emotion",
+      "tags": [
+        "mind-emotion"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "非絕對可靠測謊；存在抵抗與反制"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-MIND"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "draught-of-peace",
+      "name": "Draught of Peace",
+      "effect": "平息焦慮與激動",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "配方與劑量需逐項核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER",
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "draught-of-despair",
+      "name": "Draught of Despair",
+      "effect": "使飲用者陷入絕望",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "特殊劇情藥劑，不宜當一般課堂魔藥"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "elixir-of-life",
+      "name": "Elixir of Life",
+      "effect": "透過魔法石延續生命",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "依賴魔法石，不是一般獨立藥劑"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "potion-for-dreamless-sleep",
+      "name": "Potion for Dreamless Sleep",
+      "effect": "使人無夢睡眠",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "原著提及資料需逐項核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "ageing-potion",
+      "name": "Ageing Potion",
+      "effect": "使飲用者暫時變老",
+      "category": "other",
+      "tags": [
+        "other"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "效果及限制需依原著情節核對"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-OTHER"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "draught-of-living-death",
+      "name": "Draught of Living Death",
+      "effect": "使飲用者陷入極深沉睡眠",
+      "category": "sleep-awakening",
+      "tags": [
+        "sleep-awakening"
+      ],
+      "ingredients": [
+        "powdered root of asphodel",
+        "infusion of wormwood"
+      ],
+      "method_steps": [],
+      "known_limits": [
+        "PS8只指出asphodel與wormwood可製成此強力睡眠藥劑，沒有提供完整配方或製作流程。",
+        "份量、溫度、處理方式、時間及其他材料均未知。"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": {
+        "book": "Philosopher's Stone",
+        "chapter": 8,
+        "chapter_title": "The Potions Master",
+        "inspection_status": "primary_text_inspected",
+        "inspection_url": "https://edu.utu-ranch.uz/media/files/2024/09/21/J_K_Rowling-01-Harry_Potter_and_the_Philosophers_Stone.pdf",
+        "inspection_note": "Snape explains that asphodel and wormwood make a sleeping potion known as the Draught of Living Death; no complete recipe is given.",
+        "inspection_limitations": "Online scan/transcription used for direct passage inspection; not an authorized publisher-hosted edition. Chapter locators are recorded; no edition-specific page number is inferred."
+      },
+      "verification_status": "partially_verified",
+      "recipe_status": "partial_components_only",
+      "primary_source_id": "SRC-BOOK-PHILOSOPHERS-STONE",
+      "source_context": {
+        "context_type": "teacher_explanation",
+        "teacher_npc_id": "severus_snape",
+        "school_year": "1991-1992",
+        "source_scene": "Philosopher's Stone Chapter 8",
+        "instructional_status": "named in a classroom question and explanation; not a student brewing exercise in this scene"
+      }
+    },
+    {
+      "potion_id": "wideye-awakening-potion",
+      "name": "Wideye / Awakening Potion",
+      "effect": "使飲用者保持清醒或從睡眠狀態恢復",
+      "category": "sleep-awakening",
+      "tags": [
+        "sleep-awakening"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "不等於解除所有昏迷原因"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer",
+      "aliases": [
+        "Wideye Potion",
+        "Awakening Potion"
+      ]
+    },
+    {
+      "potion_id": "sleeping-draught",
+      "name": "Sleeping Draught",
+      "effect": "使飲用者入睡",
+      "category": "sleep-awakening",
+      "tags": [
+        "sleep-awakening"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "效果強度與持續時間依配方"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-SLEEP"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "polyjuice-potion",
+      "name": "Polyjuice Potion",
+      "effect": "使飲用者在有限時間內變成特定人物外貌與聲音",
+      "category": "transformation",
+      "tags": [
+        "transformation"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需目標身體樣本；不能複製思想、記憶與能力；完整配方未確認"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-TRANSFORMATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "shrinking-solution",
+      "name": "Shrinking Solution",
+      "effect": "使目標縮小",
+      "category": "transformation",
+      "tags": [
+        "transformation"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "需確認適用對象及成品品質"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-TRANSFORMATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    },
+    {
+      "potion_id": "swelling-solution",
+      "name": "Swelling Solution",
+      "effect": "使目標膨脹",
+      "category": "transformation",
+      "tags": [
+        "transformation"
+      ],
+      "ingredients": [],
+      "method_steps": [],
+      "known_limits": [
+        "與縮身溶液效果相反；配方未詳"
+      ],
+      "recipe_known": false,
+      "source_ids": [
+        "SRC-POTION-TRANSFORMATION"
+      ],
+      "source_locator": null,
+      "verification_status": "partially_verified",
+      "recipe_status": "not_recovered_do_not_infer"
+    }
+  ],
+  "open_questions": [
+    {
+      "name": "Wit-Sharpening Potion?",
+      "status": "unverified",
+      "note": "原始索引本身以問號標記名稱與效果，暫不收錄為確定正典藥劑。"
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "poisons",
+      "source_id": "SRC-POTION-POISONS",
+      "note": "原始文件是毒物與危險藥劑類別說明，未提供可確定的具體魔藥配方；不自行製作條目或配方。"
+    }
+  ],
+  "unresolved_categories": [
+    {
+      "name": "Antidotes",
+      "status": "generic_category_not_single_potion",
+      "note": "不同毒物需要不同解毒劑，沒有單一萬用配方。"
+    },
+    {
+      "name": "Memory-modifying potions",
+      "status": "generic_category_not_named_recipe",
+      "note": "原始索引只描述概念類別，未提供可確認的具體藥劑名稱與配方。"
+    },
+    {
+      "name": "Poisons",
+      "status": "dangerous_category_not_recipe",
+      "note": "毒藥與生物毒素須分開記錄；原始來源沒有可確認的具體配方。"
+    }
+  ]
+}
