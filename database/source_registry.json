@@ -836,6 +836,76 @@
       "scope": "Official character fact file; public role and overview only. Not a primary novel chapter locator or a time-specific 1991-1992 state source.",
       "url": "https://www.harrypotter.com/pt/fact-file/characters-and-pets/cuthbert-binns",
       "title": "Cuthbert Binns official fact file"
+    },
+    {
+      "source_id": "SRC-WW-SEAMUS-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/seamus-finnigan",
+      "title": "Seamus Finnigan official fact file"
+    },
+    {
+      "source_id": "SRC-WW-DEAN-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/dean-thomas",
+      "title": "Dean Thomas official fact file"
+    },
+    {
+      "source_id": "SRC-WW-ERNIE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/ernie-macmillan-fact-file",
+      "title": "Ernie Macmillan official fact file"
+    },
+    {
+      "source_id": "SRC-WW-HANNAH-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/hannah-abbott-fact-file",
+      "title": "Hannah Abbott official fact file"
+    },
+    {
+      "source_id": "SRC-WW-ALICIA-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/alicia-spinnet",
+      "title": "Alicia Spinnet official fact file"
+    },
+    {
+      "source_id": "SRC-WW-KATIE-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/katie-bell",
+      "title": "Katie Bell official fact file"
+    },
+    {
+      "source_id": "SRC-WW-ANGELINA-FACTFILE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "Official character fact file; public student profile only. Not a primary novel chapter locator or a time-specific active-state source.",
+      "url": "https://www.harrypotter.com/fact-file/characters-and-pets/angelina-johnson",
+      "title": "Angelina Johnson official fact file"
     }
   ],
   "claim_record_template": {
