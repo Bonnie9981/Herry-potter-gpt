@@ -124,6 +124,31 @@ class SimulationRuntimeTests(unittest.TestCase):
         self.assertEqual(npc["current_state"]["location_id"], "great_hall")
         self.assertEqual(npc["current_state"]["status"], "scheduled_activity_at_current_location")
 
+    def test_simulation_rule_schedule_requires_activation_in_this_save(self):
+        save = self.create_save()
+        npc = next(x for x in save["npc_states"] if x["npc_id"] == "harry_potter")
+        npc["current_state"].update({"location_id": "great_hall", "status": "scene_observed"})
+        npc["schedule"] = [{
+            "schedule_id": "RULE-HARRY-001",
+            "rule_id": "RULE-TEST-LESSON",
+            "date": "1991-09-01",
+            "start": "20:15",
+            "end": "20:45",
+            "recurrence": "once",
+            "activity": "configured lesson",
+            "location_id": "great_hall",
+            "source_status": "simulation_rule",
+            "priority": 10,
+        }]
+        result = advance_simulation(save, 20)
+        self.assertEqual(result["unknown_schedules"], 40)
+        self.assertIsNone(npc["current_state"]["activity"])
+        save["simulation_context"]["clock"]["world_datetime"] = "1991-09-01T20:00:00"
+        save["simulation_context"]["active_simulation_rules"] = ["RULE-TEST-LESSON"]
+        result = advance_simulation(save, 20)
+        self.assertEqual(npc["current_state"]["activity"], "configured lesson")
+        self.assertEqual(result["applied_scheduled_activities"], 1)
+
     def test_clock_advance_never_teleports_for_schedule_location(self):
         save = self.create_save()
         npc = next(x for x in save["npc_states"] if x["npc_id"] == "harry_potter")
