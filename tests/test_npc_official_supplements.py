@@ -23,6 +23,16 @@ class NPCOfficialSupplementTests(unittest.TestCase):
             "george_weasley": "SRC-WW-GEORGE-FACTFILE",
             "percy_weasley": "SRC-WW-PERCY-FACTFILE",
             "oliver_wood": "SRC-WW-OLIVER-FACTFILE",
+
+            "minerva_mcgonagall": "SRC-WW-MCGONAGALL-FACTFILE",
+            "filius_flitwick": "SRC-WW-FLITWICK-FACTFILE",
+            "pomona_sprout": "SRC-WW-SPROUT-FACTFILE",
+            "quirinus_quirrell": "SRC-WW-QUIRRELL-FACTFILE",
+            "argus_filch": "SRC-WW-FILCH-FACTFILE",
+            "sybill_trelawney": "SRC-WW-TRELAWNEY-FACTFILE",
+            "rolanda_hooch": "SRC-WW-HOOCH-FACTFILE",
+            "poppy_pomfrey": "SRC-WW-POMFREY-FACTFILE",
+            "cuthbert_binns": "SRC-WW-BINNS-FACTFILE",
         }
         by_id = {row["npc_id"]: row for row in profiles}
         self.assertEqual(len(profiles), 40)
