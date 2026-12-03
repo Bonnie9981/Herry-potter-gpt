@@ -342,3 +342,12 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 原著直接檢視定位數量未被提升或偽造；既有 6/62 咒語與 2/21 魔藥章節定位維持不變。
 - Agent Review Progress #772 PASS、Validate simulation data #381 PASS；41 JSON、194 新版 tests、29 原始物件回歸、catalogue source index 83/83 matched。
 - **判定：PASS WITH NOTES。** 官方補充來源交叉驗證完成；逐條原著定位及完整魔法百科仍未完成，A05 不解除。
+
+
+## 第三十二、三十三輪後續獨立紅隊複查：NPC 來源與有界自主（2026-12-03）
+- 30/40 NPC 參考人物已連結官方人物補充來源，並同步至 1991-1992 roster；未取得官方資料的角色沒有被推測補完。
+- 公開關係網 17 條，新增的友誼邊使用官方來源並保留 undated_series_reference；沒有轉成動態信任、好感或戀愛狀態。
+- 有界自主政策將 inference 限定為當前可觀察場景中的 ephemeral 反應；不建立私人秘密、長期私人目標、知識傳播或不可逆事件。未知位置／日程／門禁維持 fail-closed。
+- simulation_rule 必須在個別 SIM 明確啟用；玩家介入可使原著基準時間線分支。
+- CI Agent Review Progress #809 PASS、Validate simulation data #393 PASS：42 JSON、204 新版 tests、29 原始物件回歸；policy validator、host-context compiler、source indexes 與 mechanics dry-run 均 PASS。
+- **判定：PASS WITH NOTES。** 當前場景內 NPC 短期反應規則可供主持使用；完整 live NPC state、全年日程、離屏位置／行動與存檔恢復仍未完成，完整長期模擬繼續 BLOCKED。
