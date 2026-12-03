@@ -21,7 +21,7 @@
 15. [NPC 知識隔離政策](database/npc_knowledge_policy.json)：知識取得來源、時間、信心、秘密揭露與傳聞傳播規則。
 16. [1991-1992 世界事件時間線](database/world_event_timeline_1991-1992.json)：第一集 15 個章節級事件節點，保留日期精度與 NPC 知識隔離。
 17. [1991-1992 科目資料庫](database/lesson_catalogue_1991-1992.json)：13 門科目的課程範圍、教師、技能、代表性單元與安全限制。
-18. [NPC 狀態種子](database/npc_state_bootstrap_1991-1992.json)：40 位人物的自我身分基線；不是已啟動的 NPC 狀態。
+18. [NPC 狀態種子](database/npc_state_bootstrap_1991-1992.json)：40 位人物的 self-only 身分基線；由 SIM runtime 實例化後才成為 SIM-local active records。
 19. [NPC 個體知識矩陣](database/npc_knowledge_matrix_1991-1992.json)：只預置 self-only 知識，沒有跨 NPC 或劇情秘密授權。
 20. [NPC 日常節奏框架](database/npc_daily_routine_framework.json)：通用活動階段，不虛構鐘點或個人行程。
 21. [NPC 知識事件引擎](engine/NPC_KNOWLEDGE_ENGINE.md)：明確目擊、一對一轉述、秘密授權與敘事知識閘門。
@@ -39,21 +39,21 @@
 33. [開場場景主持資料包](engine/HOST_SCENE_CONTEXT.md)：把原著場景、人物參考檔、事件位置與逐事件知識狀態編譯成主持可查詢資料；不建立持續性 NPC 狀態。
 34. [咒語部分目錄](database/spell_catalogue.json)：保留 62 條部分索引，已有 6 條原著章節定位，另有 8 條官方補充來源交叉核對；官方補充不等於角色已學會。
 35. [魔藥部分目錄](database/potion_catalogue.json)：保留 21 條具名藥劑；PS8 的 Cure for Boils 與 Draught of Living Death 只填入原文明示材料／操作，不補完整配方。
-36. [魔藥部分配方契約](database/potion_system.json)：分開已知材料、觀察操作、順序限制與未知完整步驟。\n37. [有界 NPC 自主行動協定](engine/NPC_AUTONOMY_PROTOCOL.md)：允許當前場景短期反應；推論預設不持久化，不創造秘密或知識傳播。\n38. [NPC 自主政策資料](database/npc_autonomy_policy.json)：四種行動來源、未知狀態規則、玩家介入分支與持久化門檻。
+36. [魔藥部分配方契約](database/potion_system.json)：分開已知材料、觀察操作、順序限制與未知完整步驟。\n37. [有界 NPC 自主行動協定](engine/NPC_AUTONOMY_PROTOCOL.md)：允許當前場景短期反應；推論預設不持久化，不創造秘密或知識傳播。\n38. [NPC 自主政策資料](database/npc_autonomy_policy.json)：四種行動來源、未知狀態規則、玩家介入分支與持久化門檻。\n39. [SIM runtime 契約](engine/SIM_RUNTIME.md)：建立 SIM-local NPC states、推進世界時鐘、評估已明確登錄的課表並阻止瞬移。\n40. [SIM runtime 實作](scripts/simulation_runtime.py)：初始化 40 筆 NPC records、保存 SIM clock 與追加非劇情系統事件；不覆寫既有存檔。
 
 ## 核心架構
 
 - `original/`：111 個舊版非網站原始檔案快照，保存舊版內容與路徑。
 - `database/`：新版世界資料、人物／能力模板、NPC 參考人物檔／事實庫／關係網／狀態種子／知識矩陣／日常節奏框架、天賦目錄、部分咒語與魔藥目錄、1991-1992 科目目錄及霍格華茲制度索引、來源登錄。
-- `engine/`：新版正式執行契約、回合規則、自我反思，以及 NPC 知識／日程／場景感知／行動規劃／有界自主／地點導航與開場場景主持資料包契約。
-- `saves/`：每次模擬獨立存檔；`SIM-TEMPLATE.json` 是空白模板。
+- `engine/`：新版正式執行契約、回合規則、自我反思，以及 NPC 知識／日程／場景感知／行動規劃／有界自主／SIM runtime／地點導航與開場場景主持資料包契約。
+- `saves/`：每次模擬獨立存檔；`SIM-TEMPLATE.json` 是空白模板。`scripts/simulation_runtime.py` 可在新路徑建立 SIM，不會覆寫既有檔案。
 - `tests/`：品質門檻與原版測試來源。
 
 ## 核心規則
 
 - 直接進入霍格華茲遊玩，不是提示詞產生器。
 - 自由行動，不受固定選項限制；玩家保有重大選擇權。
-- NPC 的設計目標包含獨立日程、目標、秘密、記憶、關係與離屏生活；目前只支援來源化資料與當前場景短期反應，未建立的離屏狀態一律保持 unknown。
+- 40 筆 NPC 參考人物可初始化為 SIM-local active records；未知位置、活動、日程、目標、秘密、記憶及動態關係一律保持 unknown。時鐘可推進，但 NPC 不會因時鐘推進而瞬移。
 - 天賦 0–100、基礎能力、知識、熟練度、當下狀態及實際表現分開。
 - 已恢復的咒語、魔藥與物件逐項追蹤；未核實或未收錄項目明確標記缺口。允許自創魔法，但須有條件、限制、代價與測試。
 - 不預設通用 MP。
@@ -72,7 +72,7 @@
 - [x] 將原版物件互動情境回歸測試接入新版 CI；29 項測試已實際通過。
 - [ ] 逐條轉換完整紅隊 RT-01～RT-15 為可執行測試。
 - [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔（30 筆連結官方人物補充來源）、32 筆人物事實、17 條公開關係邊、13 門科目目錄、48 個地點索引、10 條逐項位置證據、15 條來源化空間關係、9 條僅適用 1991-09-01 的 PS7 場景路線（非完整路線圖）、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；目前已有 6 條咒語與 2 條魔藥材料紀錄附原著章節定位；來源引用已納入 CI。
-- [ ] 補齊完整 1991–1992 地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及其餘原著核對。
+- [ ] 補齊完整 1991–1992 地點路線、來源化個人日程、NPC 目標／離屏自主行動與事件執行器、完整百科及其餘原著核對。\n- [x] 建立 SIM-local NPC 初始化與世界時鐘 runtime；40 筆參考 NPC 可初始化為未知狀態，支援 deterministic clock advance、排程評估與不瞬移保護。
 - [x] 為 10 條位置證據建立原著章節 audit；9/10 條已直接檢視原著文本，未直接檢視項保留為推論／方法論，不升格為已確認路線。
 - [x] 新增 15 條年份受限的空間關係；這些不是導航邊，未填座標與耗時，路線圖仍保持 fail-closed。
 - [ ] 補齊原 GPT Builder 未匯出的 Knowledge 附件（若有）。
@@ -81,7 +81,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最新已確認通過：Agent Review Progress #809 PASS、Validate simulation data #393 PASS；42 JSON、204 新版 tests、29 原始物件回歸；catalogue source index 83/83 matched；有界 NPC 自主政策與開場場景主持資料包均通過。
+- 最新已確認通過：Agent Review Progress #822 PASS；42 JSON、216 新版 tests、29 原始物件回歸；SIM runtime 專項 12 tests PASS；有界 NPC 自主政策與開場場景主持資料包均通過。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案保存、系統規則整合與開場場景資料包可執行，不等於全年 NPC 自主世界、完整百科或所有主持情境已完成。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
