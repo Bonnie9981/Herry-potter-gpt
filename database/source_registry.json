@@ -666,6 +666,86 @@
       "scope": "Authorial supplementary description of the corridor shared by the kitchens and Hufflepuff common-room entrance",
       "title": "J.K. Rowling, Hufflepuff Common Room",
       "url": "https://www.harrypotter.com/writing-by-jk-rowling/hufflepuff-common-room"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-ACCIO",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Accio 為召喚咒，主要用途為召喚物件；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-summoning-charm",
+      "title": "The Summoning Charm (Accio)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-RIDDIKULUS",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Riddikulus 用於使波巴洞呈現滑稽形態並以笑聲驅退；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-boggart-banishing-charm",
+      "title": "The Boggart-Banishing Charm (Riddikulus)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-LUMOS",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Lumos 使魔杖尖端發光；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-wand-lighting-charm",
+      "title": "The Wand-lighting Charm (Lumos)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-NOX",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Nox 可熄滅 Lumos 產生的魔杖光；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-wand-extinguishing-charm",
+      "title": "The Wand-extinguishing Charm (Nox)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-PATRONUS",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認守護神咒的防護用途與守護神形態；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-patronus-charm",
+      "title": "The Patronus Charm (Expecto Patronum)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-PROTEGO",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Protego 為個人防護咒；不推導其可抵擋所有魔法。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-shield-charm",
+      "title": "The Shield Charm (Protego)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-WINGARDIUM",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Wingardium Leviosa 可使物件懸浮，並提及揮杖動作與發音要求；不提供小說章節定位。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-levitation-charm",
+      "title": "The Levitation Charm (Wingardium Leviosa)"
+    },
+    {
+      "source_id": "SRC-WW-SPELL-FINITE",
+      "source_type": "official_supplement",
+      "path": null,
+      "locator": "official website URL; external source",
+      "verification_status": "partially_verified",
+      "scope": "官方資料確認 Finite／Finite Incantatem 為一般反咒；不代表能解除所有高階魔法。",
+      "url": "https://www.harrypotter.com/fact-file/spells/the-general-counter-spell",
+      "title": "The General Counter-Spell (Finite / Finite Incantatem)"
     }
   ],
   "claim_record_template": {
