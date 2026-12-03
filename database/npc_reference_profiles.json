@@ -1073,7 +1073,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-SEAMUS-FACTFILE"
       ],
       "source_aliases": [
         "西莫・斐尼干"
@@ -1089,6 +1090,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SEAMUS-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為與 Harry 同屆的葛來分多學生，並與 Dean Thomas 交好。",
+          "source_ids": [
+            "SRC-WW-SEAMUS-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
@@ -1108,7 +1127,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-DEAN-FACTFILE"
       ],
       "source_aliases": [
         "丁・湯瑪斯"
@@ -1124,6 +1144,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-DEAN-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為麻瓜家庭出身的葛來分多學生，並與 Seamus Finnigan 交好。",
+          "source_ids": [
+            "SRC-WW-DEAN-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
@@ -1266,7 +1304,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HANNAH-FACTFILE"
       ],
       "source_aliases": [
         "漢娜・艾寶"
@@ -1282,6 +1321,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-HANNAH-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為 Harry 同屆赫夫帕夫學生，並在分院儀式中率先受分院。",
+          "source_ids": [
+            "SRC-WW-HANNAH-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
@@ -1336,7 +1393,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ERNIE-FACTFILE"
       ],
       "source_aliases": [
         "厄尼・麥米蘭"
@@ -1352,6 +1410,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-ERNIE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為 Harry 同屆的赫夫帕夫學生，重視課業；較晚年級職務不得回填為一年級狀態。",
+          "source_ids": [
+            "SRC-WW-ERNIE-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
@@ -1652,7 +1728,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ANGELINA-FACTFILE"
       ],
       "source_aliases": [
         "安潔莉娜・強生"
@@ -1668,6 +1745,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-ANGELINA-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為葛來分多學生及魁地奇隊員；隊長職務須按時間線處理。",
+          "source_ids": [
+            "SRC-WW-ANGELINA-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
@@ -1687,7 +1782,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-ALICIA-FACTFILE"
       ],
       "source_aliases": [
         "艾莉西亞・史賓尼"
@@ -1703,6 +1799,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-ALICIA-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為葛來分多學生與魁地奇追蹤手；隊伍職務須按當年時間線使用。",
+          "source_ids": [
+            "SRC-WW-ALICIA-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
@@ -1722,7 +1836,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-KATIE-FACTFILE"
       ],
       "source_aliases": [
         "凱蒂・貝爾"
@@ -1738,6 +1853,24 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-KATIE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "claim": "官方人物資料確認其為葛來分多學生與魁地奇追蹤手；後續年份事件不得提前套用。",
+          "source_ids": [
+            "SRC-WW-KATIE-FACTFILE"
+          ],
+          "time_scope": "general_characterization",
+          "source_status": "official_supplement",
+          "use_limit": "public profile only; later-year roles and events must not be projected backward into the 1991-1992 first-year state"
+        }
       ]
     },
     {
