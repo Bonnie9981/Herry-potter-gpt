@@ -365,4 +365,4 @@
 - LOC-EV-005 補上 CoS12 的史萊哲林交誼廳地下空間定位，僅適用 1992–1993；不推定入口大廳直通。
 - 新增 8 條 source-backed spatial relations、空間關係驗證器與 7 項測試；locator audit validator 現在要求每一筆直接檢視聲明都有來源 URL、章節定位、檢視依據與檢視限制。
 - CI #747 發現既有魔藥 locator 測試門檻與資料庫實況不一致：測試要求至少 6 筆，但目前只有兩筆有原著定位（Cure for Boils、Draught of Living Death）。未降低資料標準或偽造定位；將測試改為精確要求這兩筆，並保留 19/21 未定位缺口。
-- 本輪最新 CI 待驗收；PS7 開場路線不受本輪新增空間關係授權，A09 仍要求開局 BLOCKED。
+- **CI 驗收完成：** Agent Review Progress #753 PASS、Validate simulation data #373 PASS；41 JSON、184 tests、29 原始物件互動回歸通過；位置證據 10/10、原著 locator audit 10/10（9/10 直接檢視）、spatial relations 15/15、navigation edges 9/9；NPC source index 40/40、catalogue source index 83/83；PS7 完整入校路線 dry-run 23 分鐘 PASS，日期限定 1991-09-01。一般日期仍 0 usable edges，本輪未新增導航邊。\n- A05 仍未通過：魔藥目錄 21 筆僅 2 筆有原著定位，完整配方仍未知；A09 仍 BLOCKED：沒有 live active NPC 狀態與全年可用的完整城堡路線。
