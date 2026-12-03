@@ -20,11 +20,25 @@
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS",
-        "SRC-SPELL-MOVEMENT"
+        "SRC-SPELL-MOVEMENT",
+        "SRC-WW-SPELL-ACCIO"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached.",
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-ACCIO",
+          "claim_scope": "官方資料確認 Accio 為召喚咒，主要用途為召喚物件；不提供小說章節定位。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Goblet of Fire",
+        "Order of the Phoenix",
+        "Half-Blood Prince",
+        "Deathly Hallows"
+      ]
     },
     {
       "spell_id": "aguamenti",
@@ -200,7 +214,8 @@
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS",
-        "SRC-SPELL-DEFENCE"
+        "SRC-SPELL-DEFENCE",
+        "SRC-WW-SPELL-FINITE"
       ],
       "source_locator": {
         "book": "Chamber of Secrets",
@@ -219,7 +234,14 @@
         "school_year": "1992-1993",
         "source_scene": "Chamber of Secrets Chapter 11",
         "instructional_status": "observed use in a narrative scene; not evidence of a first-year lesson"
-      }
+      },
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-FINITE",
+          "claim_scope": "官方資料確認 Finite／Finite Incantatem 為一般反咒；不代表能解除所有高階魔法。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ]
     },
     {
       "spell_id": "incendio",
@@ -275,7 +297,8 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-WW-SPELL-LUMOS"
       ],
       "source_locator": {
         "book": "Chamber of Secrets",
@@ -294,7 +317,22 @@
         "school_year": "1992-1993",
         "source_scene": "Chamber of Secrets Chapter 16",
         "instructional_status": "observed use in a narrative scene; not evidence of a first-year lesson"
-      }
+      },
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-LUMOS",
+          "claim_scope": "官方資料確認 Lumos 使魔杖尖端發光；不提供小說章節定位。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Chamber of Secrets",
+        "Prisoner of Azkaban",
+        "Goblet of Fire",
+        "Order of the Phoenix",
+        "Half-Blood Prince",
+        "Deathly Hallows"
+      ]
     },
     {
       "spell_id": "muffliato",
@@ -334,11 +372,23 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-CHARMS"
+        "SRC-SPELL-CHARMS",
+        "SRC-WW-SPELL-NOX"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached.",
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-NOX",
+          "claim_scope": "官方資料確認 Nox 可熄滅 Lumos 產生的魔杖光；不提供小說章節定位。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Prisoner of Azkaban",
+        "Deathly Hallows"
+      ]
     },
     {
       "spell_id": "reparo",
@@ -459,7 +509,8 @@
       "counterspell": null,
       "source_ids": [
         "SRC-SPELL-CHARMS",
-        "SRC-SPELL-MOVEMENT"
+        "SRC-SPELL-MOVEMENT",
+        "SRC-WW-SPELL-WINGARDIUM"
       ],
       "source_locator": {
         "book": "Philosopher's Stone",
@@ -486,7 +537,19 @@
         "school_year": "1991-1992",
         "source_scene": "Philosopher's Stone Chapter 10",
         "instructional_status": "explicitly taught and practised in first-year Charms"
-      }
+      },
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-WINGARDIUM",
+          "claim_scope": "官方資料確認 Wingardium Leviosa 可使物件懸浮，並提及揮杖動作與發音要求；不提供小說章節定位。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Philosopher's Stone",
+        "Order of the Phoenix",
+        "Deathly Hallows"
+      ]
     },
     {
       "spell_id": "furnunculus",
@@ -787,11 +850,24 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-DEFENCE"
+        "SRC-SPELL-DEFENCE",
+        "SRC-WW-SPELL-PROTEGO"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached.",
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-PROTEGO",
+          "claim_scope": "官方資料確認 Protego 為個人防護咒；不推導其可抵擋所有魔法。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Order of the Phoenix",
+        "Half-Blood Prince",
+        "Deathly Hallows"
+      ]
     },
     {
       "spell_id": "protego-totalum",
@@ -902,11 +978,23 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-DEFENCE"
+        "SRC-SPELL-DEFENCE",
+        "SRC-WW-SPELL-RIDDIKULUS"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached.",
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-RIDDIKULUS",
+          "claim_scope": "官方資料確認 Riddikulus 用於使波巴洞呈現滑稽形態並以笑聲驅退；不提供小說章節定位。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Prisoner of Azkaban",
+        "Order of the Phoenix"
+      ]
     },
     {
       "spell_id": "expecto-patronum",
@@ -922,11 +1010,25 @@
       ],
       "counterspell": null,
       "source_ids": [
-        "SRC-SPELL-DEFENCE"
+        "SRC-SPELL-DEFENCE",
+        "SRC-WW-SPELL-PATRONUS"
       ],
       "source_locator": null,
       "verification_status": "partially_verified",
-      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached."
+      "canon_claim": "Effect summary transcribed from the project's partial index; exact book chapter/page locator not yet attached.",
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPELL-PATRONUS",
+          "claim_scope": "官方資料確認守護神咒的防護用途與守護神形態；不提供小說章節定位。",
+          "use_limit": "official_supplement_only; not a primary novel chapter locator and not a learned-spell or proficiency grant"
+        }
+      ],
+      "official_book_appearances": [
+        "Prisoner of Azkaban",
+        "Goblet of Fire",
+        "Order of the Phoenix",
+        "Deathly Hallows"
+      ]
     },
     {
       "spell_id": "salvio-hexia",
