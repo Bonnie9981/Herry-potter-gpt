@@ -318,4 +318,4 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - 8 條 spatial relations 全部 route_authorized=false；沒有增加導航邊。
 - 直接文本檢視宣告現在必須附 inspection URL、locator、inspection basis 與 limitations，避免只靠狀態字串宣稱已核對。
 - CI #747 發現魔藥 locator 測試期望至少 6 筆，但實際資料只有兩筆已直接定位。修正測試使其鎖定兩筆已核對條目，不虛構另外四筆。魔藥目錄其餘 19 筆仍是未定位／部分核實。
-- 本輪 CI 待驗收；即使本輪全部測試通過，A05（魔法目錄完整性）與 A09（live NPC／世界模擬）仍未通過。
+- **CI #753／#373 PASS：** 41 JSON、184 tests、29 原始物件回歸；位置證據 10/10、locator 10/10（9/10 直接文本檢視）、spatial relations 15/15、route evidence 9/9；完整 PS7 入校路線 dry-run PASS。\n- A05 仍未通過：魔藥 21 筆僅 2 筆有原著定位，62 筆咒語僅 6 筆有定位；A09 仍未通過：沒有 live active NPC 狀態與全年可用的完整城堡路線。
