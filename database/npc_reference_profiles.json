@@ -96,7 +96,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-MCGONAGALL-FACTFILE"
       ],
       "source_aliases": [
         "米奈娃・麥"
@@ -110,6 +111,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-MCGONAGALL-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -132,7 +140,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-FLITWICK-FACTFILE"
       ],
       "source_aliases": [
         "菲力・孚立維"
@@ -146,6 +155,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-FLITWICK-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -223,7 +239,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-QUIRRELL-FACTFILE"
       ],
       "source_aliases": [
         "奎里納斯・奎若"
@@ -237,6 +254,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-QUIRRELL-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -259,7 +283,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-SPROUT-FACTFILE"
       ],
       "source_aliases": [
         "波莫娜・芽菜"
@@ -273,6 +298,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SPROUT-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -295,7 +327,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-BINNS-FACTFILE"
       ],
       "source_aliases": [
         "卡斯伯特・賓斯"
@@ -309,6 +342,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-BINNS-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -364,7 +404,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-HOOCH-FACTFILE"
       ],
       "source_aliases": [
         "羅蘭達・胡奇夫人"
@@ -378,6 +419,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-HOOCH-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -453,7 +501,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-FILCH-FACTFILE"
       ],
       "source_aliases": [
         "阿各・飛七"
@@ -467,6 +516,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-FILCH-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -487,7 +543,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-POMFREY-FACTFILE"
       ],
       "source_aliases": [
         "波比・龐芮夫人"
@@ -501,6 +558,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-POMFREY-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -521,7 +585,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-TRELAWNEY-FACTFILE"
       ],
       "source_aliases": [
         "西碧・崔老妮"
@@ -535,6 +600,13 @@
         "個人秘密及知情者",
         "日常行程與即時所在地",
         "逐章原著定位"
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-TRELAWNEY-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
