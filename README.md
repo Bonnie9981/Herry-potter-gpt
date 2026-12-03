@@ -13,9 +13,9 @@
 7. [多 Agent 審查制度](docs/AGENT_TEAM.md)：九個專業審查角色、缺陷分級與交付規範。
 8. [內部開發進度](.project-internal/AGENT_PROGRESS.md)：開局門檻、已知風險與修正日誌。
 9. [獨立紅隊複查](docs/agent-reviews/A09-independent-red-team.md)：獨立驗收與未解缺陷。
-10. [1991-1992 NPC 參考人物檔](database/npc_reference_profiles.json)：40 位人物的身份、公開資訊與資料缺口。
+10. [1991-1992 NPC 參考人物檔](database/npc_reference_profiles.json)：40 位人物的身份、公開資訊與資料缺口；30 位已連結官方人物補充來源。
 11. [NPC 逐條事實庫](database/npc_fact_records.json)：人物事實、來源與時間範圍。
-12. [NPC 公開關係網](database/npc_relationship_reference.json)：有來源證據的親屬、朋友及職務關係。
+12. [NPC 公開關係網](database/npc_relationship_reference.json)：17 條有來源證據的親屬、朋友及職務關係；不等同動態好感度。
 13. [NPC 家族網](database/npc_family_network.json)：Weasley、Potter／Dursley、Malfoy、Longbottom 的來源可追溯親屬關係；非 roster 親屬標記為場外參考。
 14. [NPC 行為參考](database/npc_behavior_reference.json)：只納入有來源支持的部分行為證據，未知人格欄位保留空白。
 15. [NPC 知識隔離政策](database/npc_knowledge_policy.json)：知識取得來源、時間、信心、秘密揭露與傳聞傳播規則。
@@ -27,7 +27,7 @@
 21. [NPC 知識事件引擎](engine/NPC_KNOWLEDGE_ENGINE.md)：明確目擊、一對一轉述、秘密授權與敘事知識閘門。
 22. [NPC 日程解析器](engine/NPC_SCHEDULER.md)：解析已來源化的個別日程，處理例外與衝突；未知時不推測角色位置。
 23. [場景感知解析器](engine/SCENE_PERCEPTION.md)：僅根據逐 NPC 明確視聽證據授予觀察；未知視線、遮蔽、注意力或聲音條件一律 fail-closed。
-24. [NPC 行動規劃器](engine/NPC_ACTION_PLANNER.md)：只從明確目標、已解析日程與有證據的前置條件選擇行動，不自行創造意圖或執行狀態變更。
+24. [NPC 行動規劃器](engine/NPC_ACTION_PLANNER.md)：持久行動只接受明確目標、已解析日程與有證據的前置條件；場景內短期反應另依有界自主協定。
 25. [地點導航與路線解析](engine/LOCATION_NAVIGATION.md)：以來源化有向邊查找最短時間路線；日期限定邊須提供日期，且每條邊必須對齊空間證據與估時來源。
 26. [地點證據紀錄](database/location_evidence_records.json)：逐條保存位置關係線索、來源與時間範圍；二手地圖重建不會自動成為正典路線。
 27. [位置原著章節定位稽核](database/location_primary_locator_audit.json)：10 條位置證據的章節 audit，9/10 條已直接檢視原著文本；保留後續年份旁證、作者補充與未解推論。
@@ -39,13 +39,13 @@
 33. [開場場景主持資料包](engine/HOST_SCENE_CONTEXT.md)：把原著場景、人物參考檔、事件位置與逐事件知識狀態編譯成主持可查詢資料；不建立持續性 NPC 狀態。
 34. [咒語部分目錄](database/spell_catalogue.json)：保留 62 條部分索引，已有 6 條原著章節定位，另有 8 條官方補充來源交叉核對；官方補充不等於角色已學會。
 35. [魔藥部分目錄](database/potion_catalogue.json)：保留 21 條具名藥劑；PS8 的 Cure for Boils 與 Draught of Living Death 只填入原文明示材料／操作，不補完整配方。
-36. [魔藥部分配方契約](database/potion_system.json)：分開已知材料、觀察操作、順序限制與未知完整步驟。
+36. [魔藥部分配方契約](database/potion_system.json)：分開已知材料、觀察操作、順序限制與未知完整步驟。\n37. [有界 NPC 自主行動協定](engine/NPC_AUTONOMY_PROTOCOL.md)：允許當前場景短期反應；推論預設不持久化，不創造秘密或知識傳播。\n38. [NPC 自主政策資料](database/npc_autonomy_policy.json)：四種行動來源、未知狀態規則、玩家介入分支與持久化門檻。
 
 ## 核心架構
 
 - `original/`：111 個舊版非網站原始檔案快照，保存舊版內容與路徑。
 - `database/`：新版世界資料、人物／能力模板、NPC 參考人物檔／事實庫／關係網／狀態種子／知識矩陣／日常節奏框架、天賦目錄、部分咒語與魔藥目錄、1991-1992 科目目錄及霍格華茲制度索引、來源登錄。
-- `engine/`：新版正式執行契約、回合規則、自我反思，以及 NPC 知識／日程／場景感知／行動規劃／地點導航與開場場景主持資料包契約。
+- `engine/`：新版正式執行契約、回合規則、自我反思，以及 NPC 知識／日程／場景感知／行動規劃／有界自主／地點導航與開場場景主持資料包契約。
 - `saves/`：每次模擬獨立存檔；`SIM-TEMPLATE.json` 是空白模板。
 - `tests/`：品質門檻與原版測試來源。
 
@@ -53,7 +53,7 @@
 
 - 直接進入霍格華茲遊玩，不是提示詞產生器。
 - 自由行動，不受固定選項限制；玩家保有重大選擇權。
-- NPC 有獨立日程、目標、秘密、記憶、關係與離屏生活。
+- NPC 的設計目標包含獨立日程、目標、秘密、記憶、關係與離屏生活；目前只支援來源化資料與當前場景短期反應，未建立的離屏狀態一律保持 unknown。
 - 天賦 0–100、基礎能力、知識、熟練度、當下狀態及實際表現分開。
 - 已恢復的咒語、魔藥與物件逐項追蹤；未核實或未收錄項目明確標記缺口。允許自創魔法，但須有條件、限制、代價與測試。
 - 不預設通用 MP。
@@ -71,7 +71,7 @@
 - [x] QA 門檻與紅隊回歸基線建立。
 - [x] 將原版物件互動情境回歸測試接入新版 CI；29 項測試已實際通過。
 - [ ] 逐條轉換完整紅隊 RT-01～RT-15 為可執行測試。
-- [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔、32 筆人物事實、13 條公開關係邊、13 門科目目錄、48 個地點索引、10 條逐項位置證據、15 條來源化空間關係、9 條僅適用 1991-09-01 的 PS7 場景路線（非完整路線圖）、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；目前已有 6 條咒語與 2 條魔藥材料紀錄附原著章節定位；來源引用已納入 CI。
+- [x] 建立 1991-1992 參考人物名冊與 40 筆人物參考檔（30 筆連結官方人物補充來源）、32 筆人物事實、17 條公開關係邊、13 門科目目錄、48 個地點索引、10 條逐項位置證據、15 條來源化空間關係、9 條僅適用 1991-09-01 的 PS7 場景路線（非完整路線圖）、霍格華茲制度參考庫、62 條咒語與 21 條具名魔藥部分目錄；目前已有 6 條咒語與 2 條魔藥材料紀錄附原著章節定位；來源引用已納入 CI。
 - [ ] 補齊完整 1991–1992 地點路線、真正的 SIM active NPC 狀態與自主行動排程、完整百科及其餘原著核對。
 - [x] 為 10 條位置證據建立原著章節 audit；9/10 條已直接檢視原著文本，未直接檢視項保留為推論／方法論，不升格為已確認路線。
 - [x] 新增 15 條年份受限的空間關係；這些不是導航邊，未填座標與耗時，路線圖仍保持 fail-closed。
@@ -81,7 +81,7 @@
 ## 自動化品質狀態
 
 - GitHub Actions：資料驗證、Agent 進度檢查、存檔遷移、世界資料及原始物件互動測試均已實際執行。
-- 最新已確認通過：Agent Review Progress #772 PASS、Validate simulation data #381 PASS；41 JSON、194 新版 tests、29 原始物件回歸；catalogue source index 83/83 matched。開場場景主持資料包編譯步驟及 9 項新回歸測試均通過。
+- 最新已確認通過：Agent Review Progress #809 PASS、Validate simulation data #393 PASS；42 JSON、204 新版 tests、29 原始物件回歸；catalogue source index 83/83 matched；有界 NPC 自主政策與開場場景主持資料包均通過。
 - 這些測試只證明已涵蓋的資料與規則樣本，不代表完整世界模擬已完成。
 
 **重要：** 原始檔案保存、系統規則整合與開場場景資料包可執行，不等於全年 NPC 自主世界、完整百科或所有主持情境已完成。未核實內容必須保留未知狀態，不得冒充正典或已驗證成果。
