@@ -18,6 +18,7 @@ on:
       - "scripts/scene_perception.py"
       - "scripts/npc_action_planner.py"
       - "scripts/validate_npc_autonomy_policy.py"
+      - "scripts/simulation_runtime.py"
       - "scripts/location_navigation.py"
       - "scripts/audit_location_graph.py"
       - "scripts/validate_location_evidence.py"
@@ -66,6 +67,8 @@ jobs:
         run: python scripts/validate_scene_timeline.py
       - name: Validate bounded NPC autonomy policy
         run: python scripts/validate_npc_autonomy_policy.py
+      - name: Run isolated SIM runtime tests
+        run: python -m unittest discover -s tests -p 'test_simulation_runtime.py' -v
       - name: Compile source-backed opening scene host context
         run: python scripts/build_host_scene_context.py > build-host-scene-context.json
       - name: Build catalogue source-line index
