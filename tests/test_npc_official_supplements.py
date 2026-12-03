@@ -46,9 +46,12 @@ class NPCOfficialSupplementTests(unittest.TestCase):
         }
         by_id = {row["npc_id"]: row for row in profiles}
         self.assertEqual(len(profiles), 40)
+        roster = json.loads((ROOT / "database/rosters/1991-1992.json").read_text(encoding="utf-8"))
+        roster_people = {row["npc_id"]: row for group in ("staff", "students") for row in roster[group]}
         for npc_id, source_id in expected.items():
             profile = by_id[npc_id]
             self.assertIn(source_id, profile["source_ids"])
+            self.assertIn(source_id, roster_people[npc_id]["source_ids"])
             evidence = profile["official_supplement_evidence"][0]
             self.assertEqual(evidence["source_id"], source_id)
             self.assertIn("not a primary novel chapter locator", evidence["use_limit"])
