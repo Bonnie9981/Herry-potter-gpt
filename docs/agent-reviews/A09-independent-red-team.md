@@ -310,3 +310,12 @@ BLOCKED。無 P0 不代表資料庫完整。RT-A09-01 至 RT-A09-04 的 P1 仍�
 - Knowledge bridge 先驗證 Percy 有來源化 prior knowledge，再呼叫 NPC knowledge engine；不向 Ron 或其他新生擴散，不建立持久記憶。
 - CI #694／#343 PASS：40 JSON、178 tests、29 原始物件回歸；8 scene events、9 route edges、15 spatial relations；dry-run scene knowledge bridge PASS。
 - **RT-A09-02 仍 P1，開局 BLOCKED。** 這是單一開場場景的事件／知識樣本，不代表所有 NPC 已有目標、私人知識、日程、長期記憶與自主生活。
+
+ 
+## 第二十九輪：空間證據分層與 CI 回歸檢查（2026-11-28）
+- LOC-EV-003 僅支持 Potions 在某個 dungeon 上課，不支持 Entrance Hall → Potions classroom 路線；LOC-EV-004 的 PS4 後期場景與作者補充分開保存，未授權 1991–1992 通行；LOC-EV-006 不與 PS7 新生等候室合併。
+- CoS12 只支持 Slytherin common room 位於地下空間，適用 1992–1993；無入口大廳直連證據。
+- 8 條 spatial relations 全部 route_authorized=false；沒有增加導航邊。
+- 直接文本檢視宣告現在必須附 inspection URL、locator、inspection basis 與 limitations，避免只靠狀態字串宣稱已核對。
+- CI #747 發現魔藥 locator 測試期望至少 6 筆，但實際資料只有兩筆已直接定位。修正測試使其鎖定兩筆已核對條目，不虛構另外四筆。魔藥目錄其餘 19 筆仍是未定位／部分核實。
+- 本輪 CI 待驗收；即使本輪全部測試通過，A05（魔法目錄完整性）與 A09（live NPC／世界模擬）仍未通過。
