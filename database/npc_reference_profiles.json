@@ -41,7 +41,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-DUMBLEDORE-FACTFILE"
       ],
       "source_aliases": [
         "阿不思・鄧不利多"
@@ -64,6 +65,13 @@
           ],
           "time_scope": "general_characterization",
           "source_status": "official_supplement"
+        }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-DUMBLEDORE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ]
     },
@@ -161,7 +169,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-SNAPE-FACTFILE"
       ],
       "source_aliases": [
         "賽佛勒斯・石內卜"
@@ -184,6 +193,13 @@
           ],
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
+        }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-SNAPE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ]
     },
@@ -383,7 +399,8 @@
       ],
       "behavioral_evidence_status": "source_summary",
       "source_ids": [
-        "SRC-HOGWARTS-STAFF-1991"
+        "SRC-HOGWARTS-STAFF-1991",
+        "SRC-WW-HAGRID-FACTFILE"
       ],
       "source_aliases": [
         "魯霸・海格"
@@ -406,6 +423,13 @@
           ],
           "time_scope": "1991-1992",
           "source_status": "official_supplement"
+        }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-HAGRID-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ]
     },
@@ -666,7 +690,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HARRY-FACTFILE"
       ],
       "source_aliases": [
         "哈利・波特"
@@ -692,6 +717,13 @@
           "time_scope": "before_1991",
           "source_status": "official_supplement"
         }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-HARRY-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -711,7 +743,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-RON-FACTFILE"
       ],
       "source_aliases": [
         "榮恩・衛斯理"
@@ -737,6 +770,13 @@
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
         }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-RON-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -756,7 +796,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-HERMIONE-FACTFILE"
       ],
       "source_aliases": [
         "妙麗・格蘭傑"
@@ -782,6 +823,13 @@
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
         }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-HERMIONE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -801,7 +849,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-NEVILLE-FACTFILE"
       ],
       "source_aliases": [
         "奈威・隆巴頓"
@@ -826,6 +875,13 @@
           ],
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
+        }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-NEVILLE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ]
     },
@@ -916,7 +972,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-DRACO-FACTFILE"
       ],
       "source_aliases": [
         "馬份・跩哥"
@@ -941,6 +998,13 @@
           ],
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
+        }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-DRACO-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ]
     },
@@ -1205,7 +1269,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-OLIVER-FACTFILE"
       ],
       "source_aliases": [
         "奧利佛・木透"
@@ -1231,6 +1296,13 @@
           "time_scope": "1991-1992",
           "source_status": "official_supplement"
         }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-OLIVER-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -1250,7 +1322,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-PERCY-FACTFILE"
       ],
       "source_aliases": [
         "派西・衛斯理"
@@ -1276,6 +1349,13 @@
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
         }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-PERCY-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -1295,7 +1375,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-FRED-FACTFILE"
       ],
       "source_aliases": [
         "弗雷與喬治・衛斯理"
@@ -1321,6 +1402,13 @@
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
         }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-FRED-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
+        }
       ]
     },
     {
@@ -1340,7 +1428,8 @@
       "behavioral_evidence": [],
       "behavioral_evidence_status": "not_available_in_current_source",
       "source_ids": [
-        "SRC-HOGWARTS-STUDENTS-1991"
+        "SRC-HOGWARTS-STUDENTS-1991",
+        "SRC-WW-GEORGE-FACTFILE"
       ],
       "source_aliases": [
         "喬治・衛斯理"
@@ -1365,6 +1454,13 @@
           ],
           "time_scope": "school_years_retrospective",
           "source_status": "official_supplement"
+        }
+      ],
+      "official_supplement_evidence": [
+        {
+          "source_id": "SRC-WW-GEORGE-FACTFILE",
+          "scope": "Official character fact file; supplementary public overview only.",
+          "use_limit": "supports public overview only; not a primary novel chapter locator; does not establish 1991-1992 current location, private goals, secrets, or NPC knowledge"
         }
       ]
     },
