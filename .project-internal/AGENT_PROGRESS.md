@@ -13,7 +13,7 @@
 - 局部主持狀態：1991-09-01 PS7 八事件已有來源化主持資料包，可供場景範圍測試；不代表正式 SIM 已開局
 - Agent 審查：A01–A08 首輪已執行；A01/A02/A04/A05 FAIL，A03/A06/A07/A08 PASS WITH NOTES
 - 獨立 Critic：PASS WITH NOTES；A09 已完成獨立紅隊複查，仍有 4 項 P1 阻擋開局
-- 自動化：最新 Agent Review Progress #809 PASS、Validate simulation data #393 PASS；42 JSON、204 新版測試、29 項原始物件回歸通過；開場場景主持資料包與有界 NPC 自主政策驗證通過
+- 自動化：最新 Agent Review Progress #822 PASS；42 JSON、216 新版測試、29 項原始物件回歸通過；SIM runtime 專項 12 tests PASS；有界 NPC 自主政策與開場場景主持資料包驗證通過
 - 完成率：不以主觀百分比計算；依驗收項目證據更新
 
 ## Agent 工作佇列
@@ -30,7 +30,7 @@
 | A09 獨立 Critic | PASS WITH NOTES | A01–A08 有可檢查報告及修正候選後執行 |
 
 ## 目前仍需處理的風險
-1. npc_records 仍為空；40 位 NPC 參考檔已有 30 位連結官方人物資料、17 條公開關係邊，但仍不是 active NPC state。新協定只允許當前可觀察場景中的短期推論反應；完整個人目標、日程與離屏生活仍未建立。
+1. SIM runtime 現可將 40 位參考 NPC 初始化為 SIM-local active records，但其位置、活動、個人課表、私人目標、記憶及動態關係仍未知／空白；40 位只是非完整參考名冊。
 2. 地點索引已擴充至 48 個節點，僅有 9 條 1991-09-01 入校場景日期限定路線；全年通行、樓層、門禁與移動耗時仍不完整，不能聲稱已完成可自由導航的城堡地圖。
 3. 已有 1991-1992 科目目錄與 15 個第一學年事件節點、PS7 八事件開場時間線；逐週鐘點表、逐堂課日期及大部分日常事件仍未知。
 4. 咒語 62 條、具名魔藥 21 條仍是部分索引；目前 6 條咒語與 2 條魔藥有原著章節定位，另有 8 條咒語交叉引用官方補充資料；完整魔藥配方不得推造。
@@ -402,3 +402,15 @@
 - 更新 NPC action planner 文件，明確區分「當前場景短期反應」與「需要來源及完整前置條件的持久行動」。
 - CI #809 PASS：有界自主政策 validator PASS、開場場景主持資料包編譯 PASS、42 JSON、204 新版 tests、29 原始物件回歸。
 - **範圍裁決：** 此協定讓主持者可在有證據的當前場景中呈現 NPC 短期自主反應；不會建立 live NPC states，也不會補造完整課表、秘密或離屏位置。完整長期模擬仍 BLOCKED。
+
+
+## 第三十四輪：SIM-local NPC 初始化與世界時鐘 runtime（2026-12-03）
+- 新增 `scripts/simulation_runtime.py`：以 2.0.0 SIM template、1991-1992 roster 與 NPC bootstrap 建立獨立存檔，將 40 筆參考 NPC 實例化為 SIM-local active records。
+- 初始化必須提供 SIM ID、玩家角色名稱及玩家自訂世界日期時間；精確鐘點明確標記 `player_custom`，不冒充原著時間。時鐘限於 1991-09-01 至 1992-08-31。
+- NPC 位置、活動、個人課表、私人目標、記憶與動態關係仍保留 unknown／空集合；不完整 roster 不代表全校人口完整。
+- 新增 deterministic clock advance：逐位 NPC 評估已明確登錄的課表；沒有課表回傳 unknown；課表地點與目前位置不一致時阻擋移動，不瞬移。
+- 每次初始化／時鐘推進都寫入唯一的非劇情系統事件；SIM JSON round-trip 後仍可繼續推進。
+- SIM template 增加 simulation_context；新增 `engine/SIM_RUNTIME.md`、12 項 runtime 測試及 CI 專項測試步驟。
+- 存檔寫入使用 exclusive create；若目標檔已存在即拒絕，避免覆寫其他 SIM 或玩家存檔。
+- **CI 驗收：** Agent Review Progress #822 PASS；42 JSON、216 新版 tests PASS、29 原始物件回歸 PASS；SIM runtime 專項 12 tests PASS；有界自主政策 validator PASS。
+- **範圍裁決：** SIM-local NPC records 與可持續時鐘已建立；但沒有自動補出個人課表、目標、離屏位置或跨地點移動。長期 NPC 自主生活、來源化日程、事件執行器與完整存檔恢復壓力測試仍 BLOCKED。
