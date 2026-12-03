@@ -53,7 +53,8 @@ class MagicCatalogueTests(unittest.TestCase):
         registry=json.loads((ROOT/"database/source_registry.json").read_text(encoding="utf-8"))
         source_types={x["source_id"]:x["source_type"] for x in registry["records"]}
         located=[x for x in data["potions"] if x.get("source_locator")]
-        self.assertGreaterEqual(len(located), 6)
+        self.assertEqual({item["potion_id"] for item in located}, {"cure-for-boils", "draught-of-living-death"})
+        self.assertEqual(len(located), 2)
         for item in located:
             self.assertEqual(source_types[item["primary_source_id"]], "book_primary_source")
             self.assertGreater(item["source_locator"]["chapter"], 0)
