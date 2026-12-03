@@ -17,6 +17,7 @@ on:
       - "scripts/simulation_dry_run.py"
       - "scripts/scene_perception.py"
       - "scripts/npc_action_planner.py"
+      - "scripts/validate_npc_autonomy_policy.py"
       - "scripts/location_navigation.py"
       - "scripts/audit_location_graph.py"
       - "scripts/validate_location_evidence.py"
@@ -63,6 +64,8 @@ jobs:
         run: python scripts/validate_location_routes.py
       - name: Validate 1991 opening scene timeline
         run: python scripts/validate_scene_timeline.py
+      - name: Validate bounded NPC autonomy policy
+        run: python scripts/validate_npc_autonomy_policy.py
       - name: Compile source-backed opening scene host context
         run: python scripts/build_host_scene_context.py > build-host-scene-context.json
       - name: Build catalogue source-line index
@@ -94,6 +97,9 @@ jobs:
             echo "## Catalogue source index"
             python -c 'import json; from pathlib import Path; print(json.loads(Path("build/catalogue-source-index.json").read_text(encoding="utf-8"))["summary"])'
             echo
+            echo "## Bounded NPC autonomy policy"
+            python scripts/validate_npc_autonomy_policy.py
+            echo
             echo "## Opening scene host context"
             python -c 'import json; from pathlib import Path; data=json.loads(Path("build-host-scene-context.json").read_text(encoding="utf-8")); print({"status": data["status"], "events_included": data["events_included"], "persistent_npc_states_created": data["persistent_npc_states_created"]})'
           } > build/agent-progress.txt
@@ -109,5 +115,6 @@ jobs:
             database/location_primary_locator_audit.json
             database/location_spatial_relations.json
             database/scene_timeline_1991-09-01.json
+            database/npc_autonomy_policy.json
           if-no-files-found: error
           retention-days: 30
