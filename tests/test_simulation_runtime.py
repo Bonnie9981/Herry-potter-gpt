@@ -134,7 +134,7 @@ class SimulationRuntimeTests(unittest.TestCase):
             "end": "20:45",
             "recurrence": "once",
             "activity": "player-configured library study",
-            "location_id": "hogwarts_library",
+            "location_id": "library",
             "source_status": "player_custom",
             "source_ids": [],
             "priority": 10,
